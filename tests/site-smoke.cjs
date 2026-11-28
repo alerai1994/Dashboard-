@@ -1413,3 +1413,7 @@ assert(liveVoiceSource.includes('Live non disponibile — '));
 assert(liveVoiceSource.includes('vertexUsableReview(draft,revised,turns)'));
 assert(liveVoiceSource.includes('const allowedLinks=new Set(links(known)),allowedNumbers=new Set(numbers(known))'));
 assert(liveVoiceSource.includes('const systemPrompt=priorityVoice+effectivePrompt'));
+
+assert(read('script.js').includes('function portfolioScenarioMath('));
+assert(read('script.js').includes('function portfolioScenarioHistorical('));
+assert(read('script.js').includes('data-portfolio-target'));

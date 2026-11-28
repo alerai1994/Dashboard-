@@ -885,6 +885,7 @@ function patchPortfolio(){
    setMovementClass(pnl,r.pnl!==null?r.pnl:NaN);
   }
  });
+ patchPortfolioScenario();
 }
 function patchSummary(){
  if(state.page!=='home'&&state.page!=='analytics')return;
@@ -3523,6 +3524,118 @@ function persistPortfolio(next){
   }
  }
 }
+
+const PORTFOLIO_SCENARIO_PERIODS=[['1h','1 ora',3600,600],['1g','1 giorno / 1d',86400,3600],['1s','1 settimana',604800,10800],['1M','1 mese (30 giorni)',2592000,21600]];
+let portfolioScenarioAsset='',portfolioScenarioQuantity='';
+const portfolioScenarioHistory=new Map();
+const portfolioScenarioTargets=(()=>{const saved=load('portfolio-scenario-targets',{});return saved&&typeof saved==='object'&&!Array.isArray(saved)?saved:{}})();
+function portfolioScenarioCoin(){
+ const owned=state.holdings.map(portfolioRow).find(r=>r.valid&&r.a?.group==='crypto');
+ return ASSET_BY_ID[portfolioScenarioAsset]?.group==='crypto'?portfolioScenarioAsset:owned?.h.id||ASSETS.find(a=>a.group==='crypto')?.id||'';
+}
+function portfolioScenarioPosition(id){
+ const rows=state.holdings.map(portfolioRow).filter(r=>r.valid&&r.h.id===id),qty=rows.reduce((n,r)=>n+r.qty,0);
+ const invested=rows.length&&rows.every(r=>r.hasCost)?rows.reduce((n,r)=>n+r.invested,0):null;
+ const hypothetical=parsePortfolioNumber(portfolioScenarioQuantity);
+ return {qty:qty>0?qty:Number.isFinite(hypothetical)&&hypothetical>0?hypothetical:null,invested,owned:qty>0};
+}
+function portfolioScenarioMath(qty,target,current,invested){
+ const value=Number.isFinite(qty)&&qty>0&&Number.isFinite(target)&&target>0&&Number.isFinite(qty*target)?qty*target:null;
+ return {value,fromNow:value!==null&&Number.isFinite(current)&&current>0&&Number.isFinite(qty*current)?value-qty*current:null,pnl:value!==null&&Number.isFinite(invested)?value-invested:null,pct:Number.isFinite(target)&&target>0&&Number.isFinite(current)&&current>0&&Number.isFinite((target/current-1)*100)?(target/current-1)*100:null};
+}
+function portfolioScenarioPoints(raw){
+ const rows=new Map();
+ for(const x of Array.isArray(raw)?raw:[]){
+  let t=Number(Array.isArray(x)?x[0]:x?.timestamp),p=Number(Array.isArray(x)?x[1]:x?.price);
+  if(t>1e11)t/=1000;
+  if(Number.isFinite(t)&&t>946684800&&Number.isFinite(p)&&p>0&&t<=Date.now()/1000+60)rows.set(t,{t,p});
+ }
+ return [...rows.values()].sort((a,b)=>a.t-b.t);
+}
+function portfolioScenarioHistorical(series,seconds,tolerance,qty){
+ let best=null;
+ for(const entry of series||[]){
+  const points=entry.points||[],last=points.at(-1);if(!last)continue;
+  const target=last.t-seconds,first=points.reduce((a,p)=>!a||Math.abs(p.t-target)<Math.abs(a.t-target)?p:a,null);
+  if(!first||first.t>=last.t||Math.abs(first.t-target)>tolerance)continue;
+  const pct=(last.p/first.p-1)*100,delta=Number.isFinite(qty)&&qty>0?(last.p-first.p)*qty:null;
+  if(!Number.isFinite(pct)||delta!==null&&!Number.isFinite(delta))continue;
+  if(!best||last.t>best.time)best={pct,delta,time:last.t,start:first.t,source:entry.source};
+ }
+ return best;
+}
+function portfolioScenarioSigned(value,percent=false){
+ if(value===null||!Number.isFinite(value))return '—';
+ return (value>0?'+':'')+(percent?value.toLocaleString('it-IT',{maximumFractionDigits:2,minimumFractionDigits:2})+'%':portfolioUsd(value));
+}
+function portfolioScenarioDate(t){return Number.isFinite(t)?new Date(t*1000).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'—';}
+function portfolioScenarioMarkup(){
+ const id=portfolioScenarioCoin(),position=portfolioScenarioPosition(id),targets=portfolioScenarioTargets[id]||{};
+ const opts=ASSETS.filter(a=>a.group==='crypto').map(a=>'<option value="'+esc(a.id)+'"'+(id===a.id?' selected':'')+'>'+esc(a.name)+'</option>').join('');
+ return '<section class="content-card panel portfolio-scenarios" id="portfolioScenario"><div class="portfolio-section-heading"><div><h3>Obiettivi di prezzo e rendimento crypto</h3><p>Simula un prezzo diverso per ogni periodo, per qualsiasi criptovaluta del catalogo.</p></div><button type="button" class="btn btn-small" data-portfolio-scenario-refresh="1">Aggiorna storico</button></div>'+
+ '<div class="portfolio-scenario-fields"><div class="form-field"><label for="portfolioScenarioAsset">Criptovaluta</label><select id="portfolioScenarioAsset">'+opts+'</select></div><div class="form-field"><label for="portfolioScenarioQty">'+(position.owned?'Quantità in portafoglio':'Quantità ipotetica')+'</label><input id="portfolioScenarioQty" type="text" inputmode="decimal" value="'+esc(position.owned?String(position.qty):portfolioScenarioQuantity)+'" placeholder="Es. 100"'+(position.owned?' readonly':'')+'></div></div>'+
+ '<p id="portfolioScenarioQuote" class="portfolio-scenario-note"></p><div class="data-table-scroll"><table class="data-table portfolio-scenario-table"><thead><tr><th>Periodo</th><th>Variazione storica</th><th>P/L storico stimato</th><th>Prezzo obiettivo (USD)</th><th>Valore a obiettivo</th><th>Guadagno/perdita da ora</th><th>P/L sul capitale investito</th><th>Variazione necessaria</th></tr></thead><tbody>'+
+ PORTFOLIO_SCENARIO_PERIODS.map(([key,label])=>'<tr data-scenario-period="'+key+'"><td><strong>'+key+'</strong><small>'+label+'</small></td><td data-scenario-history-pct>—</td><td data-scenario-history-pnl>—</td><td><input class="portfolio-target-input" aria-label="Prezzo obiettivo '+label+' in USD" inputmode="decimal" type="text" autocomplete="off" data-portfolio-target="'+key+'" value="'+esc(String(targets[key]??''))+'" placeholder="Prezzo"></td><td data-scenario-value>—</td><td data-scenario-from-now>—</td><td data-scenario-pnl>—</td><td data-scenario-pct>—</td></tr>').join('')+
+ '</tbody></table></div><p id="portfolioScenarioHistoryStatus" class="portfolio-scenario-note" role="status"></p><p class="notice">Simulazione, non previsione: il prezzo è scelto da te e non implica che sarà raggiunto entro il periodo. Lo storico applica la quantità di oggi ai prezzi osservati, non ricostruisce le operazioni passate. 1g e 1d indicano entrambi un giorno; 1M = 30 giorni. Importi senza commissioni o imposte. Prezzi USDT trattati come approssimazione USD, se indicato. Obiettivi salvati in questo browser.</p></section>';
+}
+function patchPortfolioScenario(){
+ if(state.page!=='portfolio'||!$('#portfolioScenario'))return;
+ const id=portfolioScenarioCoin(),position=portfolioScenarioPosition(id),q=quote(id),current=Number(q?.value);
+ const validCurrent=Number.isFinite(current)&&current>0&&['USD','USDT'].includes(String(q?.currency||'USD').toUpperCase());
+ const stamp=Date.parse(q?.time),quoteLabel=$('#portfolioScenarioQuote');
+ if(quoteLabel)quoteLabel.textContent=validCurrent?'Ultima quotazione: '+portfolioUnitUsd(current)+(q?.currency==='USDT'?' (USDT ≈ USD)':'')+' · '+String(q?.source||'Mercato')+' · '+(Number.isFinite(stamp)?portfolioScenarioDate(stamp/1000)+(Date.now()-stamp>180000?' · non live':''):'orario non disponibile'):'Quotazione di mercato non disponibile.';
+ const entry=portfolioScenarioHistory.get(id),status=$('#portfolioScenarioHistoryStatus');
+ if(status)status.textContent=entry?.loading?'Caricamento storico reale…':entry?.series?.length?'Storico: fonte e orari nella descrizione delle variazioni. — indica dati insufficienti.':'Storico non disponibile. Riprova con Aggiorna storico.';
+ for(const [key,label,seconds,tol] of PORTFOLIO_SCENARIO_PERIODS){
+  const row=$('#portfolioScenario tr[data-scenario-period="'+key+'"]');if(!row)continue;
+  const hist=portfolioScenarioHistorical(entry?.series,seconds,tol,position.qty);
+  const input=row.querySelector('[data-portfolio-target]'),raw=input?.value??'',target=parsePortfolioNumber(raw),v=portfolioScenarioMath(position.qty,target,validCurrent?current:null,position.invested);
+  if(input)input.setAttribute('aria-invalid',String(!!String(raw).trim()&&(!Number.isFinite(target)||target<=0)));
+  for(const [selector,value,percent] of [['[data-scenario-history-pct]',hist?.pct??null,true],['[data-scenario-history-pnl]',hist?.delta??null,false],['[data-scenario-value]',v.value,false],['[data-scenario-from-now]',v.fromNow,false],['[data-scenario-pnl]',v.pnl,false],['[data-scenario-pct]',v.pct,true]]){
+   const cell=row.querySelector(selector);if(!cell)continue;
+   cell.textContent=selector==='[data-scenario-value]'?portfolioUsd(value===null?NaN:value):portfolioScenarioSigned(value,percent);
+   if(selector!=='[data-scenario-value]')setMovementClass(cell,value===null?NaN:value);
+   if(selector.includes('history'))cell.title=hist?hist.source+' · '+portfolioScenarioDate(hist.start)+' → '+portfolioScenarioDate(hist.time)+(Date.now()/1000-hist.time>900?' · storico non recente':''):'Storico insufficiente';
+  }
+  const cell=row.querySelector('[data-scenario-history-pct]');
+  if(cell&&hist){const small=document.createElement('small');small.textContent=hist.source+' · al '+portfolioScenarioDate(hist.time);cell.appendChild(small);}
+ }
+}
+async function loadPortfolioScenarioHistory(force=false){
+ if(state.page!=='portfolio'||!$('#portfolioScenario'))return;
+ const id=portfolioScenarioCoin(),asset=ASSET_BY_ID[id];if(!asset)return;
+ const existing=portfolioScenarioHistory.get(id);
+ if(!force&&(existing?.loading||existing&&Date.now()-existing.loaded<180000)){patchPortfolioScenario();return;}
+ const entry={loading:true,series:existing?.series||[],loaded:0};
+ portfolioScenarioHistory.set(id,entry);patchPortfolioScenario();
+ const now=Math.floor(Date.now()/1000),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6500);
+ const request=async url=>{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+ const jobs=[];
+ if(asset.coingeckoId&&id!=='ore'){
+  const key='coingecko:'+asset.coingeckoId,root='https://coins.llama.fi/chart/'+encodeURIComponent(key);
+  for(const [step,span,period] of [[300,315,'5m'],[3600,770,'1h']]){
+   jobs.push(request(root+'?start='+(now-step*(span-1))+'&span='+span+'&period='+period).then(j=>({source:'DefiLlama · USD · '+period,points:portfolioScenarioPoints(j?.coins?.[key]?.prices)})));
+  }
+  jobs.push(request('./chart-history/crypto/intraday/'+encodeURIComponent(id)+'.json?v='+Math.floor(now/1800)).then(j=>({source:String(j?.source||'Archivio USD'),points:j?.id===id&&j?.coingeckoId===asset.coingeckoId?portfolioScenarioPoints(Object.values(j.periods||{}).flat()):[]})));
+ }else if(id==='ore'){
+  jobs.push(request('./ore-chart-history.json?v='+Math.floor(now/300)).then(j=>{
+   if(j?.mint!=='oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp'||j?.pair!=='ORE/USDT')return {points:[]};
+   return {source:'LBank ORE/USDT · chiusure (USDT ≈ USD)',points:portfolioScenarioPoints(Object.values(j.sets||{}).flatMap(set=>Array.isArray(set?.candles)?set.candles:[]).map(r=>[r[0],r[4]]))};
+  }));
+ }
+ const results=await Promise.allSettled(jobs);clearTimeout(timer);
+ if(portfolioScenarioHistory.get(id)!==entry)return;
+ const series=results.filter(r=>r.status==='fulfilled'&&r.value.points.length>=2).map(r=>r.value);
+ portfolioScenarioHistory.set(id,{series,loaded:Date.now(),loading:false});if(portfolioScenarioCoin()===id)patchPortfolioScenario();
+}
+function setPortfolioScenarioTarget(input){
+ const id=portfolioScenarioCoin(),key=input.dataset.portfolioTarget,raw=input.value.trim(),value=parsePortfolioNumber(raw);
+ if(!PORTFOLIO_SCENARIO_PERIODS.some(p=>p[0]===key))return;
+ const saved={...(portfolioScenarioTargets[id]||{})};
+ if(!raw)delete saved[key];else if(Number.isFinite(value)&&value>0)saved[key]=value;else{patchPortfolioScenario();return;}
+ portfolioScenarioTargets[id]=saved;save('portfolio-scenario-targets',portfolioScenarioTargets);patchPortfolioScenario();
+}
+
 function portfolioPage(){
  const total=portfolioTotals(),editing=Number.isInteger(portfolioEditIndex)&&
   portfolioEditIndex>=0&&portfolioEditIndex<state.holdings.length;
@@ -3586,13 +3699,13 @@ function portfolioPage(){
    '<small class="portfolio-quote-status">'+esc(r.source)+(r.source==='Manuale'?' · non live':'')+'</small></td>'+
    '<td data-portfolio-value="'+r.index+'">'+portfolioUsd(r.value)+'</td>'+
    '<td data-portfolio-pnl="'+r.index+'" class="'+(r.pnl!==null?trendClass(r.pnl):'color-unknown')+'">'+portfolioUsd(r.pnl)+'</td>'+
-   '<td><div class="portfolio-row-actions"><button class="btn btn-small" type="button" data-edit-holding="'+r.index+'">Modifica</button>'+
+   '<td><div class="portfolio-row-actions">'+(a?.group==='crypto'?'<button class="btn btn-small" type="button" data-portfolio-scenario-asset="'+esc(a.id)+'">Obiettivi</button>':'')+'<button class="btn btn-small" type="button" data-edit-holding="'+r.index+'">Modifica</button>'+
    '<button class="btn btn-small" type="button" data-delete-holding="'+r.index+'">Rimuovi</button></div></td></tr>';
  }).join('')+'</tbody></table></div>':
  '<div class="empty-state"><h3>Nessuna posizione</h3><p>Seleziona uno strumento, inserisci la quantità e il prezzo medio di acquisto oppure l’importo investito.</p></div>')+
  portfolioStorageWarning()+
  '<p class="notice">Le posizioni sono salvate soltanto in questo browser. Puoi inserire manualmente il prezzo medio di acquisto (USD) oppure il totale investito: i due valori si sincronizzano in base alla quantità. Profitto/perdita = valore attuale meno capitale investito. I dati di carico precedenti vengono conservati. Le quotazioni possono essere ritardate; commissioni, imposte e cambi valutari non sono inclusi.</p>'+
- '</section>';
+ '</section>'+portfolioScenarioMarkup();
 }
 const SEC_CATEGORIES=[
  ['all','Tutte le notizie'],['press','Comunicati'],['speeches','Discorsi e dichiarazioni'],
@@ -6034,6 +6147,7 @@ function render(){
   main.innerHTML='<section class="panel" style="padding:24px"><h2>Impossibile mostrare questa sezione</h2><p>Riprova a ricaricare la pagina. I servizi dati sono indipendenti dalla dashboard.</p></section>';
  }
  if(state.page==='priceboard')window.VertexPriceBoard?.paint();
+ if(state.page==='portfolio'){patchPortfolioScenario();void loadPortfolioScenarioHistory();}
  if(state.page==='markets')window.VertexHeatmap?.activate();
  if(['markets','workspace'].includes(state.page))
   requestAnimationFrame(observeMarketCryptoHistoryPreviews);
@@ -9633,7 +9747,9 @@ function setupEvents(){
    savePortfolioForm($('#portfolioForm'));
    return;
   }
-  if(btn.dataset.portfolioRefresh){fetchQuotes(true);return;}
+  if(btn.dataset.portfolioScenarioRefresh){void loadPortfolioScenarioHistory(true);return;}
+   if(btn.dataset.portfolioScenarioAsset){portfolioScenarioAsset=btn.dataset.portfolioScenarioAsset;portfolioScenarioQuantity='';render();$('#portfolioScenario')?.scrollIntoView({block:'start',behavior:'smooth'});return;}
+   if(btn.dataset.portfolioRefresh){fetchQuotes(true);return;}
   if(btn.dataset.portfolioCancel){
    portfolioEditIndex=-1;render();return;
   }
@@ -9686,6 +9802,8 @@ function setupEvents(){
    }
    return;
   }
+  if(e.target.id==='portfolioScenarioAsset'){portfolioScenarioAsset=e.target.value;portfolioScenarioQuantity='';render();return;}
+  if(e.target.dataset?.portfolioTarget){setPortfolioScenarioTarget(e.target);return;}
   if(e.target.id==='holdingAsset'){
    e.target.removeAttribute('aria-invalid');
    const message=$('#portfolioFormFeedback');
@@ -9695,6 +9813,8 @@ function setupEvents(){
   }
  });
  $('#pageContainer').addEventListener('input',e=>{
+  if(e.target.id==='portfolioScenarioQty'){portfolioScenarioQuantity=e.target.value;patchPortfolioScenario();return;}
+  if(e.target.dataset?.portfolioTarget){setPortfolioScenarioTarget(e.target);return;}
   if(e.target.closest('#portfolioForm')){
    e.target.removeAttribute('aria-invalid');
    const message=$('#portfolioFormFeedback');
