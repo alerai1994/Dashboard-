@@ -1420,4 +1420,8 @@ assert(read('script.js').includes('data-portfolio-target'));
 
 assert(read('script.js').includes("['1Y','1 anno (365 giorni)',31536000,172800]"));
 assert(read('script.js').includes("[86400,370,'1d']"));
-assert(read('script.js').includes('for(const days of [30,365])'));
+assert(read('script.js').includes('for(const days of [1,7,31,365])'));
+
+assert(read('script.js').includes("['5m','300'],['1h','200'],['1d','370']"));
+assert(read('script.js').includes('function portfolioScenarioTickerDay('));
+assert(read('script.js').includes('if(!document.hidden)void loadPortfolioScenarioHistory();'));
