@@ -1425,3 +1425,8 @@ assert(read('script.js').includes('for(const days of [1,7,31,365])'));
 assert(read('script.js').includes("['5m','300'],['1h','200'],['1d','370']"));
 assert(read('script.js').includes('function portfolioScenarioTickerDay('));
 assert(read('script.js').includes('if(!document.hidden)void loadPortfolioScenarioHistory();'));
+
+assert(read('script.js').includes("price_change_percentage:'1h,24h,7d,30d,1y'"));
+assert(read('script.js').includes('function portfolioReportedPeriod('));
+assert(read('script.js').includes('c.localId===id&&c.id===asset.coingeckoId'));
+assert(read('.github/scripts/crypto-heatmap-data.py').includes('"price_change_percentage":"1h,24h,7d,30d,1y"'));

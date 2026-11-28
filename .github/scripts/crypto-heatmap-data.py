@@ -61,7 +61,7 @@ def verified_image(url):
 def fetch_group(ids):
     query=urlencode({"vs_currency":"usd","ids":",".join(ids),
                      "order":"market_cap_desc","per_page":"250","page":"1",
-                     "sparkline":"false","price_change_percentage":"24h"})
+                     "sparkline":"false","price_change_percentage":"1h,24h,7d,30d,1y"})
     req=Request(HOSTS[0]+"/coins/markets?"+query,headers=HEADERS)
     try:
         with urlopen(req,timeout=25) as response:
@@ -136,6 +136,28 @@ def observed_24h_change(coin_id, now_ts):
         return None
 
 
+def portfolio_period_returns(raw):
+    """Provider-reported rolling returns, paired with the same quote and timestamp."""
+    price=positive(raw.get("current_price"))
+    stamp=raw.get("last_updated")
+    try:
+        observed=datetime.fromisoformat(stamp.replace("Z","+00:00"))
+        if observed.tzinfo is None or observed.timestamp()<=0 or observed.timestamp()>time.time()+60:
+            return None
+    except (AttributeError,TypeError,ValueError,OverflowError,OSError):
+        return None
+    if price is None:return None
+    changes={}
+    for period in ("1h","24h","7d","30d","1y"):
+        value=raw.get("price_change_percentage_"+period+"_in_currency")
+        if period=="24h" and value is None:value=raw.get("price_change_percentage_24h")
+        try:
+            n=float(value)
+            if math.isfinite(n) and n>-100:changes[period]=n
+        except (ValueError,TypeError,OverflowError):pass
+    return {"price":price,"observedAt":stamp,"changes":changes,
+            "source":"CoinGecko · coins/markets · USD"} if changes else None
+
 def normalized(ident,cg,raw,now):
     price=positive(raw.get("current_price"))
     image=verified_image(raw.get("image"))
@@ -153,7 +175,8 @@ def normalized(ident,cg,raw,now):
             "price":price,"change":movement,"marketCap":market_cap,"volume":volume,
             "rank":rank if isinstance(rank,int) and rank>0 else None,
             "image":image,"observedAt":now if price is not None else None,
-            "source":"CoinGecko · coins/markets"}
+            "source":"CoinGecko · coins/markets",
+            "periodReturns":portfolio_period_returns(raw)}
 
 def record_verified_observation(item, prior, now):
     """Retain real observed snapshots and derive 24h variation when supported.
@@ -218,6 +241,10 @@ def main():
                         item[key]=previous_item.get(key)
                 if not item["image"] and previous_item:
                     item["image"]=verified_image(previous_item.get("image"))
+                if previous_item and previous_item.get("id")==cg:
+                    prior_returns=previous_item.get("periodReturns")
+                    if not item.get("periodReturns") and isinstance(prior_returns,dict):
+                        item["periodReturns"]=prior_returns
                 result[ident]=item
                 fetched+=1
         if start+35<len(cg_ids):time.sleep(5.0)

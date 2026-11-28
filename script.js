@@ -3573,6 +3573,33 @@ function portfolioScenarioTickerDay(q,qty,now=Date.now()){
  if(!Number.isFinite(prev)||delta!==null&&!Number.isFinite(delta))return null;
  return {pct,delta,time:stamp/1000,start:stamp/1000-86400,source:String(q.source||'Quotazione mercato')+' · variazione 24h'+(q.currency==='USDT'?' (USDT ≈ USD)':''),distance:0};
 }
+// Same-quote reported rolling changes cover the entire catalog without relying on an exchange listing.
+const PORTFOLIO_RETURN_KEYS={'1h':'1h','1g':'24h','1s':'7d','1M':'30d','1Y':'1y'};
+function portfolioProviderReturns(raw){
+ if(!raw||typeof raw!=='object')return null;
+ const price=raw.current_price,observedAt=raw.last_updated,changes={};
+ for(const p of Object.values(PORTFOLIO_RETURN_KEYS)){
+  const n=raw['price_change_percentage_'+p+'_in_currency']??(p==='24h'?raw.price_change_percentage_24h:null);
+  if(typeof n==='number'&&Number.isFinite(n)&&n>-100)changes[p]=n;
+ }
+ return {price,observedAt,changes,source:'CoinGecko · API · USD'};
+}
+function portfolioReportedPeriod(data,key,qty,now=Date.now()){
+ const pct=data?.changes?.[PORTFOLIO_RETURN_KEYS[key]],price=data?.price,stamp=Date.parse(data?.observedAt);
+ if(typeof price!=='number'||!Number.isFinite(price)||price<=0||typeof pct!=='number'||!Number.isFinite(pct)||pct<=-100||!Number.isFinite(stamp)||stamp<=0||stamp>now+60000)return null;
+ const duration=PORTFOLIO_SCENARIO_PERIODS.find(p=>p[0]===key)?.[2],prev=price/(1+pct/100);
+ const delta=Number.isFinite(qty)&&qty>0?(price-prev)*qty:null;
+ if(!duration||!Number.isFinite(prev)||delta!==null&&!Number.isFinite(delta))return null;
+ return {pct,delta,time:stamp/1000,start:stamp/1000-duration,source:String(data.source||'CoinGecko')+' · variazione '+PORTFOLIO_RETURN_KEYS[key],distance:0};
+}
+let portfolioCatalogReturnsCache=null;
+function portfolioCatalogReturns(){
+ const now=Date.now();
+ if(portfolioCatalogReturnsCache&&now-portfolioCatalogReturnsCache.at<120000)return portfolioCatalogReturnsCache.promise;
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),5500);
+ const promise=fetch('./crypto-heatmap-data.json?v='+Math.floor(now/120000),{cache:'no-store',signal:controller.signal}).then(r=>r.ok?r.json():null).then(j=>Array.isArray(j?.coins)?j.coins:[]).catch(()=>[]).finally(()=>clearTimeout(timer));
+ portfolioCatalogReturnsCache={at:now,promise};return promise;
+}
 function portfolioScenarioSigned(value,percent=false){
  if(value===null||!Number.isFinite(value))return '—';
  return (value>0?'+':'')+(percent?value.toLocaleString('it-IT',{maximumFractionDigits:2,minimumFractionDigits:2})+'%':portfolioUsd(value));
@@ -3594,12 +3621,13 @@ function patchPortfolioScenario(){
  const stamp=Date.parse(q?.time),quoteLabel=$('#portfolioScenarioQuote');
  if(quoteLabel)quoteLabel.textContent=validCurrent?'Ultima quotazione: '+portfolioUnitUsd(current)+(q?.currency==='USDT'?' (USDT ≈ USD)':'')+' · '+String(q?.source||'Mercato')+' · '+(Number.isFinite(stamp)?portfolioScenarioDate(stamp/1000)+(Date.now()-stamp>180000?' · non live':''):'orario non disponibile'):'Quotazione di mercato non disponibile.';
  const entry=portfolioScenarioHistory.get(id),status=$('#portfolioScenarioHistoryStatus');
- if(status)status.textContent=entry?.loading?'Caricamento storico reale…':entry?.series?.length?'Storico: fonte e orari nella descrizione delle variazioni. — indica dati insufficienti.':'Storico non disponibile. Riprova con Aggiorna storico.';
+ if(status)status.textContent=entry?.loading?'Caricamento storico reale…':(entry?.series?.length||entry?.reported?.length)?'Storico e variazioni del provider: fonte e orari per ogni periodo. — indica dati insufficienti.':'Storico non disponibile. Riprova con Aggiorna storico.';
  for(const [key,label,seconds,tol] of PORTFOLIO_SCENARIO_PERIODS){
   const row=$('#portfolioScenario tr[data-scenario-period="'+key+'"]');if(!row)continue;
   const history=portfolioScenarioHistorical(entry?.series,seconds,tol,position.qty);
   const ticker=key==='1g'?portfolioScenarioTickerDay(q,position.qty):null;
-  const hist=ticker&&(!history||ticker.time>history.time)?ticker:history;
+  const reported=(entry?.reported||[]).map(data=>portfolioReportedPeriod(data,key,position.qty)).filter(Boolean).sort((a,b)=>b.time-a.time)[0];
+  const hist=[history,ticker,reported].filter(Boolean).sort((a,b)=>b.time-a.time||a.distance-b.distance)[0]||null;
   const input=row.querySelector('[data-portfolio-target]'),raw=input?.value??'',target=parsePortfolioNumber(raw),v=portfolioScenarioMath(position.qty,target,validCurrent?current:null,position.invested);
   if(input)input.setAttribute('aria-invalid',String(!!String(raw).trim()&&(!Number.isFinite(target)||target<=0)));
   for(const [selector,value,percent] of [['[data-scenario-history-pct]',hist?.pct??null,true],['[data-scenario-history-pnl]',hist?.delta??null,false],['[data-scenario-value]',v.value,false],['[data-scenario-from-now]',v.fromNow,false],['[data-scenario-pnl]',v.pnl,false],['[data-scenario-pct]',v.pct,true]]){
@@ -3617,11 +3645,30 @@ async function loadPortfolioScenarioHistory(force=false){
  const id=portfolioScenarioCoin(),asset=ASSET_BY_ID[id];if(!asset)return;
  const existing=portfolioScenarioHistory.get(id);
  if(!force&&(existing?.loading||existing&&Date.now()-existing.loaded<180000))return;
- const entry={loading:true,series:existing?.series||[],loaded:0};
+ const entry={loading:true,series:existing?.series||[],reported:existing?.reported||[],loaded:0};
  portfolioScenarioHistory.set(id,entry);patchPortfolioScenario();
  const now=Math.floor(Date.now()/1000),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),9000);
  const request=async url=>{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
  const jobs=[];
+ const reports=[];
+ const acceptReport=data=>{
+  if(portfolioScenarioHistory.get(id)!==entry||!data)return;
+  if(!PORTFOLIO_SCENARIO_PERIODS.some(p=>portfolioReportedPeriod(data,p[0],null)))return;
+  reports.push(data);entry.reported=reports.concat(existing?.reported||[]);
+  if(portfolioScenarioCoin()===id)patchPortfolioScenario();
+ };
+ if(asset.coingeckoId){
+  jobs.push(portfolioCatalogReturns().then(rows=>{
+   const row=rows.find(c=>c.localId===id&&c.id===asset.coingeckoId);
+   if(row?.periodReturns)acceptReport(row.periodReturns);
+   return {source:'Archivio CoinGecko · prezzi osservati USD',points:portfolioScenarioPoints(row?.priceObservations)};
+  }));
+  jobs.push(request('https://api.coingecko.com/api/v3/coins/markets?'+new URLSearchParams({vs_currency:'usd',ids:asset.coingeckoId,per_page:'1',page:'1',sparkline:'false',price_change_percentage:'1h,24h,7d,30d,1y'})).then(rows=>{
+   const raw=Array.isArray(rows)?rows.find(c=>c.id===asset.coingeckoId):null;
+   if(raw)acceptReport(portfolioProviderReturns(raw));
+   return {points:[]};
+  }));
+ }
  if(asset.coingeckoId&&id!=='ore'){
   const key='coingecko:'+asset.coingeckoId,root='https://coins.llama.fi/chart/'+encodeURIComponent(key);
   for(const [step,span,period] of [[300,315,'5m'],[3600,193,'1h'],[86400,40,'1d'],[86400,370,'1d']]){
@@ -3651,7 +3698,7 @@ async function loadPortfolioScenarioHistory(force=false){
   if(portfolioScenarioCoin()===id)patchPortfolioScenario();
  })));clearTimeout(timer);
  if(portfolioScenarioHistory.get(id)!==entry)return;
- portfolioScenarioHistory.set(id,{series:received.length?received:existing?.series||[],loaded:Date.now(),loading:false});if(portfolioScenarioCoin()===id)patchPortfolioScenario();
+ portfolioScenarioHistory.set(id,{series:received.length?received:existing?.series||[],reported:reports.length?reports:existing?.reported||[],loaded:Date.now(),loading:false});if(portfolioScenarioCoin()===id)patchPortfolioScenario();
 }
 function setPortfolioScenarioTarget(input){
  const id=portfolioScenarioCoin(),key=input.dataset.portfolioTarget,raw=input.value.trim(),value=parsePortfolioNumber(raw);
