@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T04:13:54.317827+00:00",
+  "updatedAt": "2026-11-28T13:20:40.437096+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -98,11 +98,11 @@
     },
     "BBC Business": {
       "ok": true,
-      "items": 40
+      "items": 39
     },
     "BBC World": {
       "ok": true,
-      "items": 22
+      "items": 24
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 10
+      "items": 12
     },
     "Federal Reserve": {
       "ok": true,
@@ -118,7 +118,7 @@
     },
     "NY Times Business": {
       "ok": true,
-      "items": 49
+      "items": 48
     },
     "NY Times World": {
       "ok": true,
@@ -126,7 +126,7 @@
     },
     "NY Times Technology": {
       "ok": true,
-      "items": 25
+      "items": 23
     },
     "MIT Technology Review": {
       "ok": true,
@@ -135,16 +135,250 @@
   },
   "items": [
     {
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T13:02:39+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "date": "2026-11-28T13:02:18+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T13:02:10+00:00",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T12:49:44+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Americans are spending 2.1% more than in June but getting less than 1% more for their money",
+      "url": "https://cryptoslate.com/us-saving-rate-october-income-medicare-rebate/",
+      "date": "2026-11-28T12:40:09+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Donald Trump-backed WLFI loses nearly half a billion dollars in market value as USD1 breaks peg",
+      "url": "https://cryptoslate.com/donald-trump-backed-wlfi-loses-nearly-half-a-billion-dollars-in-market-value-as-usd1-breaks-peg/",
+      "date": "2026-11-28T12:12:42+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Christmas market 'absolutely vital' for businesses",
+      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T12:09:09+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Poundland closure 'big loss' for former mining town",
+      "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T12:07:08+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "The outsider from Cannes shaking up France’s presidential race",
+      "url": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9?syn-25a6b1a6=1",
+      "date": "2026-11-28T12:00:03+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T11:35:34+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+      "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
+      "date": "2026-11-28T11:26:45+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Retail Therapy",
+      "url": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
+      "date": "2026-11-28T11:19:47+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
+      "url": "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
+      "date": "2026-11-28T11:00:35+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Behind the Story: Canada’s Border Rules Are Splitting Up Haitian Families",
+      "url": "https://www.nytimes.com/2026/11/28/world/canada/us-border-haitian-families-third-safe-country.html",
+      "date": "2026-11-28T11:00:08+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T10:34:58+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+      "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-11-28T10:31:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+      "date": "2026-11-28T10:02:15+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+      "date": "2026-11-28T10:00:44+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
+      "url": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
+      "date": "2026-11-28T10:00:44+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html",
+      "date": "2026-11-28T10:00:23+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "date": "2026-11-28T09:32:51+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Saudi oil shows why the next OPEC+ production increase could deliver less than markets expect",
+      "url": "https://cryptoslate.com/saudi-oil-hormuz-bypass-kuwait-opec-quotas/",
+      "date": "2026-11-28T08:30:05+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+      "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-11-28T07:43:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T07:31:14+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Butcher blames costs for closure after 127 years",
+      "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T07:18:47+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+      "date": "2026-11-28T05:01:18+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+      "date": "2026-11-28T05:01:10+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
+      "date": "2026-11-28T05:01:05+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+      "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:41+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "US military repelled drones at RAF base",
+      "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:41+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
+      "url": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:41+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "The mathematicians living through an AI revolution",
+      "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:32+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Pedro Sánchez: the partisan warrior fighting to the last",
+      "url": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:32+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "‘Only in America’ and other good lies",
+      "url": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:32+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Five US multinationals pay more tax to Ireland than anywhere else",
+      "url": "https://www.ft.com/content/ec489542-0968-45d7-9dd7-985ad679f9b2?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:15+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "AI agents are coming for big business",
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+      "date": "2026-11-28T05:00:14+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "BNB Chain’s new blockchain could make the same PancakeSwap trade 27% more expensive",
+      "url": "https://cryptoslate.com/bnb-chains-new-blockchain-could-make-the-same-pancakeswap-trade-27-more-expensive/",
+      "date": "2026-11-28T04:50:27+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Eight killed in Peruvian military helicopter crash",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T04:19:16+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T04:13:45+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
+      "date": "2026-11-28T04:11:00+00:00",
+      "source": "The Block"
+    },
+    {
       "title": "Binance withdrawals are back after October’s hack and here’s why yours might still be blocked",
       "url": "https://cryptoslate.com/binance-withdrawals-are-back-after-octobers-hack-and-heres-why-yours-might-still-be-blocked/",
       "date": "2026-11-28T02:10:31+00:00",
       "source": "CryptoSlate"
-    },
-    {
-      "title": "Princess Kate’s Cancer Documentary ‘Heal’: 3 Takeaways",
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-      "date": "2026-11-28T01:35:00+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
@@ -153,7 +387,7 @@
       "source": "BBC Technology"
     },
     {
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
+      "title": "Nigeria's acting legend who was loved across Africa and beyond",
       "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T01:20:35+00:00",
       "source": "BBC World"
@@ -195,7 +429,7 @@
       "source": "NY Times World"
     },
     {
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T00:05:17+00:00",
       "source": "BBC World"
@@ -3526,7 +3760,7 @@
       "title": "Blanche Downplays Questions Over Nvidia as Investigators Examine Company’s Customers",
       "url": "https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html",
       "date": "2026-11-24T23:27:37+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "‘Carthage Resident Al Gore’ Buys His Hometown Tennessee Newspaper",
@@ -5006,12 +5240,6 @@
       "source": "Celestia Blog",
       "project": "TIA",
       "official": true
-    },
-    {
-      "title": "'I live with a ghost' - inside the haunted homes attracting bargain hunters",
-      "url": "https://www.bbc.co.uk/news/articles/cqwy78elyrlzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-10-29T09:30:03+00:00",
-      "source": "BBC Business"
     }
   ]
 }
