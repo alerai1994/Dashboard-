@@ -1417,3 +1417,7 @@ assert(liveVoiceSource.includes('const systemPrompt=priorityVoice+effectivePromp
 assert(read('script.js').includes('function portfolioScenarioMath('));
 assert(read('script.js').includes('function portfolioScenarioHistorical('));
 assert(read('script.js').includes('data-portfolio-target'));
+
+assert(read('script.js').includes("['1Y','1 anno (365 giorni)',31536000,172800]"));
+assert(read('script.js').includes("[86400,370,'1d']"));
+assert(read('script.js').includes('for(const days of [30,365])'));

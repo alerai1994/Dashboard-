@@ -3525,7 +3525,7 @@ function persistPortfolio(next){
  }
 }
 
-const PORTFOLIO_SCENARIO_PERIODS=[['1h','1 ora',3600,600],['1g','1 giorno / 1d',86400,3600],['1s','1 settimana',604800,10800],['1M','1 mese (30 giorni)',2592000,21600]];
+const PORTFOLIO_SCENARIO_PERIODS=[['1h','1 ora',3600,600],['1g','1 giorno / 1d',86400,3600],['1s','1 settimana',604800,10800],['1M','1 mese (30 giorni)',2592000,86400],['1Y','1 anno (365 giorni)',31536000,172800]];
 let portfolioScenarioAsset='',portfolioScenarioQuantity='';
 const portfolioScenarioHistory=new Map();
 const portfolioScenarioTargets=(()=>{const saved=load('portfolio-scenario-targets',{});return saved&&typeof saved==='object'&&!Array.isArray(saved)?saved:{}})();
@@ -3560,7 +3560,8 @@ function portfolioScenarioHistorical(series,seconds,tolerance,qty){
   if(!first||first.t>=last.t||Math.abs(first.t-target)>tolerance)continue;
   const pct=(last.p/first.p-1)*100,delta=Number.isFinite(qty)&&qty>0?(last.p-first.p)*qty:null;
   if(!Number.isFinite(pct)||delta!==null&&!Number.isFinite(delta))continue;
-  if(!best||last.t>best.time)best={pct,delta,time:last.t,start:first.t,source:entry.source};
+  const distance=Math.abs(first.t-target);
+  if(!best||last.t>best.time||(last.t===best.time&&distance<best.distance))best={pct,delta,time:last.t,start:first.t,source:entry.source,distance};
  }
  return best;
 }
@@ -3576,7 +3577,7 @@ function portfolioScenarioMarkup(){
  '<div class="portfolio-scenario-fields"><div class="form-field"><label for="portfolioScenarioAsset">Criptovaluta</label><select id="portfolioScenarioAsset">'+opts+'</select></div><div class="form-field"><label for="portfolioScenarioQty">'+(position.owned?'Quantità in portafoglio':'Quantità ipotetica')+'</label><input id="portfolioScenarioQty" type="text" inputmode="decimal" value="'+esc(position.owned?String(position.qty):portfolioScenarioQuantity)+'" placeholder="Es. 100"'+(position.owned?' readonly':'')+'></div></div>'+
  '<p id="portfolioScenarioQuote" class="portfolio-scenario-note"></p><div class="data-table-scroll"><table class="data-table portfolio-scenario-table"><thead><tr><th>Periodo</th><th>Variazione storica</th><th>P/L storico stimato</th><th>Prezzo obiettivo (USD)</th><th>Valore a obiettivo</th><th>Guadagno/perdita da ora</th><th>P/L sul capitale investito</th><th>Variazione necessaria</th></tr></thead><tbody>'+
  PORTFOLIO_SCENARIO_PERIODS.map(([key,label])=>'<tr data-scenario-period="'+key+'"><td><strong>'+key+'</strong><small>'+label+'</small></td><td data-scenario-history-pct>—</td><td data-scenario-history-pnl>—</td><td><input class="portfolio-target-input" aria-label="Prezzo obiettivo '+label+' in USD" inputmode="decimal" type="text" autocomplete="off" data-portfolio-target="'+key+'" value="'+esc(String(targets[key]??''))+'" placeholder="Prezzo"></td><td data-scenario-value>—</td><td data-scenario-from-now>—</td><td data-scenario-pnl>—</td><td data-scenario-pct>—</td></tr>').join('')+
- '</tbody></table></div><p id="portfolioScenarioHistoryStatus" class="portfolio-scenario-note" role="status"></p><p class="notice">Simulazione, non previsione: il prezzo è scelto da te e non implica che sarà raggiunto entro il periodo. Lo storico applica la quantità di oggi ai prezzi osservati, non ricostruisce le operazioni passate. 1g e 1d indicano entrambi un giorno; 1M = 30 giorni. Importi senza commissioni o imposte. Prezzi USDT trattati come approssimazione USD, se indicato. Obiettivi salvati in questo browser.</p></section>';
+ '</tbody></table></div><p id="portfolioScenarioHistoryStatus" class="portfolio-scenario-note" role="status"></p><p class="notice">Simulazione, non previsione: il prezzo è scelto da te e non implica che sarà raggiunto entro il periodo. Lo storico applica la quantità di oggi ai prezzi osservati, non ricostruisce le operazioni passate. 1g e 1d indicano entrambi un giorno; 1M = 30 giorni; 1Y = 365 giorni. Importi senza commissioni o imposte. Prezzi USDT trattati come approssimazione USD, se indicato. Obiettivi salvati in questo browser.</p></section>';
 }
 function patchPortfolioScenario(){
  if(state.page!=='portfolio'||!$('#portfolioScenario'))return;
@@ -3608,19 +3609,27 @@ async function loadPortfolioScenarioHistory(force=false){
  if(!force&&(existing?.loading||existing&&Date.now()-existing.loaded<180000)){patchPortfolioScenario();return;}
  const entry={loading:true,series:existing?.series||[],loaded:0};
  portfolioScenarioHistory.set(id,entry);patchPortfolioScenario();
- const now=Math.floor(Date.now()/1000),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6500);
+ const now=Math.floor(Date.now()/1000),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),9000);
  const request=async url=>{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
  const jobs=[];
  if(asset.coingeckoId&&id!=='ore'){
   const key='coingecko:'+asset.coingeckoId,root='https://coins.llama.fi/chart/'+encodeURIComponent(key);
-  for(const [step,span,period] of [[300,315,'5m'],[3600,770,'1h']]){
+  for(const [step,span,period] of [[300,315,'5m'],[3600,193,'1h'],[86400,40,'1d'],[86400,370,'1d']]){
    jobs.push(request(root+'?start='+(now-step*(span-1))+'&span='+span+'&period='+period).then(j=>({source:'DefiLlama · USD · '+period,points:portfolioScenarioPoints(j?.coins?.[key]?.prices)})));
   }
   jobs.push(request('./chart-history/crypto/intraday/'+encodeURIComponent(id)+'.json?v='+Math.floor(now/1800)).then(j=>({source:String(j?.source||'Archivio USD'),points:j?.id===id&&j?.coingeckoId===asset.coingeckoId?portfolioScenarioPoints(Object.values(j.periods||{}).flat()):[]})));
+  // Daily observations are requested separately: a truncated hourly series cannot cover 30 or 365 days.
+  for(const days of [30,365]){
+   const url='https://api.coingecko.com/api/v3/coins/'+encodeURIComponent(asset.coingeckoId)+'/market_chart?vs_currency=usd&days='+days+'&interval=daily';
+   jobs.push(request(url).then(j=>({source:'CoinGecko · USD · giornaliero',points:portfolioScenarioPoints(j?.prices)})));
+  }
+  const pair=CHART_APPROVED_BINANCE_SPOT[id];
+  if(pair)jobs.push(request('https://data-api.binance.vision/api/v3/klines?'+new URLSearchParams({symbol:pair,interval:'1d',limit:'370'})).then(j=>({source:'Binance Spot · '+pair+' · chiusure giornaliere (USDT ≈ USD)',points:portfolioScenarioPoints(Array.isArray(j)?j.filter(r=>Array.isArray(r)&&Number(r[6])<=Date.now()).map(r=>[r[6],r[4]]):[])})));
+
  }else if(id==='ore'){
   jobs.push(request('./ore-chart-history.json?v='+Math.floor(now/300)).then(j=>{
    if(j?.mint!=='oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp'||j?.pair!=='ORE/USDT')return {points:[]};
-   return {source:'LBank ORE/USDT · chiusure (USDT ≈ USD)',points:portfolioScenarioPoints(Object.values(j.sets||{}).flatMap(set=>Array.isArray(set?.candles)?set.candles:[]).map(r=>[r[0],r[4]]))};
+   return {source:'LBank ORE/USDT · chiusure (USDT ≈ USD)',points:portfolioScenarioPoints(Object.entries(j.sets||{}).flatMap(([name,set])=>{const step={minute1:60,minute5:300,minute15:900,hour1:3600,hour4:14400,day1:86400}[name];return step&&Array.isArray(set?.candles)?set.candles.filter(r=>Number(r[0])+step<=now).map(r=>[Number(r[0])+step,r[4]]):[];}))};
   }));
  }
  const results=await Promise.allSettled(jobs);clearTimeout(timer);
