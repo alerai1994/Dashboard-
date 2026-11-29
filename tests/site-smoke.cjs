@@ -1384,7 +1384,7 @@ assert(liveVoiceSource.includes('function vertexSpokenModelTier(raw)'));
 assert(liveVoiceSource.includes("if(spokenTier){acceptAnswer(setVertexTier(spokenTier));return;}"));
 
 assert(liveVoiceSource.includes('id="voice-model-test"'));
-assert(liveVoiceSource.includes('await vertexResolveRuntimeTier(vertexTier)'));
+assert(liveVoiceSource.includes('await vertexResolveRuntimeTier(selectedTier)'),'Voice must resolve the captured selected tier');
 assert(liveVoiceSource.includes('if(runtimeTier!==selectedTier)'));
 
 assert(liveVoiceSource.includes('function vertexCheckVoiceGpu()'));
@@ -1432,12 +1432,24 @@ assert(read('script.js').includes('c.localId===id&&c.id===asset.coingeckoId'));
 assert(read('.github/scripts/crypto-heatmap-data.py').includes('"price_change_percentage":"1h,24h,7d,30d,1y"'));
 
 assert(read('script.js').includes('function portfolioScenarioTargetProgress('));
-assert(read('script.js').includes('data-portfolio-preset'));
+assert(!source.includes('data-portfolio-preset')&&!source.includes('Scegli variazione'),'Manual price goals must not recreate the removed quick selector');
 assert(read('script.js').includes('saved._references=refs;portfolioScenarioStore(id,saved)'));
 assert(read('style.css').includes('.portfolio-goal-track span'));
 
 assert(read('script.js').includes('<details class="portfolio-goal-row" data-scenario-period='));
 assert(read('script.js').includes('data-goal-distance'));
 assert(read('script.js').includes('data-goal-fill'));
-assert(read('script.js').includes("select.closest('[data-scenario-period]')"));
+assert(source.includes("row.querySelector('[data-portfolio-target]')"),'Every period must read its own manual price field');
 assert(read('style.css').includes('.portfolio-goal-head,.portfolio-goal-caption'));
+
+// Portfolio goal progress must start at the actual price-to-target ratio immediately.
+const goalProgressSource=source.match(/function portfolioScenarioTargetProgress\([^]*?\n\}/);
+assert(goalProgressSource,'Missing shared progress calculation');
+const goalProgress=new (require('node:vm').Script)(goalProgressSource[0]+';portfolioScenarioTargetProgress').runInNewContext();
+for(const [target,current,reference,expected] of [[6.04,6.037,6.037,6.037/6.04*100],[250,6.04,6.04,2.416],[350,6.04,6.04,6.04/350*100],[450,6.04,6.04,6.04/450*100],[500,6.04,6.04,1.208],[0.000001,0.0000005,0.0000005,50],[5,6,7,5/6*100],[5,4,7,100],[10,12,6,100],[10,5,null,50]]){
+ assert(Math.abs(goalProgress(target,current,reference).progress-expected)<1e-8,'Incorrect immediate target ratio');
+}
+assert.equal(goalProgress(10,null,5),null,'Missing quotes must not fabricate progress');
+assert(source.includes("if(e.target.dataset?.portfolioTarget){patchPortfolioScenario();return;}"),'Live editing must update the shared goal bars');
+assert(source.includes("fill.style.width=(knownProgress?Math.max(0,Math.min(100,percentage)):0)+'%'"),'Progress fill must update from calculated percentage');
+console.log('PASS shared portfolio goal progress');
