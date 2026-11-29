@@ -1430,3 +1430,8 @@ assert(read('script.js').includes("price_change_percentage:'1h,24h,7d,30d,1y'"))
 assert(read('script.js').includes('function portfolioReportedPeriod('));
 assert(read('script.js').includes('c.localId===id&&c.id===asset.coingeckoId'));
 assert(read('.github/scripts/crypto-heatmap-data.py').includes('"price_change_percentage":"1h,24h,7d,30d,1y"'));
+
+assert(read('script.js').includes('function portfolioScenarioTargetProgress('));
+assert(read('script.js').includes('data-portfolio-preset'));
+assert(read('script.js').includes('saved._references=refs;portfolioScenarioStore(id,saved)'));
+assert(read('style.css').includes('.portfolio-scenario-table td:nth-child(9)::before'));
