@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:12:56.029937+00:00",
+  "generatedAt": "2026-11-29T09:45:18.236583+00:00",
   "source": "Yahoo Finance chart + CoinGecko, delayed/not real-time",
   "markets": [
     {
@@ -14541,22 +14541,22 @@
     {
       "id": "tadawul",
       "symbol": "^TASI.SR",
-      "value": 9957.36,
-      "change": 0.3397,
+      "value": 9969.63,
+      "change": 0.4633,
       "currency": "SAR",
       "history": [
-        9957.3603515625
+        9969.6298828125
       ],
       "candles": [
         {
-          "t": 1795942674,
+          "t": 1795944617,
           "o": 9930.5703125,
           "h": 9976.69042969,
           "l": 9930.54980469,
-          "c": 9957.36035156
+          "c": 9969.62988281
         }
       ],
-      "time": "2026-11-29T08:57:54+00:00",
+      "time": "2026-11-29T09:30:17+00:00",
       "source": "Yahoo Finance · quotazione della fonte",
       "previousClose": 9923.65,
       "changeBasis": "saved previous close for same session"
@@ -56056,7 +56056,7 @@
         {
           "t": 1795789800,
           "o": 3619.80004883,
-          "h": 3712.80004883,
+          "h": 3711.89990234,
           "l": 3578.80004883,
           "c": 3668.5
         }
@@ -57859,7 +57859,7 @@
         {
           "t": 1795789800,
           "o": 41.7050018311,
-          "h": 44.8349990845,
+          "h": 44.8300018311,
           "l": 41.0750007629,
           "c": 43.7019996643
         }
@@ -96302,8 +96302,8 @@
     {
       "id": "btc",
       "symbol": "BITCOIN",
-      "value": 58705.0,
-      "change": -1.42397,
+      "value": 58587.0,
+      "change": -1.56611,
       "currency": "USD",
       "history": [
         84011.96875,
@@ -96345,7 +96345,7 @@
         60494.7109375,
         59866.37109375,
         59321.421875,
-        58703.87109375
+        58467.87890625
       ],
       "candles": [
         {
@@ -98165,21 +98165,21 @@
           "t": 1795910400,
           "o": 59322.453125,
           "h": 59547.8515625,
-          "l": 58660.4453125,
-          "c": 58703.8710938
+          "l": 58564.8085938,
+          "c": 58467.8789062
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "market_cap": 1180901954425.0,
+      "market_cap": 1178548224772.0,
       "circulating_supply": 20117925.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "eth",
       "symbol": "ETHEREUM",
-      "value": 1624.52,
-      "change": -1.47214,
+      "value": 1619.42,
+      "change": -1.79426,
       "currency": "USD",
       "history": [
         2470.76611328125,
@@ -98221,7 +98221,7 @@
         1687.7418212890625,
         1661.083251953125,
         1645.990966796875,
-        1625.2099609375
+        1617.3199462890625
       ],
       "candles": [
         {
@@ -100041,21 +100041,21 @@
           "t": 1795910400,
           "o": 1646.00427246,
           "h": 1651.98217773,
-          "l": 1623.40270996,
-          "c": 1625.20996094
+          "l": 1619.04614258,
+          "c": 1617.31994629
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "market_cap": 198606932889.0,
+      "market_cap": 197976217031.0,
       "circulating_supply": 122262572.01725654,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "sol",
       "symbol": "SOLANA",
-      "value": 69.8,
-      "change": -1.57827,
+      "value": 69.62,
+      "change": -1.73364,
       "currency": "USD",
       "history": [
         106.79365539550781,
@@ -100097,7 +100097,7 @@
         70.9327621459961,
         71.58027648925781,
         70.45825958251953,
-        69.8499984741211
+        69.51000213623047
       ],
       "candles": [
         {
@@ -101917,21 +101917,21 @@
           "t": 1795910400,
           "o": 70.458404541,
           "h": 71.0332183838,
-          "l": 69.7196502686,
-          "c": 69.8499984741
+          "l": 69.6279220581,
+          "c": 69.5100021362
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "market_cap": 41350023861.0,
-      "circulating_supply": 592485562.0714312,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "market_cap": 41244949280.0,
+      "circulating_supply": 592485544.8220762,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "inj",
       "symbol": "INJECTIVE-PROTOCOL",
-      "value": 6.06,
-      "change": -3.32446,
+      "value": 6.03,
+      "change": -3.56798,
       "currency": "USD",
       "history": [
         8.599656105041504,
@@ -101973,7 +101973,7 @@
         6.183051109313965,
         6.318088054656982,
         6.279798984527588,
-        6.054999828338623
+        6.026000022888184
       ],
       "candles": [
         {
@@ -103793,21 +103793,21 @@
           "t": 1795910400,
           "o": 6.279733181,
           "h": 6.29361152649,
-          "l": 6.05179643631,
-          "c": 6.05499982834
+          "l": 6.031021595,
+          "c": 6.02600002289
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/12882/large/Other_200x200.png?1738782212",
-      "market_cap": 606038417.0,
+      "market_cap": 603444905.0,
       "circulating_supply": 100000000.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "bnb",
       "symbol": "BINANCECOIN",
-      "value": 545.98,
-      "change": -0.62227,
+      "value": 544.71,
+      "change": -1.1003,
       "currency": "USD",
       "history": [
         745.8683471679688,
@@ -103849,7 +103849,7 @@
         553.1614990234375,
         554.1807861328125,
         551.6800537109375,
-        545.9500122070312
+        543.5399780273438
       ],
       "candles": [
         {
@@ -105669,21 +105669,21 @@
           "t": 1795910400,
           "o": 551.684631348,
           "h": 552.408569336,
-          "l": 545.606872559,
-          "c": 545.950012207
+          "l": 544.713439941,
+          "c": 543.539978027
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
-      "market_cap": 71791786242.0,
+      "market_cap": 71619729034.0,
       "circulating_supply": 131509771.43,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "ore",
       "symbol": "ORE",
-      "value": 75.3,
-      "change": -8.74277,
+      "value": 75.41,
+      "change": -8.32726,
       "currency": "USD",
       "history": [
         73.72548871752403,
@@ -107117,19 +107117,19 @@
           "c": 76.31
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/36854/large/IMG_7340.png?1712633659",
-      "market_cap": 39646883.0,
+      "market_cap": 39729705.0,
       "circulating_supply": 526817.1543526385,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "CoinGecko USD",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "xrp",
       "symbol": "RIPPLE",
-      "value": 0.92005,
-      "change": -2.06456,
+      "value": 0.918844,
+      "change": -2.28598,
       "currency": "USD",
       "history": [
         1.3636189699172974,
@@ -107171,7 +107171,7 @@
         0.9429069757461548,
         0.9480000138282776,
         0.9390119910240173,
-        0.9205999970436096
+        0.9176999926567078
       ],
       "candles": [
         {
@@ -108991,21 +108991,21 @@
           "t": 1795910400,
           "o": 0.939021766186,
           "h": 0.939274013042,
-          "l": 0.919656097889,
-          "c": 0.920599997044
+          "l": 0.918499946594,
+          "c": 0.917699992657
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "market_cap": 58427803224.0,
+      "market_cap": 58359889185.0,
       "circulating_supply": 63516606953.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "doge",
       "symbol": "DOGECOIN",
-      "value": 0.055808,
-      "change": -1.67807,
+      "value": 0.05568,
+      "change": -1.90787,
       "currency": "USD",
       "history": [
         0.08186700195074081,
@@ -109047,7 +109047,7 @@
         0.05638499930500984,
         0.057666998356580734,
         0.056696999818086624,
-        0.05584999918937683
+        0.055560000240802765
       ],
       "candles": [
         {
@@ -110867,21 +110867,21 @@
           "t": 1795910400,
           "o": 0.0566968098283,
           "h": 0.0566968098283,
-          "l": 0.0557724907994,
-          "c": 0.0558499991894
+          "l": 0.0557028613985,
+          "c": 0.0555600002408
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
-      "market_cap": 8757434871.0,
+      "market_cap": 8737437130.0,
       "circulating_supply": 156945922859.18805,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "ada",
       "symbol": "CARDANO",
-      "value": 0.141907,
-      "change": -3.07459,
+      "value": 0.14135,
+      "change": -3.39697,
       "currency": "USD",
       "history": [
         0.2249789983034134,
@@ -110923,7 +110923,7 @@
         0.14839200675487518,
         0.14826400578022003,
         0.14556799829006195,
-        0.14187000691890717
+        0.14100000262260437
       ],
       "candles": [
         {
@@ -112743,21 +112743,21 @@
           "t": 1795910400,
           "o": 0.145567983389,
           "h": 0.145664095879,
-          "l": 0.141779914498,
-          "c": 0.141870006919
+          "l": 0.141394332051,
+          "c": 0.141000002623
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090",
-      "market_cap": 5332733327.0,
+      "market_cap": 5311745641.0,
       "circulating_supply": 37585128018.49563,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "avax",
       "symbol": "AVALANCHE-2",
-      "value": 6.33,
-      "change": -2.83768,
+      "value": 6.32,
+      "change": -2.96374,
       "currency": "USD",
       "history": [
         9.648398399353027,
@@ -112799,7 +112799,7 @@
         6.58400821685791,
         6.604458808898926,
         6.460182189941406,
-        6.334000110626221
+        6.303999900817871
       ],
       "candles": [
         {
@@ -114619,21 +114619,21 @@
           "t": 1795910400,
           "o": 6.46020507812,
           "h": 6.46550130844,
-          "l": 6.32543468475,
-          "c": 6.33400011063
+          "l": 6.32441473007,
+          "c": 6.30399990082
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/12559/large/Avalanche_Circle_RedWhite_Trans.png?1696512369",
-      "market_cap": 2829055347.0,
-      "circulating_supply": 446759031.55846924,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "market_cap": 2824650275.0,
+      "circulating_supply": 446759140.9414799,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "link",
       "symbol": "CHAINLINK",
-      "value": 9.16,
-      "change": 0.10951,
+      "value": 9.11,
+      "change": -0.51997,
       "currency": "USD",
       "history": [
         12.484719276428223,
@@ -114675,7 +114675,7 @@
         9.270195960998535,
         9.356253623962402,
         9.038031578063965,
-        9.156000137329102
+        9.083999633789062
       ],
       "candles": [
         {
@@ -116496,20 +116496,20 @@
           "o": 9.03805160522,
           "h": 9.29414558411,
           "l": 8.99799442291,
-          "c": 9.15600013733
+          "c": 9.08399963379
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
-      "market_cap": 7024386374.0,
+      "market_cap": 6988671271.0,
       "circulating_supply": 766849970.424884,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "dot",
       "symbol": "POLKADOT",
-      "value": 0.625984,
-      "change": -4.00805,
+      "value": 0.624346,
+      "change": -3.99866,
       "currency": "USD",
       "history": [
         1.1413229703903198,
@@ -116551,7 +116551,7 @@
         0.6718230247497559,
         0.668524980545044,
         0.6409119963645935,
-        0.6258999705314636
+        0.6230999827384949
       ],
       "candles": [
         {
@@ -118371,21 +118371,21 @@
           "t": 1795910400,
           "o": 0.64091026783,
           "h": 0.640920877457,
-          "l": 0.625491738319,
-          "c": 0.625899970531
+          "l": 0.624364495277,
+          "c": 0.623099982738
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
-      "market_cap": 1072836688.0,
+      "market_cap": 1070221844.0,
       "circulating_supply": 1714334654.117601,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "trx",
       "symbol": "TRON",
-      "value": 0.299682,
-      "change": -0.29578,
+      "value": 0.299177,
+      "change": -0.45436,
       "currency": "USD",
       "history": [
         0.33058199286460876,
@@ -118427,7 +118427,7 @@
         0.30366799235343933,
         0.3006080090999603,
         0.299454003572464,
-        0.2996198832988739
+        0.29906147718429565
       ],
       "candles": [
         {
@@ -120248,20 +120248,20 @@
           "o": 0.299460083246,
           "h": 0.30072003603,
           "l": 0.298937052488,
-          "c": 0.299619883299
+          "c": 0.299061477184
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311",
-      "market_cap": 28490512490.0,
+      "market_cap": 28438742953.0,
       "circulating_supply": 95064126421.32896,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "ton",
       "symbol": "THE-OPEN-NETWORK",
-      "value": 0.944697,
-      "change": -2.99764,
+      "value": 0.942104,
+      "change": -3.7224,
       "currency": "USD",
       "history": [
         0.9576708776895301,
@@ -122255,19 +122255,19 @@
           "c": 1.6
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/17980/large/Gram_Circular_Badge.png?1781524778",
-      "market_cap": 2739433088.0,
-      "circulating_supply": 2900412194.8382277,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "market_cap": 2732752459.0,
+      "circulating_supply": 2900447889.4680467,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "sui",
       "symbol": "SUI",
-      "value": 0.645232,
-      "change": -3.22991,
+      "value": 0.642153,
+      "change": -3.59971,
       "currency": "USD",
       "history": [
         0.6487909239142294,
@@ -124261,19 +124261,19 @@
           "c": 0.6462
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/26375/large/sui-ocean-square.png?1727791290",
-      "market_cap": 2668532079.0,
+      "market_cap": 2657865239.0,
       "circulating_supply": 4139043544.1303763,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "ltc",
       "symbol": "LITECOIN",
-      "value": 43.22,
-      "change": -1.83429,
+      "value": 43.14,
+      "change": -2.20472,
       "currency": "USD",
       "history": [
         61.454341888427734,
@@ -124315,7 +124315,7 @@
         43.823524475097656,
         45.09900665283203,
         43.74501037597656,
-        43.20500183105469
+        43.097999572753906
       ],
       "candles": [
         {
@@ -126135,21 +126135,21 @@
           "t": 1795910400,
           "o": 43.7451210022,
           "h": 44.0139503479,
-          "l": 43.1739006042,
-          "c": 43.2050018311
+          "l": 43.1378631592,
+          "c": 43.0979995728
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/2/large/litecoin.png?1696501400",
-      "market_cap": 3365011674.0,
+      "market_cap": 3359622841.0,
       "circulating_supply": 77879799.4703949,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "bch",
       "symbol": "BITCOIN-CASH",
-      "value": 206.63,
-      "change": 0.56972,
+      "value": 205.11,
+      "change": -0.65738,
       "currency": "USD",
       "history": [
         196.91464001933966,
@@ -128143,19 +128143,19 @@
           "c": 206.6
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png?1696501932",
-      "market_cap": 4156829776.0,
+      "market_cap": 4127294877.0,
       "circulating_supply": 20123284.27165076,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "xlm",
       "symbol": "STELLAR",
-      "value": 0.121337,
-      "change": -2.02485,
+      "value": 0.120846,
+      "change": -2.13535,
       "currency": "USD",
       "history": [
         0.12862411247893027,
@@ -130149,19 +130149,19 @@
           "c": 0.1219
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/100/large/fmpFRHHQ_400x400.jpg?1735231350",
-      "market_cap": 4304217723.0,
-      "circulating_supply": 35488973261.36592,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "market_cap": 4291018039.0,
+      "circulating_supply": 35488972946.47717,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "hbar",
       "symbol": "HEDERA-HASHGRAPH",
-      "value": 0.051167,
-      "change": -4.12738,
+      "value": 0.051027,
+      "change": -4.46309,
       "currency": "USD",
       "history": [
         0.08379100263118744,
@@ -130203,7 +130203,7 @@
         0.05389999970793724,
         0.05390600115060806,
         0.052239999175071716,
-        0.051180001348257065
+        0.0509600006043911
       ],
       "candles": [
         {
@@ -132023,21 +132023,21 @@
           "t": 1795910400,
           "o": 0.0522394664586,
           "h": 0.0522394664586,
-          "l": 0.0511240251362,
-          "c": 0.0511800013483
+          "l": 0.0510233454406,
+          "c": 0.0509600006044
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/3688/large/hbar.png?1696504364",
-      "market_cap": 2268071858.0,
-      "circulating_supply": 44327584964.84712,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "market_cap": 2261592937.0,
+      "circulating_supply": 44327584964.99328,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "near",
       "symbol": "NEAR",
-      "value": 2.91,
-      "change": -3.33405,
+      "value": 2.9,
+      "change": -3.64372,
       "currency": "USD",
       "history": [
         2.9165791127262346,
@@ -134031,19 +134031,19 @@
           "c": 2.913
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
-      "market_cap": 3813594411.0,
-      "circulating_supply": 1313009442.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "market_cap": 3801700892.0,
+      "circulating_supply": 1313009393.0,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "apt",
       "symbol": "APTOS",
-      "value": 0.366213,
-      "change": -3.19956,
+      "value": 0.366116,
+      "change": -2.9389,
       "currency": "USD",
       "history": [
         0.37224575261047765,
@@ -136037,11 +136037,11 @@
           "c": 0.368
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/26455/large/Aptos-Network-Profile-Picture_%281%29.png?1788259511",
-      "market_cap": 325701768.0,
-      "circulating_supply": 889698275.409503,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "market_cap": 325695271.0,
+      "circulating_supply": 889697867.3960657,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
@@ -136049,7 +136049,7 @@
       "id": "atom",
       "symbol": "COSMOS",
       "value": 1.14,
-      "change": -4.67556,
+      "change": -4.74024,
       "currency": "USD",
       "history": [
         1.1575282574746038,
@@ -138043,19 +138043,19 @@
           "c": 1.142
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/1481/large/cosmos_hub.png?1696502525",
-      "market_cap": 622586232.0,
+      "market_cap": 620508597.0,
       "circulating_supply": 544648820.829838,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "uni",
       "symbol": "UNISWAP",
-      "value": 4.6,
-      "change": -1.99757,
+      "value": 4.57,
+      "change": -2.2726,
       "currency": "USD",
       "history": [
         4.6696000320312745,
@@ -140049,19 +140049,19 @@
           "c": 4.615
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
-      "market_cap": 2788498542.0,
+      "market_cap": 2774607435.0,
       "circulating_supply": 607019895.875979,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "aave",
       "symbol": "AAVE",
-      "value": 90.23,
-      "change": -3.43812,
+      "value": 90.05,
+      "change": -3.301,
       "currency": "USD",
       "history": [
         96.55782348343283,
@@ -142055,19 +142055,19 @@
           "c": 90.19
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354",
-      "market_cap": 1393340365.0,
+      "market_cap": 1390503783.0,
       "circulating_supply": 15441773.766070087,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "arb",
       "symbol": "ARBITRUM",
-      "value": 0.110101,
-      "change": -2.31046,
+      "value": 0.109865,
+      "change": -1.89219,
       "currency": "USD",
       "history": [
         0.11176385664444753,
@@ -144061,19 +144061,19 @@
           "c": 0.1105
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242",
-      "market_cap": 769699129.0,
+      "market_cap": 769461492.0,
       "circulating_supply": 6997670388.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "op",
       "symbol": "OPTIMISM",
-      "value": 0.067779,
-      "change": -1.95733,
+      "value": 0.06709,
+      "change": -2.80582,
       "currency": "USD",
       "history": [
         0.07075855818729962,
@@ -146067,19 +146067,19 @@
           "c": 0.0674
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/25244/large/Token.png?1774456081",
-      "market_cap": 155235940.0,
+      "market_cap": 153567176.0,
       "circulating_supply": 2290771093.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "shib",
       "symbol": "SHIBA-INU",
-      "value": 3.52e-06,
-      "change": -2.8845,
+      "value": 3.51e-06,
+      "change": -3.16684,
       "currency": "USD",
       "history": [
         3.6032937694254837e-06,
@@ -148073,19 +148073,19 @@
           "c": 3.52e-06
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800",
-      "market_cap": 2072139469.0,
+      "market_cap": 2063646864.0,
       "circulating_supply": 589237929174351.9,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "pepe",
       "symbol": "PEPE",
-      "value": 3.33e-06,
-      "change": -4.11863,
+      "value": 3.31e-06,
+      "change": -4.26417,
       "currency": "USD",
       "history": [
         3.360054460996721e-06,
@@ -150079,19 +150079,19 @@
           "c": 3.33e-06
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
-      "market_cap": 1400361768.0,
+      "market_cap": 1391697801.0,
       "circulating_supply": 420690000000000.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "render",
       "symbol": "RENDER-TOKEN",
-      "value": 1.3,
-      "change": -3.56366,
+      "value": 1.29,
+      "change": -3.73467,
       "currency": "USD",
       "history": [
         1.334418652416484,
@@ -152085,19 +152085,19 @@
           "c": 1.299
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
-      "market_cap": 722026342.0,
+      "market_cap": 718536394.0,
       "circulating_supply": 556872170.7421163,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "ray",
       "symbol": "RAYDIUM",
-      "value": 1.26,
-      "change": -3.61147,
+      "value": 1.25,
+      "change": -3.82799,
       "currency": "USD",
       "history": [
         1.9644299745559692,
@@ -152139,7 +152139,7 @@
         1.2977010011672974,
         1.3018989562988281,
         1.2830040454864502,
-        1.2542999982833862
+        1.2490999698638916
       ],
       "candles": [
         {
@@ -153959,21 +153959,21 @@
           "t": 1795910400,
           "o": 1.2830080986,
           "h": 1.28348886967,
-          "l": 1.25419461727,
-          "c": 1.25429999828
+          "l": 1.2501565218,
+          "c": 1.24909996986
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
-      "market_cap": 338780205.0,
+      "market_cap": 337624508.0,
       "circulating_supply": 269963496.376178,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "lunc",
       "symbol": "TERRA-LUNA",
-      "value": 4.521e-05,
-      "change": -1.16539,
+      "value": 4.501e-05,
+      "change": -2.37456,
       "currency": "USD",
       "history": [
         4.70000013592653e-05,
@@ -154015,7 +154015,7 @@
         4.5000000682193786e-05,
         4.5000000682193786e-05,
         4.5000000682193786e-05,
-        4.47786514996551e-05
+        4.456584429135546e-05
       ],
       "candles": [
         {
@@ -155836,20 +155836,20 @@
           "o": 4.49570688943e-05,
           "h": 4.52455824416e-05,
           "l": 4.40926523879e-05,
-          "c": 4.47786514997e-05
+          "c": 4.45658442914e-05
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/8284/large/01_LunaClassic_color.png?1696508486",
-      "market_cap": 249469717.0,
-      "circulating_supply": 5514207716252.997,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "market_cap": 248058108.0,
+      "circulating_supply": 5514142475852.898,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "vra",
       "symbol": "VERASITY",
-      "value": 3.12e-06,
-      "change": -4.99978,
+      "value": 3.18e-06,
+      "change": -3.31725,
       "currency": "USD",
       "history": [
         3.924474463859288e-06,
@@ -157283,19 +157283,19 @@
           "c": 3.15e-06
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/14025/large/logo_%281%29.png?1716968890",
-      "market_cap": 886548.0,
+      "market_cap": 902192.0,
       "circulating_supply": 283895979718.25604,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "CoinGecko USD",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "wlfi",
       "symbol": "WORLD-LIBERTY-FINANCIAL",
-      "value": 0.01707732,
-      "change": -18.20243,
+      "value": 0.01701909,
+      "change": -16.19742,
       "currency": "USD",
       "history": [
         0.043574439880816336,
@@ -159289,19 +159289,19 @@
           "c": 0.0171
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
-      "market_cap": 540619387.0,
+      "market_cap": 536970335.0,
       "circulating_supply": 31662931142.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "hot",
       "symbol": "HOLOTOKEN",
-      "value": 0.00030465,
-      "change": -3.72404,
+      "value": 0.00030258,
+      "change": -3.94727,
       "currency": "USD",
       "history": [
         0.0003372405128352637,
@@ -161295,19 +161295,19 @@
           "c": 0.000302
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/3348/large/hot-mark-med.png?1747766692",
-      "market_cap": 54111647.0,
+      "market_cap": 53986384.0,
       "circulating_supply": 177619433541.14133,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "ksm",
       "symbol": "KUSAMA",
-      "value": 2.42,
-      "change": -4.33703,
+      "value": 2.41,
+      "change": -4.02161,
       "currency": "USD",
       "history": [
         4.165825843811035,
@@ -163173,17 +163173,17 @@
           "c": 2.42199993134
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/9568/large/m4zRhP5e_400x400.jpg?1696509648",
-      "market_cap": 46492181.0,
+      "market_cap": 46555138.0,
       "circulating_supply": 19224485.84927965,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "wld",
       "symbol": "WORLDCOIN-WLD",
-      "value": 0.236928,
-      "change": -1.07986,
+      "value": 0.235448,
+      "change": -1.24866,
       "currency": "USD",
       "history": [
         0.5825110077857971,
@@ -163225,7 +163225,7 @@
         0.24115200340747833,
         0.24694399535655975,
         0.23975899815559387,
-        0.23680000007152557
+        0.23489999771118164
       ],
       "candles": [
         {
@@ -165045,21 +165045,21 @@
           "t": 1795910400,
           "o": 0.239758551121,
           "h": 0.242603555322,
-          "l": 0.236580103636,
-          "c": 0.236800000072
+          "l": 0.23554353416,
+          "c": 0.234899997711
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/31069/large/worldcoin.jpeg?1696529903",
-      "market_cap": 901884248.0,
-      "circulating_supply": 3806717011.902168,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "market_cap": 896220766.0,
+      "circulating_supply": 3806717317.007428,
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "fet",
       "symbol": "FETCH-AI",
-      "value": 0.120739,
-      "change": -1.478,
+      "value": 0.119687,
+      "change": -1.63925,
       "currency": "USD",
       "history": [
         0.1951570063829422,
@@ -165101,7 +165101,7 @@
         0.12025599926710129,
         0.12666599452495575,
         0.12392400205135345,
-        0.12063000351190567
+        0.11941000074148178
       ],
       "candles": [
         {
@@ -166921,21 +166921,21 @@
           "t": 1795910400,
           "o": 0.123928144574,
           "h": 0.12448284775,
-          "l": 0.120356380939,
-          "c": 0.120630003512
+          "l": 0.119698934257,
+          "c": 0.119410000741
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
-      "market_cap": 279123670.0,
+      "market_cap": 276834284.0,
       "circulating_supply": 2311508384.055814,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "orai",
       "symbol": "ORAICHAIN-TOKEN",
-      "value": 0.326682,
-      "change": -1.05241,
+      "value": 0.317502,
+      "change": -3.93521,
       "currency": "USD",
       "history": [
         0.36654382129961904,
@@ -168369,19 +168369,19 @@
           "c": 0.327953
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/12931/large/orai.png?1696512718",
-      "market_cap": 6349401.0,
+      "market_cap": 6170979.0,
       "circulating_supply": 19436019.0,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "CoinGecko USD",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "tai",
       "symbol": "TARS-PROTOCOL",
-      "value": 0.02352504,
-      "change": 3985.43778,
+      "value": 0.02608307,
+      "change": 4142.6676,
       "currency": "USD",
       "history": [
         0.0022407200269715767,
@@ -169815,19 +169815,19 @@
           "c": 0.000776
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/37538/large/image_6.png?1736608965",
-      "market_cap": 107718.0,
+      "market_cap": 116356.0,
       "circulating_supply": 4502359.61357248,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "CoinGecko USD",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "virtual",
       "symbol": "VIRTUAL-PROTOCOL",
-      "value": 0.343876,
-      "change": -4.82514,
+      "value": 0.3415,
+      "change": -5.107,
       "currency": "USD",
       "history": [
         0.688090980052948,
@@ -169869,7 +169869,7 @@
         0.36285200715065,
         0.3696349859237671,
         0.3564220070838928,
-        0.34340575337409973
+        0.3412867784500122
       ],
       "candles": [
         {
@@ -171689,21 +171689,21 @@
           "t": 1795910400,
           "o": 0.356549233198,
           "h": 0.356846958399,
-          "l": 0.343405753374,
-          "c": 0.343405753374
+          "l": 0.34128677845,
+          "c": 0.34128677845
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054",
-      "market_cap": 226364073.0,
+      "market_cap": 224847814.0,
       "circulating_supply": 658385841.8252224,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z"
+      "cap_updated_at": "2026-11-29T09:44:52.000Z"
     },
     {
       "id": "tao",
       "symbol": "BITTENSOR",
-      "value": 178.29,
-      "change": -3.61107,
+      "value": 177.36,
+      "change": -3.97968,
       "currency": "USD",
       "history": [
         189.64487484980768,
@@ -173697,19 +173697,19 @@
           "c": 178.7
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-      "market_cap": 2091857501.0,
+      "market_cap": 2080629392.0,
       "circulating_supply": 11733079.376417076,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     },
     {
       "id": "luna",
       "symbol": "TERRA-LUNA-2",
-      "value": 0.02974191,
-      "change": -4.66797,
+      "value": 0.02975205,
+      "change": -4.54512,
       "currency": "USD",
       "history": [
         0.030779532807620275,
@@ -175703,11 +175703,11 @@
           "c": 0.0298
         }
       ],
-      "time": "2026-11-29T09:11:55.000Z",
+      "time": "2026-11-29T09:44:52.000Z",
       "logo": "https://coin-images.coingecko.com/coins/images/25767/large/01_Luna_color.png?1696524851",
-      "market_cap": 21117259.0,
+      "market_cap": 21117193.0,
       "circulating_supply": 709984438.91686,
-      "cap_updated_at": "2026-11-29T09:11:55.000Z",
+      "cap_updated_at": "2026-11-29T09:44:52.000Z",
       "candleSource": "Binance Spot USDT",
       "ohlcCheckedAt": "2026-11-29T08:29:10.081719+00:00"
     }
