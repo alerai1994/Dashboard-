@@ -3618,7 +3618,7 @@ function portfolioScenarioTargetProgress(target,current,reference){
  const hasReference=Number.isFinite(reference)&&reference>0;
  const direction=hasReference?Math.sign(target-reference):0;
  const reached=hasReference?(direction>0?current>=target:direction<0?current<=target:Math.abs(gap)<=target*1e-12):null;
- const progress=direction===0?(reached===true?100:null):Math.max(0,Math.min(100,(current-reference)/(target-reference)*100));
+ const progress=direction===0?(hasReference?(reached===true?100:0):null):Math.max(0,Math.min(100,(current-reference)/(target-reference)*100));
  return {gap,remaining,progress,reached,direction};
 }
 function portfolioScenarioStore(id,targets){
@@ -3628,6 +3628,25 @@ function portfolioScenarioStore(id,targets){
   localStorage.setItem(key,raw);if(localStorage.getItem(key)!==raw)throw Error('Salvataggio non verificato');
   portfolioScenarioStorageFailed=false;
  }catch(_error){portfolioScenarioStorageFailed=true;}
+}
+// Recover missing references for previously saved targets using the first fresh quote.
+function portfolioScenarioEnsureReferences(id,market,now=Date.now()){
+ const saved=portfolioScenarioTargets[id]||{};
+ const stamp=Date.parse(market?.time);
+ if(!Number.isFinite(market?.value)||market.value<=0||!Number.isFinite(stamp)||stamp<=0||stamp>now+60000||now-stamp>180000)return saved;
+ const refs={...(saved._references||{})};
+ let changed=false;
+ for(const [key] of PORTFOLIO_SCENARIO_PERIODS){
+  const target=saved[key],ref=refs[key];
+  if(!Number.isFinite(target)||target<=0)continue;
+  if(ref?.target===target&&Number.isFinite(ref.price)&&ref.price>0)continue;
+  refs[key]={target,price:market.value,time:market.time,initialized:true};
+  changed=true;
+ }
+ if(!changed)return saved;
+ const updated={...saved,_references:refs};
+ portfolioScenarioStore(id,updated);
+ return updated;
 }
 function portfolioScenarioCount(id){
  const saved=portfolioScenarioTargets[id]||{};
@@ -3658,7 +3677,7 @@ function portfolioScenarioMarkup(){
  PORTFOLIO_SCENARIO_PERIODS.map(([key,label])=>'<details class="portfolio-goal-row" data-scenario-period="'+key+'"><summary aria-label="Obiettivo '+label+': espandi per modificare il prezzo e vedere i rendimenti"><div class="portfolio-goal-head"><strong>'+key.toUpperCase()+'</strong><strong data-goal-price>'+portfolioUnitUsd(Number.isFinite(targets[key])&&targets[key]>0?targets[key]:NaN)+'</strong></div><div class="portfolio-goal-track" role="progressbar" aria-label="Avanzamento obiettivo '+label+'" aria-valuemin="0" aria-valuemax="100" aria-valuetext="Non disponibile"><span data-goal-fill></span></div><div class="portfolio-goal-caption"><span data-goal-percent>Avanzamento —</span><span data-goal-distance>Imposta il prezzo</span></div></summary>'+
  '<div class="portfolio-goal-details"><div class="portfolio-goal-editor"><div class="form-field"><label>Prezzo obiettivo (USD)</label><input class="portfolio-target-input" aria-label="Prezzo obiettivo '+label+' in USD" inputmode="decimal" type="text" autocomplete="off" data-portfolio-target="'+key+'" value="'+esc(String(targets[key]??''))+'" placeholder="Prezzo"></div></div>'+
  '<p class="portfolio-goal-reference" data-scenario-progress></p><div class="portfolio-goal-metrics">'+[['Variazione storica','history-pct'],['P/L storico stimato','history-pnl'],['Valore a obiettivo','value'],['Guadagno/perdita da ora','from-now'],['P/L sul capitale investito','pnl'],['Variazione necessaria','pct']].map(([name,field])=>'<div><small>'+name+'</small><strong data-scenario-'+field+'>—</strong></div>').join('')+'</div></div></details>').join('')+
- '</div><p class="portfolio-scenario-note">Tocca un timeframe per modificare il prezzo e vedere i rendimenti.</p><p id="portfolioScenarioHistoryStatus" class="portfolio-scenario-note" role="status"></p><p class="notice">Simulazione, non previsione: il prezzo è scelto da te e non implica che sarà raggiunto entro il periodo. Lo storico applica la quantità di oggi ai prezzi osservati, non ricostruisce le operazioni passate. 1g e 1d indicano entrambi un giorno; 1M = 30 giorni; 1Y = 365 giorni. Importi senza commissioni o imposte. Prezzi USDT trattati come approssimazione USD, se indicato. Obiettivi salvati in questo browser. L’avanzamento usa il prezzo di riferimento registrato quando imposti un nuovo obiettivo con una quotazione recente. Non indica la probabilità di raggiungerlo.</p></section>';
+ '</div><p class="portfolio-scenario-note">Tocca un timeframe per modificare il prezzo e vedere i rendimenti.</p><p id="portfolioScenarioHistoryStatus" class="portfolio-scenario-note" role="status"></p><p class="notice">Simulazione, non previsione: il prezzo è scelto da te e non implica che sarà raggiunto entro il periodo. Lo storico applica la quantità di oggi ai prezzi osservati, non ricostruisce le operazioni passate. 1g e 1d indicano entrambi un giorno; 1M = 30 giorni; 1Y = 365 giorni. Importi senza commissioni o imposte. Prezzi USDT trattati come approssimazione USD, se indicato. Obiettivi salvati in questo browser. L’avanzamento usa il prezzo di riferimento registrato quando imposti un nuovo obiettivo con una quotazione recente. Per gli obiettivi senza riferimento viene usata la prima quotazione recente disponibile, senza ricostruire un prezzo iniziale storico. Non indica la probabilità di raggiungerlo.</p></section>';
 }
 function patchPortfolioScenario(){
  if(state.page!=='portfolio'||!$('#portfolioScenario'))return;
@@ -3666,7 +3685,7 @@ function patchPortfolioScenario(){
  const validCurrent=Number.isFinite(current)&&current>0;
  const stamp=Date.parse(market?.time),quoteLabel=$('#portfolioScenarioQuote');
  if(quoteLabel)quoteLabel.textContent=validCurrent?'Ultima quotazione: '+portfolioUnitUsd(current)+(market?.currency==='USDT'?' (USDT ≈ USD)':'')+' · '+String(market?.source||'Mercato')+' · '+(Number.isFinite(stamp)?portfolioScenarioDate(stamp/1000)+(Date.now()-stamp>180000?' · non live':''):'orario non disponibile'):'Quotazione di mercato non disponibile.';
- const saved=portfolioScenarioTargets[id]||{},targetStatus=$('#portfolioScenarioTargetStatus');
+ const saved=portfolioScenarioEnsureReferences(id,market),targetStatus=$('#portfolioScenarioTargetStatus');
  const referenceValues=PORTFOLIO_SCENARIO_PERIODS.map(([key])=>{const r=saved._references?.[key];return r?.target===saved[key]&&Number.isFinite(r.price)&&r.price>0?r.price:null;}).filter(v=>v!==null);
  const refLabel=$('#portfolioGoalsReference'),currentLabel=$('#portfolioGoalsCurrent');
  if(refLabel)refLabel.textContent=!referenceValues.length?'—':referenceValues.every(v=>v===referenceValues[0])?portfolioUnitUsd(referenceValues[0]):'Per obiettivo';
@@ -3692,7 +3711,7 @@ function patchPortfolioScenario(){
   if(distanceLabel)distanceLabel.textContent=!hasTarget?'Imposta il prezzo':!progress?'Quotazione non disponibile':progress.reached===true||progress.gap===0?'Obiettivo raggiunto':(progress.direction===0?'Distanza ':'Mancano ')+portfolioUnitUsd(Math.abs(progress.gap));
   if(fill)fill.style.width=(knownProgress?Math.max(0,Math.min(100,percentage)):0)+'%';
   if(track){if(knownProgress)track.setAttribute('aria-valuenow',String(Math.round(percentage)));else track.removeAttribute('aria-valuenow');track.setAttribute('aria-valuetext',knownProgress?Math.round(percentage)+'%'+(stale?' · quotazione non live':''):'Non disponibile');}
-  if(progressCell)progressCell.textContent=Number.isFinite(reference)&&reference>0?'Riferimento: '+portfolioUnitUsd(reference)+' · '+portfolioScenarioDate(Date.parse(meta.time)/1000):hasTarget?'Riferimento non disponibile. Modifica o conferma il prezzo con una quotazione recente.':'Imposta un prezzo per iniziare.';
+  if(progressCell)progressCell.textContent=Number.isFinite(reference)&&reference>0?(meta.initialized?'Riferimento inizializzato automaticamente: ':'Riferimento: ')+portfolioUnitUsd(reference)+' · '+portfolioScenarioDate(Date.parse(meta.time)/1000):hasTarget?'Riferimento in attesa di una quotazione recente.':'Imposta un prezzo per iniziare.';
   for(const [selector,value,percent] of [['[data-scenario-history-pct]',hist?.pct??null,true],['[data-scenario-history-pnl]',hist?.delta??null,false],['[data-scenario-value]',v.value,false],['[data-scenario-from-now]',v.fromNow,false],['[data-scenario-pnl]',v.pnl,false],['[data-scenario-pct]',v.pct,true]]){
    const cell=row.querySelector(selector);if(!cell)continue;
    cell.textContent=selector==='[data-scenario-value]'?portfolioUsd(value===null?NaN:value):portfolioScenarioSigned(value,percent);
