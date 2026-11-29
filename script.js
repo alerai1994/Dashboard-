@@ -3669,7 +3669,7 @@ function applyPortfolioScenarioPreset(select){
 function portfolioScenarioMarkup(){
  const id=portfolioScenarioCoin(),position=portfolioScenarioPosition(id),market=portfolioScenarioMarketQuote(id),targets=portfolioScenarioEnsureReferences(id,market);
  const current=Number.isFinite(market?.value)&&market.value>0?market.value:NaN;
- const references=PORTFOLIO_SCENARIO_PERIODS.map(([key])=>targets._references?.[key]).filter(r=>r&&Number.isFinite(r.price)&&r.price>0);
+ const references=PORTFOLIO_SCENARIO_PERIODS.map(([key])=>{const r=targets._references?.[key];return r&&Number.isFinite(targets[key])&&targets[key]>0&&r.target===targets[key]&&Number.isFinite(r.price)&&r.price>0?r:null;}).filter(Boolean);
  const referenceLabel=!references.length?'Da impostare':references.every(r=>r.price===references[0].price)?portfolioUnitUsd(references[0].price):'Per obiettivo';
  const opts=ASSETS.filter(a=>a.group==='crypto').map(a=>'<option value="'+esc(a.id)+'"'+(id===a.id?' selected':'')+'>'+esc(a.name)+(portfolioScenarioCount(a.id)?' · '+portfolioScenarioCount(a.id)+'/5 obiettivi':'')+'</option>').join('');
  return '<section class="content-card panel portfolio-scenarios" id="portfolioScenario"><div class="portfolio-section-heading"><div><h3>Obiettivi di prezzo e rendimento crypto</h3><p>Simula un prezzo diverso per ogni periodo, per qualsiasi criptovaluta del catalogo.</p></div><button type="button" class="btn btn-small" data-portfolio-scenario-refresh="1">Aggiorna storico</button></div>'+
@@ -3691,7 +3691,7 @@ function patchPortfolioScenario(){
  const section=$('#portfolioScenario'),currentLabel=section.querySelector('[data-goals-current]')||section.querySelector('#portfolioGoalsCurrent');
  if(currentLabel)currentLabel.textContent=validCurrent?portfolioUnitUsd(current):'Non disponibile';
  const saved=portfolioScenarioEnsureReferences(id,market),targetStatus=section.querySelector('#portfolioScenarioTargetStatus');
- const referenceValues=PORTFOLIO_SCENARIO_PERIODS.map(([key])=>{const r=saved._references?.[key];return r?.target===saved[key]&&Number.isFinite(r.price)&&r.price>0?r.price:null;}).filter(v=>v!==null);
+ const referenceValues=PORTFOLIO_SCENARIO_PERIODS.map(([key])=>{const r=saved._references?.[key];return r&&Number.isFinite(saved[key])&&saved[key]>0&&r.target===saved[key]&&Number.isFinite(r.price)&&r.price>0?r.price:null;}).filter(v=>v!==null);
  const refLabel=section.querySelector('[data-goals-reference]')||section.querySelector('#portfolioGoalsReference');
  if(refLabel)refLabel.textContent=!referenceValues.length?'Da impostare':referenceValues.every(v=>v===referenceValues[0])?portfolioUnitUsd(referenceValues[0]):'Per obiettivo';
  if(targetStatus)targetStatus.textContent=portfolioScenarioCount(id)+'/5 obiettivi impostati'+(portfolioScenarioStorageFailed?' · Salvataggio non disponibile: modifiche valide solo in questa pagina.':' · Salvataggio automatico locale');
