@@ -1434,4 +1434,10 @@ assert(read('.github/scripts/crypto-heatmap-data.py').includes('"price_change_pe
 assert(read('script.js').includes('function portfolioScenarioTargetProgress('));
 assert(read('script.js').includes('data-portfolio-preset'));
 assert(read('script.js').includes('saved._references=refs;portfolioScenarioStore(id,saved)'));
-assert(read('style.css').includes('.portfolio-scenario-table td:nth-child(9)::before'));
+assert(read('style.css').includes('.portfolio-goal-track span'));
+
+assert(read('script.js').includes('<details class="portfolio-goal-row" data-scenario-period='));
+assert(read('script.js').includes('data-goal-distance'));
+assert(read('script.js').includes('data-goal-fill'));
+assert(read('script.js').includes("select.closest('[data-scenario-period]')"));
+assert(read('style.css').includes('.portfolio-goal-head,.portfolio-goal-caption'));
