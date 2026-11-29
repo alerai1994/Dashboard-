@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:21:56.521666+00:00",
+  "updatedAt": "2026-11-29T10:49:15.658869+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 26
+      "items": 21
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 9
+      "items": 8
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 57
+      "items": 58
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,16 +135,196 @@
   },
   "items": [
     {
+      "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T10:42:17+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-11-29T10:38:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+      "date": "2026-11-29T10:30:36+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+      "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+      "date": "2026-11-29T10:01:55+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
+      "url": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
+      "date": "2026-11-29T10:01:47+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+      "date": "2026-11-29T10:00:49+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "How Demand for Gold Is Fueling Tuberculosis",
+      "url": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
+      "date": "2026-11-29T10:00:33+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "A.I. Is His Wingman",
+      "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "date": "2026-11-29T10:00:08+00:00",
+      "source": "NY Times Technology"
+    },
+    {
+      "title": "Israeli leadership rivals hold talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T09:15:55+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T08:54:20+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+      "date": "2026-11-29T08:49:35+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T08:41:47+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
+      "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
+      "date": "2026-11-29T08:30:14+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T08:04:28+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-11-29T07:55:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Independent shops pin hopes on Christmas events",
+      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T07:36:49+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "How to cut the cost of Christmas, from dinners to days out",
+      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T07:08:06+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "What do people think of Translink's off-peak discount ending?",
+      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T06:50:21+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+      "date": "2026-11-29T06:06:16+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+      "date": "2026-11-29T05:01:14+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "date": "2026-11-29T05:01:08+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Spain’s far right edges towards power as voters go to the polls",
+      "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+      "date": "2026-11-29T05:00:18+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Back when Big Tech was good",
+      "url": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+      "date": "2026-11-29T05:00:11+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+      "date": "2026-11-29T05:00:11+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "date": "2026-11-29T05:00:11+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+      "date": "2026-11-29T03:06:38+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T02:28:05+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T02:17:31+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "China’s green energy trading revolution",
       "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
       "date": "2026-11-29T01:16:40+00:00",
       "source": "Financial Times"
     },
     {
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T00:58:01+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
       "url": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
       "date": "2026-11-29T00:30:10+00:00",
       "source": "CryptoSlate"
+    },
+    {
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T00:15:37+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients",
@@ -155,8 +335,14 @@
     {
       "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
       "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-      "date": "2026-11-28T23:27:13+00:00",
+      "date": "2026-11-28T23:27:14+00:00",
       "source": "NY Times World"
+    },
+    {
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T23:14:55+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
@@ -207,6 +393,12 @@
       "source": "NY Times World"
     },
     {
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T20:57:51+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
       "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
       "date": "2026-11-28T20:33:47+00:00",
@@ -221,7 +413,7 @@
     {
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "date": "2026-11-28T20:20:41+00:00",
+      "date": "2026-11-28T20:20:42+00:00",
       "source": "NY Times World"
     },
     {
@@ -229,6 +421,12 @@
       "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
       "date": "2026-11-28T20:00:13+00:00",
       "source": "CryptoSlate"
+    },
+    {
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T19:54:16+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -257,7 +455,7 @@
     {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
       "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-      "date": "2026-11-28T17:58:42+00:00",
+      "date": "2026-11-28T17:58:43+00:00",
       "source": "NY Times World"
     },
     {
@@ -331,12 +529,6 @@
       "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
       "date": "2026-11-28T15:45:00+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "date": "2026-11-28T15:43:34+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
@@ -1231,12 +1423,6 @@
       "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
       "date": "2026-11-27T10:15:51+00:00",
       "source": "Decrypt"
-    },
-    {
-      "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T10:10:36+00:00",
-      "source": "BBC Business"
     },
     {
       "title": "As Prices Rise, Americans Are Making Trade-Offs Rather Than Cutting Back",
@@ -2283,14 +2469,14 @@
       "source": "Financial Times"
     },
     {
-      "title": "El Salvador’s Nayib Bukele Elates Haiti With Fight Against Gangs",
-      "url": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
+      "title": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
+      "url": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
       "date": "2026-11-26T10:04:18+00:00",
       "source": "NY Times World"
     },
     {
-      "title": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
-      "url": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
+      "title": "El Salvador’s Nayib Bukele Elates Haiti With Fight Against Gangs",
+      "url": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
       "date": "2026-11-26T10:04:18+00:00",
       "source": "NY Times World"
     },
@@ -2535,14 +2721,14 @@
       "source": "The Block"
     },
     {
-      "title": "An Italian Couple Bought a House Built by Pier Paolo Pasolini. Local Villagers Want to Evict Them.",
-      "url": "https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html",
+      "title": "London Banning Noise and Capping Fares for Its Pedicabs",
+      "url": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
       "date": "2026-11-26T05:01:11+00:00",
       "source": "NY Times World"
     },
     {
-      "title": "London Banning Noise and Capping Fares for Its Pedicabs",
-      "url": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
+      "title": "An Italian Couple Bought a House Built by Pier Paolo Pasolini. Local Villagers Want to Evict Them.",
+      "url": "https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html",
       "date": "2026-11-26T05:01:11+00:00",
       "source": "NY Times World"
     },
@@ -5436,12 +5622,6 @@
       "project": "SOL",
       "official": true,
       "kind": "software-release"
-    },
-    {
-      "title": "How video game remakes tap the power of nostalgia",
-      "url": "https://www.bbc.co.uk/news/articles/cm9qz428nnljo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-10-30T07:45:00+00:00",
-      "source": "BBC Business"
     }
   ]
 }
