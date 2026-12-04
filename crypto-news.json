@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:11:32.474110+00:00",
+  "updatedAt": "2026-12-04T23:58:51.778938+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -98,11 +98,11 @@
     },
     "BBC Business": {
       "ok": true,
-      "items": 48
+      "items": 49
     },
     "BBC World": {
       "ok": true,
-      "items": 33
+      "items": 37
     },
     "BBC Technology": {
       "ok": true,
@@ -114,7 +114,7 @@
     },
     "Federal Reserve": {
       "ok": true,
-      "items": 14
+      "items": 15
     },
     "NY Times Business": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 57
+      "items": 55
     },
     "NY Times Technology": {
       "ok": true,
@@ -134,6 +134,462 @@
     }
   },
   "items": [
+    {
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "date": "2026-12-04T23:51:40+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
+      "url": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
+      "date": "2026-12-04T23:40:30+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "date": "2026-12-04T23:08:22+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+      "date": "2026-12-04T23:08:10+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+      "date": "2026-12-04T22:50:41+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Hyperliquid says its blockchain architecture could make quantum security migration easier",
+      "url": "https://cryptoslate.com/hyperliquid-says-its-blockchain-architecture-could-make-quantum-security-migration-easier/",
+      "date": "2026-12-04T22:50:36+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T22:46:06+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "date": "2026-12-04T22:41:13+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T22:28:34+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+      "date": "2026-12-04T22:26:34+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T22:26:29+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+      "date": "2026-12-04T22:13:31+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "date": "2026-12-04T22:06:02+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+      "date": "2026-12-04T22:01:05+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T21:55:57+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+      "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+      "date": "2026-12-04T21:54:20+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "date": "2026-12-04T21:53:10+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T21:48:33+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "date": "2026-12-04T21:46:45+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Uber now offers two driverless robotaxi fleets in Las Vegas without charging riders extra",
+      "url": "https://cryptoslate.com/uber-now-offers-two-driverless-robotaxi-fleets-in-las-vegas-without-charging-riders-extra/",
+      "date": "2026-12-04T21:40:36+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "date": "2026-12-04T21:38:03+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "YouTube to stop paying subscription royalties for AI-made music",
+      "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+      "date": "2026-12-04T21:34:18+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T21:32:30+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "2026-12-04T21:30:00+00:00",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T21:18:52+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+      "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+      "date": "2026-12-04T21:15:24+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T21:14:42+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T21:13:36+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+      "date": "2026-12-04T21:12:38+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "date": "2026-12-04T21:06:06+00:00",
+      "source": "NY Times Technology"
+    },
+    {
+      "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+      "date": "2026-12-04T21:05:12+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "date": "2026-12-04T21:05:03+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T21:00:52+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T20:54:46+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T20:51:29+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T20:39:45+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+      "date": "2026-12-04T20:37:43+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
+      "url": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
+      "date": "2026-12-04T20:30:40+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "date": "2026-12-04T20:22:40+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "date": "2026-12-04T20:17:51+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T20:15:03+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "date": "2026-12-04T20:06:06+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T20:03:12+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+      "url": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+      "date": "2026-12-04T20:00:48+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
+      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T19:52:10+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
+      "url": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
+      "date": "2026-12-04T19:50:56+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+      "date": "2026-12-04T19:40:40+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T19:29:18+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+      "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+      "date": "2026-12-04T19:22:10+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
+      "url": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
+      "date": "2026-12-04T19:20:15+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "date": "2026-12-04T19:15:59+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Jensen Huang’s New Jackets",
+      "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "date": "2026-12-04T19:15:29+00:00",
+      "source": "NY Times Technology"
+    },
+    {
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T19:02:19+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "date": "2026-12-04T18:44:59+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+      "date": "2026-12-04T18:36:42+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T18:34:47+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T18:26:00+00:00",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "date": "2026-12-04T18:22:11+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T18:19:52+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
+      "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
+      "date": "2026-12-04T18:17:50+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "date": "2026-12-04T18:15:47+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+      "date": "2026-12-04T18:14:41+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Race to find new home for town centre post office",
+      "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T18:04:45+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
+      "url": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
+      "date": "2026-12-04T18:00:11+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
+      "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
+      "date": "2026-12-04T18:00:01+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T17:48:49+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "date": "2026-12-04T17:47:34+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "The meaning of Warren Buffett",
+      "url": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
+      "date": "2026-12-04T17:45:10+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+      "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+      "date": "2026-12-04T17:36:03+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+      "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
+      "date": "2026-12-04T17:35:15+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
+      "date": "2026-12-04T17:33:02+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Israel Says It Killed Armed Militants in Southern Syria",
+      "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "date": "2026-12-04T17:28:55+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+      "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+      "date": "2026-12-04T17:26:04+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04T17:18:57+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+      "date": "2026-12-04T17:18:53+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+      "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "date": "2026-12-04T17:15:03+00:00",
+      "source": "NY Times Business"
+    },
     {
       "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
       "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
@@ -147,12 +603,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T17:01:21+00:00",
-      "source": "BBC Business"
-    },
-    {
       "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
       "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
       "date": "2026-12-04T16:57:10+00:00",
@@ -163,12 +613,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T16:52:39+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "Stock Market Today: Stocks Drop on Weak Jobs Data and Tech Sector Worries",
-      "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-      "date": "2026-12-04T16:51:30+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "Bitcoin fear sinks to near-record lows but history shows buying the panic could backfire",
@@ -189,6 +633,12 @@
       "source": "NY Times Business"
     },
     {
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "date": "2026-12-04T16:40:07+00:00",
+      "source": "CoinDesk"
+    },
+    {
       "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
       "date": "2026-12-04T16:33:03+00:00",
@@ -207,12 +657,6 @@
       "source": "NY Times Business"
     },
     {
-      "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
-      "date": "2026-12-04T16:18:03+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
       "date": "2026-12-04T16:16:47+00:00",
@@ -223,12 +667,6 @@
       "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
       "date": "2026-12-04T16:14:24+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T16:09:39+00:00",
-      "source": "BBC World"
     },
     {
       "title": "How deadly riots in Indonesia's Papua region unfolded",
@@ -253,12 +691,6 @@
       "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
       "date": "2026-12-04T15:45:42+00:00",
       "source": "Decrypt"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T15:41:38+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
@@ -293,14 +725,8 @@
     {
       "title": "The Public Interrogation of Jensen Huang",
       "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-      "date": "2026-12-04T15:08:50+00:00",
+      "date": "2026-12-04T15:08:51+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
-      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "date": "2026-12-04T15:08:25+00:00",
-      "source": "NY Times Technology"
     },
     {
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -335,18 +761,6 @@
       "source": "Financial Times"
     },
     {
-      "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
-      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "date": "2026-12-04T14:50:36+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-      "date": "2026-12-04T14:38:03+00:00",
-      "source": "Financial Times"
-    },
-    {
       "title": "AI researchers just found a way around one of the hidden costs of building smarter agents",
       "url": "https://cryptoslate.com/ai2s-research-agents-scored-higher-on-live-web-tests-after-training-on-saved-pages/",
       "date": "2026-12-04T14:20:40+00:00",
@@ -365,6 +779,12 @@
       "source": "NY Times Business"
     },
     {
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T14:05:34+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
       "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
       "date": "2026-12-04T14:00:04+00:00",
@@ -381,12 +801,6 @@
       "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
       "date": "2026-12-04T13:55:06+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "date": "2026-12-04T13:53:15+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
@@ -413,12 +827,6 @@
       "source": "NY Times Business"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-04T13:27:41+00:00",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Wall Street to launch all-night share trading",
       "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T13:26:00+00:00",
@@ -435,12 +843,6 @@
       "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
       "date": "2026-12-04T13:17:47+00:00",
       "source": "Decrypt"
-    },
-    {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T13:17:20+00:00",
-      "source": "BBC Technology"
     },
     {
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -533,22 +935,10 @@
       "source": "BBC Business"
     },
     {
-      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-      "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "date": "2026-12-04T12:12:41+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
       "url": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
       "date": "2026-12-04T12:05:01+00:00",
       "source": "Financial Times"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T12:00:42+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
@@ -593,19 +983,19 @@
       "source": "CoinDesk"
     },
     {
-      "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
-      "url": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/",
-      "date": "2026-12-04T11:00:31+00:00",
-      "source": "CryptoSlate"
-    },
-    {
       "title": "The humbling of Jensen Huang",
       "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
       "date": "2026-12-04T11:00:31+00:00",
       "source": "Financial Times"
     },
     {
-      "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+      "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
+      "url": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/",
+      "date": "2026-12-04T11:00:31+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
       "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
       "date": "2026-12-04T11:00:12+00:00",
       "source": "CoinDesk"
@@ -705,6 +1095,12 @@
       "url": "https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html",
       "date": "2026-12-04T10:00:46+00:00",
       "source": "NY Times Technology"
+    },
+    {
+      "title": "Don’t Count Out ‘Bloomie’s’",
+      "url": "https://www.nytimes.com/2026/12/04/style/bloomingdales-department-store.html",
+      "date": "2026-12-04T10:00:28+00:00",
+      "source": "NY Times Business"
     },
     {
       "title": "Don’t Count Out ‘Bloomie’s’",
@@ -975,12 +1371,6 @@
       "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-04T00:37:19+00:00",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Jensen Huang’s New Jackets",
-      "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
-      "date": "2026-12-04T00:26:24+00:00",
-      "source": "NY Times Technology"
     },
     {
       "title": "New York City to ban fast e-bikes after fatal crashes",
@@ -1595,12 +1985,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Sequoia backs new crypto trading tech platform Twilight",
-      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "CoinDesk"
-    },
-    {
       "title": "Rethinking governance for AI at scale",
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "date": "2026-12-03T14:00:00+00:00",
@@ -1611,6 +1995,12 @@
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "date": "2026-12-03T14:00:00+00:00",
       "source": "MIT Technology Review"
+    },
+    {
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "CoinDesk"
     },
     {
       "title": "Lido expands into lending with checks for stolen crypto collateral",
@@ -1754,7 +2144,7 @@
       "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
       "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
       "date": "2026-12-03T11:51:26+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
@@ -2255,12 +2645,6 @@
       "source": "The Block"
     },
     {
-      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-      "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-      "date": "2026-12-02T20:58:12+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
       "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
       "date": "2026-12-02T20:51:42+00:00",
@@ -2504,7 +2888,7 @@
       "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
       "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
       "date": "2026-12-02T16:28:19+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times World"
     },
     {
       "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
@@ -2690,7 +3074,7 @@
       "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
       "url": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
       "date": "2026-12-02T13:00:06+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
@@ -3483,6 +3867,12 @@
       "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
       "date": "2026-12-01T16:50:53+00:00",
       "source": "CoinDesk"
+    },
+    {
+      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+      "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
+      "date": "2026-12-01T16:47:02+00:00",
+      "source": "NY Times Technology"
     },
     {
       "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
@@ -8493,14 +8883,14 @@
       "source": "Decrypt"
     },
     {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "date": "2026-11-25T20:00:00+00:00",
       "source": "Federal Reserve"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "date": "2026-11-25T20:00:00+00:00",
       "source": "Federal Reserve"
     },
