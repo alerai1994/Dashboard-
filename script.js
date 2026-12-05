@@ -4684,50 +4684,108 @@ const etfHistory={funds:{},lastFetch:0,loading:false,error:false};
 /* Historical ETF/ETP share-volume bars, from actual exchange volumes only.
    Each group sums real Yahoo Finance volume points for the selected period.
    No volume is estimated from prices or from the underlying crypto token. */
-function cryptoEtfVolumeChart(product,period,samples){
+const etfVolumeSelection=Object.create(null);
+function cryptoEtfVolumeBuckets(samples){
  const valid=samples.filter(p=>Array.isArray(p)&&p.length>=3&&
+  Number.isFinite(Number(p[0]))&&Number(p[0])>946684800&&
   p[2]!==null&&p[2]!==undefined&&p[2]!==''&&
   Number.isFinite(Number(p[2]))&&Number(p[2])>=0);
- if(!valid.length)return '<div class="crypto-etf-volumes">'+
-  '<div class="crypto-etf-volume-head"><strong>Volumi scambiati · '+esc(product.ticker)+'</strong></div>'+
-  '<p class="crypto-etf-volume-empty">Volumi ETF/ETP verificati non disponibili per '+esc(period)+'. Nessun volume simulato.</p></div>';
  const count=Math.min(24,valid.length),buckets=[];
  for(let i=0;i<count;i++){
   const first=Math.floor(i*valid.length/count),last=Math.floor((i+1)*valid.length/count);
   const chunk=valid.slice(first,Math.max(first+1,last));
   const volume=chunk.reduce((total,p)=>total+Number(p[2]),0);
-  buckets.push({volume,from:chunk[0][0],to:chunk[chunk.length-1][0]});
+  const complete=chunk.every(p=>Number(p[2])===0||(p[1]!==null&&p[1]!==''&&Number.isFinite(Number(p[1]))&&Number(p[1])>0));
+  const sum=complete?chunk.reduce((total,p)=>total+(Number(p[2])===0?0:Number(p[2])*Number(p[1])),0):null;
+  const turnover=Number.isFinite(sum)?sum:null;
+  buckets.push({volume,from:Number(chunk[0][0]),to:Number(chunk[chunk.length-1][0]),turnover,
+   reference:volume>0&&turnover!==null?turnover/volume:null});
  }
- const maxVolume=Math.max(1,...buckets.map(b=>b.volume));
+ return buckets;
+}
+function cryptoEtfVolumeChart(product,period,samples){
+ const buckets=cryptoEtfVolumeBuckets(samples);
+ if(!buckets.length)return '<div class="crypto-etf-volumes">'+
+  '<div class="crypto-etf-volume-head"><strong>Volumi scambiati · '+esc(product.ticker)+'</strong></div>'+
+  '<p class="crypto-etf-volume-empty">Volumi ETF/ETP verificati non disponibili per '+esc(period)+'. Nessun volume simulato.</p></div>';
+ const count=buckets.length,maxVolume=Math.max(1,...buckets.map(b=>b.volume));
  const compact=new Intl.NumberFormat('it-IT',{notation:'compact',maximumFractionDigits:1});
  const full=new Intl.NumberFormat('it-IT',{maximumFractionDigits:0});
  const day=t=>new Intl.DateTimeFormat('it-IT',{day:'2-digit',month:'2-digit',
   hour:'2-digit',minute:'2-digit',timeZone:'Europe/Rome'}).format(new Date(Number(t)*1000));
- const slot=465/count,width=Math.min(14,slot*.64),base=98;
- const bars=buckets.map((b,i)=>{
-  const height=b.volume>0?Math.max(1,76*b.volume/maxVolume):0;
+ const currency=String(etfHistory.funds[product.quoteId]?.currency||'').toUpperCase();
+ const money=value=>value===null?'—':( /^[A-Z]{3}$/.test(currency)?new Intl.NumberFormat('it-IT',{style:'currency',currency,maximumFractionDigits:2}).format(value):new Intl.NumberFormat('it-IT',{maximumFractionDigits:2}).format(value)+' (valuta n.d.)');
+ const key=product.quoteId+'|'+period,remembered=etfVolumeSelection[key];
+ let active=remembered===undefined?count-1:buckets.findIndex(b=>remembered>=b.from&&remembered<=b.to);
+ if(active<0)active=count-1;
+ const slot=465/count,width=Math.min(14,slot*.64),base=120;
+ const n=value=>Number(value).toFixed(2);
+ const points=buckets.map((b,i)=>{
+  const height=b.volume>0?Math.max(1,92*b.volume/maxVolume):0;
   const x=27+i*slot+(slot-width)/2,y=base-height;
-  const n=value=>Number(value).toFixed(2);
-  const tooltip=full.format(b.volume)+' quote scambiate · '+day(b.from)+
-   (b.to!==b.from?' – '+day(b.to):'');
+  return {...b,x,y,cx:x+width/2,volumeText:full.format(b.volume),dateText:day(b.from)+(b.to!==b.from?' – '+day(b.to):''),turnoverText:money(b.turnover),referenceText:money(b.reference)};
+ });
+ const bars=points.map(b=>{
+  const tooltip=b.volumeText+' quote scambiate · '+b.dateText;
   return '<g class="etf-volume-bar">'+
    '<title>'+esc(tooltip)+'</title>'+
-   '<rect class="etf-volume-rect" x="'+n(x)+'" y="'+n(y)+
-   '" width="'+n(width)+'" height="'+n(height)+'" rx="1" ry="1"/></g>';
+   '<rect class="etf-volume-rect" x="'+n(b.x)+'" y="'+n(b.y)+
+   '" width="'+n(width)+'" height="'+n(base-b.y)+'" rx="1" ry="1"/></g>';
  }).join('');
- const total=buckets.reduce((sum,b)=>sum+b.volume,0);
- return '<div class="crypto-etf-volumes">'+
+ const total=buckets.reduce((sum,b)=>sum+b.volume,0),selected=points[active];
+ return '<div class="crypto-etf-volumes" data-etf-volume-key="'+esc(key)+'" data-etf-volume-active="'+active+'" data-etf-volume-points="'+esc(JSON.stringify(points))+'">'+
   '<div class="crypto-etf-volume-head"><strong>Volumi scambiati · '+esc(product.ticker)+'</strong>'+
    '<span>'+esc(compact.format(total))+' quote · '+esc(period)+'</span></div>'+
-  '<svg class="etf-volume-svg" viewBox="0 0 520 120" preserveAspectRatio="none" role="img" '+
-   'aria-label="Volumi reali scambiati per '+esc(product.ticker)+', '+esc(period)+
-   ', totale '+esc(full.format(total))+' quote">'+
-   '<line class="etf-volume-baseline" x1="20" y1="98" x2="505" y2="98"/>'+
+  '<div class="etf-volume-interactive" data-etf-volume-interactive tabindex="0" role="group" aria-label="Esplora i volumi: tocca una barra oppure usa le frecce sinistra e destra">'+
+  '<div class="etf-volume-tooltip" data-etf-volume-tooltip style="--etf-tooltip-x:'+n(selected.cx/520*100)+'%"><strong data-etf-volume-count>'+esc(selected.volumeText)+' quote</strong><small data-etf-volume-date>'+esc(selected.dateText)+'</small></div>'+
+  '<svg class="etf-volume-svg" viewBox="0 0 520 145" preserveAspectRatio="none" role="img" aria-label="Volumi reali scambiati per '+esc(product.ticker)+', '+esc(period)+', totale '+esc(full.format(total))+' quote">'+
+   '<line class="etf-volume-baseline" x1="20" y1="120" x2="505" y2="120"/>'+
+   '<line class="etf-gridline" x1="20" y1="28" x2="505" y2="28"/><line class="etf-gridline" x1="20" y1="74" x2="505" y2="74"/>'+
    bars+
+   '<line class="etf-volume-cursor" data-etf-volume-cursor x1="'+n(selected.cx)+'" x2="'+n(selected.cx)+'" y1="18" y2="120"/>'+
+   '<circle class="etf-volume-dot" data-etf-volume-dot cx="'+n(selected.cx)+'" cy="'+n(selected.y)+'" r="4.5"/>'+
    '<text x="25" y="13">Max '+esc(compact.format(maxVolume))+' quote</text>'+
-   '<text x="25" y="115">'+esc(day(valid[0][0]))+'</text>'+
-   '<text x="495" y="115" text-anchor="end">'+esc(day(valid[valid.length-1][0]))+'</text>'+
-  '</svg><small>Yahoo Finance · volume reale delle quote ETF/ETP · possibile ritardo</small></div>';
+   '<text x="25" y="137">'+esc(day(buckets[0].from))+'</text>'+
+   '<text x="495" y="137" text-anchor="end">'+esc(day(buckets[count-1].to))+'</text>'+
+  '</svg></div>'+
+  '<div class="etf-volume-metrics" aria-live="polite" aria-atomic="true">'+
+   '<div><small>Quote scambiate</small><strong data-etf-volume-shares>'+esc(selected.volumeText)+'</strong></div>'+
+   '<div><small>Controvalore stimato</small><strong data-etf-volume-turnover>'+esc(selected.turnoverText)+'</strong></div>'+
+   '<div><small>Prezzo di riferimento</small><strong data-etf-volume-reference>'+esc(selected.referenceText)+'</strong></div></div>'+
+  '<small>Yahoo Finance · volume reale delle quote ETF/ETP · possibile ritardo. Controvalore stimato da volume × prezzo di chiusura di ciascun campione; riferimento ponderato per volume.</small></div>';
+}
+function selectEtfVolumePoint(host,index){
+ let points;try{points=JSON.parse(host.dataset.etfVolumePoints||'[]')}catch(_e){return;}
+ if(!points.length)return;
+ index=Math.max(0,Math.min(points.length-1,index));
+ const b=points[index];if(!b)return;
+ host.dataset.etfVolumeActive=String(index);etfVolumeSelection[host.dataset.etfVolumeKey]=b.to;
+ const set=(selector,value)=>{const node=host.querySelector(selector);if(node)node.textContent=value};
+ set('[data-etf-volume-count]',b.volumeText+' quote');set('[data-etf-volume-date]',b.dateText);
+ set('[data-etf-volume-shares]',b.volumeText);set('[data-etf-volume-turnover]',b.turnoverText);set('[data-etf-volume-reference]',b.referenceText);
+ const line=host.querySelector('[data-etf-volume-cursor]'),dot=host.querySelector('[data-etf-volume-dot]'),tip=host.querySelector('[data-etf-volume-tooltip]');
+ if(line){line.setAttribute('x1',b.cx);line.setAttribute('x2',b.cx)}
+ if(dot){dot.setAttribute('cx',b.cx);dot.setAttribute('cy',b.y)}
+ if(tip)tip.style.setProperty('--etf-tooltip-x',(b.cx/520*100)+'%');
+}
+function etfVolumePointer(event){
+ const target=event.target?.closest?.('[data-etf-volume-interactive]');if(!target)return;
+ if(event.type==='pointermove'&&event.pointerType!=='mouse'&&!event.buttons)return;
+ const host=target.closest('[data-etf-volume-key]'),svg=target.querySelector('.etf-volume-svg');
+ if(!host||!svg)return;
+ const bounds=svg.getBoundingClientRect();if(bounds.width<=0)return;
+ let points;try{points=JSON.parse(host.dataset.etfVolumePoints||'[]')}catch(_e){return;}
+ if(!points.length)return;
+ const x=(event.clientX-bounds.left)/bounds.width*520;
+ const index=points.reduce((best,p,i)=>Math.abs(p.cx-x)<Math.abs(points[best].cx-x)?i:best,0);
+ if(String(index)!==host.dataset.etfVolumeActive)selectEtfVolumePoint(host,index);
+}
+function etfVolumeKeyboard(event){
+ const target=event.target?.closest?.('[data-etf-volume-interactive]');if(!target||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+ const host=target.closest('[data-etf-volume-key]');if(!host)return;
+ event.preventDefault();
+ const index=Number(host.dataset.etfVolumeActive)||0;
+ selectEtfVolumePoint(host,event.key==='Home'?0:event.key==='End'?Number.MAX_SAFE_INTEGER:index+(event.key==='ArrowLeft'?-1:1));
 }
 /* Extend the verified historical series with the newest independently
    sourced ETF share quote as soon as a new feed arrives. This is a snapshot
@@ -9945,6 +10003,10 @@ function setupEvents(){
    return;
   }
  });
+ $('#pageContainer').addEventListener('pointerdown',etfVolumePointer);
+ $('#pageContainer').addEventListener('pointermove',etfVolumePointer);
+ $('#pageContainer').addEventListener('click',etfVolumePointer);
+ $('#pageContainer').addEventListener('keydown',etfVolumeKeyboard);
  $('#pageContainer').addEventListener('keydown',e=>{if(e.key==='Enter'){const tr=e.target.closest('tr[data-asset]');if(tr)openAsset(tr.dataset.asset)}});
  $('#pageContainer').addEventListener('change',e=>{
   if(e.target.id==='orderBookVenueSelect'&&state.page==='orderbook'){
