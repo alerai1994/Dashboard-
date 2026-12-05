@@ -3907,7 +3907,7 @@ function secNewsCards(items){
    '<a class="sec-news-source" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Leggi la fonte ufficiale SEC '+sym('external')+'</a></article>';
  }).join('');
 }
-function newsPage(){
+function secNewsPage(){
  const total=secNewsState.items.length;
  const categories=SEC_CATEGORIES.filter(([id])=>id==='all'||secNewsState.items.some(item=>item.category===id));
  const chosen=secNewsState.selected;
@@ -3929,6 +3929,100 @@ function newsPage(){
  '<p class="data-footnote">Pubblicazioni originali in inglese. La lista raccoglie i feed ufficiali SEC disponibili e non rappresenta l’intero archivio storico. Gli aggiornamenti periodici possono subire ritardi.</p>'+
  '<p class="data-footnote"><a href="https://www.sec.gov/about/rss-feeds" target="_blank" rel="noopener noreferrer">Feed ufficiali SEC</a> · <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent" target="_blank" rel="noopener noreferrer">Ultimi depositi EDGAR</a></p></section>';
 }
+
+/* Economic news calendar — high-impact provider events, local time, no invented data. */
+const NEWS_API='https://showmytrades.com/api/public/calendar/v1?impact=high&days=30';
+const NEWS_SOURCE='https://showmytrades.com/tools/economic-calendar';
+const NEWS_CURRENCIES=['USD','EUR','GBP','JPY','AUD','NZD','CAD','CHF','CNY'];
+const NEWS_SEED=[
+ ['2026-12-09T19:00:00Z','Fed Interest Rate Decision','https://www.federalreserve.gov/newsevents/2026-december.htm'],
+ ['2026-12-09T19:00:00Z','FOMC Economic Projections','https://www.federalreserve.gov/monetarypolicy.htm'],
+ ['2026-12-09T19:00:00Z',"Fed's Monetary Policy Statement",'https://www.federalreserve.gov/newsevents/2026-december.htm'],
+ ['2026-12-09T19:30:00Z','FOMC Press Conference','https://www.federalreserve.gov/newsevents/2026-december.htm'],
+ ...['Consumer Price Index MoM','Consumer Price Index YoY','Consumer Price Index ex Food & Energy MoM','Consumer Price Index ex Food & Energy YoY'].map(title=>['2026-12-10T13:30:00Z',title,'https://www.bls.gov/schedule/news_release/cpi.htm'])
+].map(([time,title,url],i)=>({id:'official-'+i,ts:Date.parse(time)/1000,title,url,currency:'USD',impact:'high',previous:'',forecast:'',actual:'',status:'scheduled'}));
+const nc={tab:'calendar',period:load('newsCalendarPeriod','week-next'),currency:load('newsCalendarCurrency','USD'),alerts:load('newsCalendarAlerts',false)===true,prefs:false,events:[],loaded:false,busy:false,lastTry:0,stamp:0,error:false,selected:null,notified:new Set()};
+function newsNormalize(rows){
+ if(!Array.isArray(rows))throw Error('Invalid calendar');
+ const out=new Map();
+ for(const r of rows){
+  if(!r||r.impact!=='high'||!NEWS_CURRENCIES.includes(r.currency)||typeof r.title!=='string'||!r.title.trim()||r.status==='cancelled')continue;
+  const ts=Number(r.ts);if(!Number.isFinite(ts)||ts<946684800||ts>4102444800)continue;
+  const id=String(r.id||[r.currency,r.title,ts].join('|')).slice(0,250);
+  const val=k=>typeof r[k]==='string'||typeof r[k]==='number'?String(r[k]).slice(0,100):'';
+  out.set(id,{id,ts,title:r.title.slice(0,250),currency:r.currency,impact:'high',previous:val('previous'),forecast:val('forecast'),actual:val('actual'),status:val('status'),confidence:val('confidence')});
+ }
+ return [...out.values()].sort((a,b)=>a.ts-b.ts);
+}
+try{const c=load('newsCalendarSnapshot',null);if(c&&Array.isArray(c.events)&&Number.isFinite(c.stamp)&&Date.now()-c.stamp<48*3600000){nc.events=newsNormalize(c.events);nc.stamp=c.stamp;nc.loaded=true}}catch(_e){}
+function newsRange(now=new Date()){
+ const start=new Date(now);start.setHours(0,0,0,0);const end=new Date(start);
+ if(nc.period==='week-next'||nc.period==='week-this'){start.setDate(start.getDate()-((start.getDay()+6)%7)+(nc.period==='week-next'?7:0));end.setTime(start.getTime());end.setDate(end.getDate()+7)}
+ else end.setDate(end.getDate()+(nc.period==='today'?1:nc.period==='month'?30:7));
+ return [start.getTime()/1000,end.getTime()/1000];
+}
+function newsRows(now=new Date()){
+ const [start,end]=newsRange(now);return (nc.loaded?nc.events:NEWS_SEED).filter(r=>r.ts>=start&&r.ts<end&&(nc.currency==='all'||r.currency===nc.currency)).sort((a,b)=>a.ts-b.ts);
+}
+function newsCountdown(ts,now=Date.now()/1000){
+ const left=ts-now;if(left<=0)return 'Scheduled time passed';
+ const d=Math.floor(left/86400),h=Math.floor(left%86400/3600),m=Math.floor(left%3600/60);
+ return 'in '+(d?d+'d '+h+'h':h?h+'h '+m+'m':Math.max(1,m)+'m');
+}
+function newsDate(ts,options){return new Intl.DateTimeFormat('en-US',options).format(new Date(ts*1000))}
+function newsTime(ts){return newsDate(ts,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}
+function newsScenario(r){
+ const name=r.title.toLowerCase();
+ if(/rate decision|cpi|consumer price index|pce price|inflation/.test(name))return 'Above forecast may pressure risk assets; below may support them.';
+ if(/statement|press conference|speech|minutes/.test(name))return 'More hawkish policy may weigh on risk assets; more dovish may support them.';
+ return 'Risk-on/off depends on the surprise, rates and wider market context.';
+}
+function newsCalendarMarkup(){
+ const now=Date.now()/1000,rows=newsRows(),next=rows.find(r=>r.ts>now),featured=rows.find(r=>r.ts>now&&/fed interest rate decision|fed rate decision/i.test(r.title))||next;
+ const [start,end]=newsRange(),range=newsDate(start,{month:'short',day:'numeric'})+' – '+newsDate(end-1,{month:'short',day:'numeric'});
+ const status=nc.busy?'SYNCING':nc.loaded&&!nc.error&&Date.now()-nc.stamp<=20*60000?'SYNCED':nc.loaded?'CACHED':nc.error?'OFFICIAL SCHEDULE':'CONNECTING';
+ const grouped=new Map();for(const r of rows){const day=newsDate(r.ts,{weekday:'long',month:'long',day:'2-digit'});if(!grouped.has(day))grouped.set(day,[]);grouped.get(day).push(r)}
+ const options=[['today','Today'],['week-this','This week'],['week-next','Next week'],['week','Next 7 days'],['month','Next 30 days']];
+ const countdown=r=>'<span class="nc-countdown" data-news-countdown="'+r.ts+'">'+esc(newsCountdown(r.ts))+'</span>';
+ const scenario=r=>'<span class="nc-scenario"><small>SCENARIO</small><span>'+esc(newsScenario(r))+'</span></span>';
+ const card=r=>'<button type="button" class="nc-event" data-news-event="'+esc(r.id)+'"><span class="nc-event-time"><strong>'+esc(newsTime(r.ts))+'</strong><small>'+esc(r.currency)+'</small></span><span class="nc-event-body"><strong>'+esc(r.title)+'</strong>'+countdown(r)+scenario(r)+'</span><span class="nc-chevron" aria-hidden="true">›</span></button>';
+ return '<section class="news-calendar" aria-label="Economic calendar"><div class="nc-summary"><div><small>★★★ EVENTS</small><strong>'+rows.length+'</strong></div><div><small>NEXT IN</small><strong'+(next?' data-news-countdown="'+next.ts+'"':'')+'>'+esc(next?newsCountdown(next.ts):'—')+'</strong></div><div class="nc-sync"><span>'+esc(status)+'</span><button type="button" data-news-refresh aria-label="Refresh calendar">↻</button></div></div>'+
+ '<details class="nc-preferences"'+(nc.prefs?' open':'')+'><summary><span class="nc-pref-icon" aria-hidden="true">☷</span><span><strong>PREFERENCES</strong><small>Period, region and alerts</small></span><span class="nc-chevron" aria-hidden="true">⌄</span></summary><div class="nc-preference-fields"><label>Period<select data-news-filter="period">'+options.map(([id,label])=>'<option value="'+id+'"'+(nc.period===id?' selected':'')+'>'+label+'</option>').join('')+'</select></label><label>Currency / region<select data-news-filter="currency">'+[['all','All currencies'],...NEWS_CURRENCIES.map(c=>[c,c])].map(([id,label])=>'<option value="'+id+'"'+(nc.currency===id?' selected':'')+'>'+label+'</option>').join('')+'</select></label><label class="nc-alert-toggle"><input type="checkbox" data-news-alert'+(nc.alerts?' checked':'')+'> Alerts 15 min before (app open)</label></div></details>'+
+ (featured?'<article class="nc-feature"><div class="nc-feature-top"><small>FEATURED EVENT · ★★★</small>'+countdown(featured)+'</div><p>'+esc(featured.currency+' · '+newsDate(featured.ts,{weekday:'short',month:'short',day:'numeric'})+' · '+newsTime(featured.ts))+'</p><h2>'+esc(featured.title)+'</h2>'+scenario(featured)+'<button type="button" data-news-event="'+esc(featured.id)+'">VIEW DETAILS ↗</button></article>':'')+
+ '<p class="nc-info">★★★ events only · automatic refresh · alerts while app is open. '+(nc.loaded?'Source cache up to 15 minutes.'+(nc.error?' Refresh failed; showing cached data.':''):'Limited official schedule; no forecasts or actual values until provider responds.')+'</p><div class="nc-list-head"><strong>EVENT CALENDAR</strong><small>'+esc(range)+'</small></div>'+
+ ([...grouped].map(([day,items])=>'<section class="nc-day"><div class="nc-day-head"><strong>'+esc(day)+'</strong><small>LOCAL TIME</small></div><div class="nc-events">'+items.map(card).join('')+'</div></section>').join('')||'<p class="nc-empty">'+(nc.busy?'Loading calendar…':nc.error&&!nc.loaded?'Provider unavailable; no verified events for this selection.':'No high-impact events available in this period.')+'</p>')+
+ '<footer class="nc-footer"><span>Source: <a href="'+NEWS_SOURCE+'" target="_blank" rel="noopener noreferrer">ShowMyTrades</a>'+(!nc.loaded?' · <a href="https://www.federalreserve.gov/newsevents/2026-december.htm" target="_blank" rel="noopener noreferrer">Federal Reserve</a> · <a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener noreferrer">BLS</a>':'')+'</span><span>HIGH IMPACT EVENTS ONLY ★★★</span></footer></section>';
+}
+function newsPage(){
+ return '<div class="nc-tabs" role="group" aria-label="News section"><button type="button" data-news-tab="calendar" aria-pressed="'+(nc.tab==='calendar')+'">Economic calendar</button><button type="button" data-news-tab="sec" aria-pressed="'+(nc.tab==='sec')+'">SEC News</button></div>'+
+ (nc.tab==='sec'?secNewsPage():'<div id="newsCalendarHost">'+newsCalendarMarkup()+'</div><dialog class="nc-dialog" id="newsCalendarDialog" aria-labelledby="ncDialogTitle"></dialog>');
+}
+function newsEventDetails(r){
+ const val=k=>esc(r[k]!==''&&r[k]!=null?r[k]:'—');
+ return '<div class="nc-dialog-top"><span>★★★ · DATA RELEASE</span><button type="button" data-news-close aria-label="Close event">×</button></div><h2 id="ncDialogTitle">'+esc(r.title)+'</h2><p class="nc-dialog-date">'+esc(r.currency+' · '+newsDate(r.ts,{weekday:'long',month:'long',day:'numeric',year:'numeric'})+' · '+newsTime(r.ts))+'</p><div class="nc-values">'+[['previous','PREVIOUS'],['forecast','FORECAST'],['actual','ACTUAL']].map(([key,label])=>'<div><small>'+label+'</small><strong>'+val(key)+'</strong></div>').join('')+'</div><p class="nc-dialog-note">'+(r.actual?'Actual value reported by provider. ':'Actual not available from source. ')+'Forecasts are not confirmed outcomes. Illustrative scenario, not a forecast: '+esc(newsScenario(r))+'</p><a class="nc-dialog-source" href="'+esc(r.url||NEWS_SOURCE)+'" target="_blank" rel="noopener noreferrer">Source ↗</a><button type="button" class="nc-close" data-news-close>CLOSE</button>';
+}
+function paintNewsCalendar(){
+ const host=$('#newsCalendarHost');if(!host||state.page!=='news'||nc.tab!=='calendar')return;
+ const details=host.querySelector('.nc-preferences');if(details)nc.prefs=details.open;host.innerHTML=newsCalendarMarkup();
+ const dialog=$('#newsCalendarDialog');if(dialog?.open&&nc.selected){const r=(nc.loaded?nc.events:NEWS_SEED).find(x=>x.id===nc.selected);if(r)dialog.innerHTML=newsEventDetails(r)}
+}
+function openNewsEvent(id){
+ const r=(nc.loaded?nc.events:NEWS_SEED).find(x=>x.id===id),dialog=$('#newsCalendarDialog');if(!r||!dialog)return;
+ nc.selected=id;dialog.innerHTML=newsEventDetails(r);if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','')}
+}
+function closeNewsEvent(){const d=$('#newsCalendarDialog');if(d){if(typeof d.close==='function')d.close();else d.removeAttribute('open')}nc.selected=null}
+async function loadNewsCalendar(force=false){
+ if(nc.busy||(!force&&Date.now()-nc.lastTry<15*60000))return;
+ nc.busy=true;nc.lastTry=Date.now();paintNewsCalendar();const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+ try{const response=await fetch(NEWS_API,{signal:controller.signal,cache:'no-store'});if(!response.ok)throw Error('Calendar '+response.status);const data=await response.json();nc.events=newsNormalize(data.events);nc.loaded=true;nc.error=false;nc.stamp=Date.now();save('newsCalendarSnapshot',{events:nc.events,stamp:nc.stamp})}
+ catch(_e){nc.error=true}finally{clearTimeout(timer);nc.busy=false;paintNewsCalendar()}
+}
+function tickNewsCalendar(){
+ if(state.page==='news'&&nc.tab==='calendar')document.querySelectorAll('[data-news-countdown]').forEach(n=>{const v=newsCountdown(Number(n.dataset.newsCountdown));if(n.textContent!==v)n.textContent=v});
+ if(((state.page==='news'&&nc.tab==='calendar')||nc.alerts)&&!document.hidden&&Date.now()-nc.lastTry>=15*60000)void loadNewsCalendar();
+ if(nc.alerts&&!document.hidden){const now=Date.now()/1000;for(const r of newsRows())if(r.ts>now&&r.ts-now<=900&&r.status!=='tentative'&&!nc.notified.has(r.id)){nc.notified.add(r.id);toast('★★★ '+r.currency+' · '+r.title+' · '+newsCountdown(r.ts))}}
+}
+
 async function loadSecNews(force=false){
  if(secNewsState.loading||(secNewsState.loaded&&!force))return;
  secNewsState.loading=true;
@@ -6415,7 +6509,7 @@ function render(){
   updateNav();
  paintCryptoPriceHighlights();
  if(state.page==='etf'){loadCryptoCapData();loadCryptoEtfHistory();}
- if(state.page==='news'&&!secNewsState.loaded&&!secNewsState.loading)loadSecNews();
+ if(state.page==='news'){if(nc.tab==='calendar')void loadNewsCalendar();else if(!secNewsState.loaded&&!secNewsState.loading)loadSecNews();}
  if(state.page==='global'||(state.page==='workspace'&&workspaceShown('global'))){
   if(!state.land)loadWorldShape();
   updateWorldSunlight(true);
@@ -9875,6 +9969,10 @@ function setupEvents(){
    if(btn.dataset.bullishPeriod){marketForceSetBullishPeriod(btn.dataset.bullishPeriod);return;}
    if(btn.dataset.forceFilter){setMarketForceFilter(btn.dataset.forceFilter);return;}
    if(btn.dataset.forceStep){marketForceStepAsset(Number(btn.dataset.forceStep));return;}
+   if(btn.dataset.newsTab){nc.tab=btn.dataset.newsTab==='sec'?'sec':'calendar';render();return;}
+   if(btn.dataset.newsRefresh!==undefined){void loadNewsCalendar(true);return;}
+   if(btn.dataset.newsEvent){openNewsEvent(btn.dataset.newsEvent);return;}
+   if(btn.dataset.newsClose!==undefined){closeNewsEvent();return;}
    if(btn.dataset.secCategory){secNewsState.selected=btn.dataset.secCategory;secNewsState.visible=20;render();return;}
   if(btn.dataset.secMore){secNewsState.visible+=20;render();return;}
   if(btn.dataset.secRefresh){loadSecNews(true);return;}
@@ -10009,6 +10107,9 @@ function setupEvents(){
  $('#pageContainer').addEventListener('keydown',etfVolumeKeyboard);
  $('#pageContainer').addEventListener('keydown',e=>{if(e.key==='Enter'){const tr=e.target.closest('tr[data-asset]');if(tr)openAsset(tr.dataset.asset)}});
  $('#pageContainer').addEventListener('change',e=>{
+  if(e.target.dataset.newsFilter==='period'){nc.period=e.target.value;save('newsCalendarPeriod',nc.period);paintNewsCalendar();return;}
+  if(e.target.dataset.newsFilter==='currency'){nc.currency=e.target.value;save('newsCalendarCurrency',nc.currency);paintNewsCalendar();return;}
+  if(e.target.dataset.newsAlert!==undefined){nc.alerts=e.target.checked;save('newsCalendarAlerts',nc.alerts);if(nc.alerts)tickNewsCalendar();return;}
   if(e.target.id==='orderBookVenueSelect'&&state.page==='orderbook'){
    const chosen=String(e.target.value||'');
    if(chosen&&!orderBookVerifiedVenues(orderBookState.id).some(row=>row.venue===chosen)){
@@ -10230,7 +10331,7 @@ function startVertexApp(){
  }
  setupEvents();updateVertexAppIcon();applyTheme();applyFontStyle();applyBrightness();updateClock();
  vertexRomeMarketDay=vertexRomeDayKey();
- setInterval(()=>{updateClock();checkVertexRomeMidnight()},1000);
+ setInterval(()=>{updateClock();checkVertexRomeMidnight();tickNewsCalendar()},1000);
  setInterval(()=>{if(state.adaptiveBrightness&&!document.hidden)applyBrightness()},60000);
  setInterval(updateWorldSunlight,1000);
  setInterval(()=>{
