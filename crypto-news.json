@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T23:58:51.778938+00:00",
+  "updatedAt": "2026-12-05T07:34:40.106714+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
-      "items": 6
+      "items": 5
     },
     "Ethereum Foundation": {
       "ok": true,
@@ -75,7 +75,7 @@
     },
     "Decrypt": {
       "ok": true,
-      "items": 38
+      "items": 37
     },
     "CryptoSlate": {
       "ok": true,
@@ -102,15 +102,15 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 37
+      "items": 32
     },
     "BBC Technology": {
       "ok": true,
-      "items": 20
+      "items": 21
     },
     "Financial Times": {
       "ok": true,
-      "items": 10
+      "items": 11
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,11 +122,11 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 55
+      "items": 58
     },
     "NY Times Technology": {
       "ok": true,
-      "items": 33
+      "items": 37
     },
     "MIT Technology Review": {
       "ok": true,
@@ -134,6 +134,270 @@
     }
   },
   "items": [
+    {
+      "title": "Thousands of toys on offer from £1 at charity sale",
+      "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T07:16:33+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:57:02+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:56:25+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
+      "url": "https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
+      "date": "2026-12-05T06:30:07+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:05:38+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T05:25:10+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "date": "2026-12-05T05:24:34+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+      "date": "2026-12-05T05:01:18+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "The rise of the populist right is not a mystery",
+      "url": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
+      "date": "2026-12-05T05:01:15+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
+      "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+      "date": "2026-12-05T05:01:10+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "date": "2026-12-05T05:01:08+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Suffer more to savour more",
+      "url": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+      "date": "2026-12-05T05:00:57+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Warren Buffett and the triumph of the casino",
+      "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+      "date": "2026-12-05T05:00:56+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "AI helps doctors detect stage 1 lung cancer missed in a routine chest X-ray report",
+      "url": "https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/",
+      "date": "2026-12-05T04:50:14+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+      "date": "2026-12-05T04:33:16+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+      "date": "2026-12-05T04:31:00+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+      "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+      "date": "2026-12-05T04:18:42+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T03:57:42+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T03:48:08+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T03:44:06+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "date": "2026-12-05T03:37:41+00:00",
+      "source": "NY Times Technology"
+    },
+    {
+      "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+      "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+      "date": "2026-12-05T03:30:42+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "date": "2026-12-05T03:03:13+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Nvidia filing delay raises new questions for chip group",
+      "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+      "date": "2026-12-05T02:50:21+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T02:34:15+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "date": "2026-12-05T02:11:09+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
+      "url": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
+      "date": "2026-12-05T02:10:22+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T02:08:26+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T02:00:24+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+      "date": "2026-12-05T01:57:11+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+      "date": "2026-12-05T01:48:30+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T01:42:21+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "date": "2026-12-05T01:33:03+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T01:32:28+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T01:32:05+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "date": "2026-12-05T01:27:50+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T01:00:00+00:00",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "date": "2026-12-05T00:58:32+00:00",
+      "source": "NY Times Technology"
+    },
+    {
+      "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
+      "url": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
+      "date": "2026-12-05T00:50:11+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "date": "2026-12-05T00:49:20+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "date": "2026-12-05T00:28:51+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T00:11:33+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "date": "2026-12-04T23:59:34+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "date": "2026-12-04T23:56:41+00:00",
+      "source": "NY Times Technology"
+    },
     {
       "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
       "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
@@ -159,6 +423,12 @@
       "source": "Financial Times"
     },
     {
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T23:00:13+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
       "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
       "date": "2026-12-04T22:50:41+00:00",
@@ -177,28 +447,10 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
-      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-      "date": "2026-12-04T22:41:13+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-04T22:28:34+00:00",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
-      "date": "2026-12-04T22:26:34+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T22:26:29+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
@@ -297,21 +549,15 @@
       "source": "BBC Business"
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T21:13:36+00:00",
-      "source": "BBC Business"
-    },
-    {
       "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
       "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "date": "2026-12-04T21:12:38+00:00",
+      "date": "2026-12-04T21:12:39+00:00",
       "source": "NY Times Business"
     },
     {
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
       "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "date": "2026-12-04T21:06:06+00:00",
+      "date": "2026-12-04T21:06:07+00:00",
       "source": "NY Times Technology"
     },
     {
@@ -327,12 +573,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T21:00:52+00:00",
-      "source": "BBC World"
-    },
-    {
       "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T20:54:46+00:00",
@@ -343,6 +583,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T20:51:29+00:00",
       "source": "BBC Business"
+    },
+    {
+      "title": "US Supreme Court allows firing squad execution of former soldier",
+      "url": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
+      "date": "2026-12-04T20:47:13+00:00",
+      "source": "Financial Times"
     },
     {
       "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
@@ -503,7 +749,7 @@
     {
       "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "date": "2026-12-04T18:14:41+00:00",
+      "date": "2026-12-04T18:14:42+00:00",
       "source": "NY Times World"
     },
     {
@@ -533,7 +779,7 @@
     {
       "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
       "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-      "date": "2026-12-04T17:47:34+00:00",
+      "date": "2026-12-04T17:47:35+00:00",
       "source": "NY Times World"
     },
     {
@@ -583,6 +829,12 @@
       "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
       "date": "2026-12-04T17:18:53+00:00",
       "source": "NY Times World"
+    },
+    {
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T17:17:58+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
@@ -699,7 +951,7 @@
       "source": "The Block"
     },
     {
-      "title": "How much ££ on a Secret Santa present?",
+      "title": "How much do you spend on a Secret Santa present?",
       "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T15:31:24+00:00",
       "source": "BBC Business"
@@ -777,12 +1029,6 @@
       "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
       "date": "2026-12-04T14:17:46+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T14:05:34+00:00",
-      "source": "BBC World"
     },
     {
       "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
@@ -1055,18 +1301,6 @@
       "source": "BBC Business"
     },
     {
-      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
-      "date": "2026-12-04T10:04:12+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "date": "2026-12-04T10:02:55+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?",
       "url": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
       "date": "2026-12-04T10:02:41+00:00",
@@ -1175,12 +1409,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-      "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-      "date": "2026-12-04T07:45:53+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
       "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
       "date": "2026-12-04T07:25:25+00:00",
@@ -1213,7 +1441,7 @@
     {
       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
       "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "date": "2026-12-04T06:28:41+00:00",
+      "date": "2026-12-04T06:28:42+00:00",
       "source": "NY Times World"
     },
     {
@@ -1431,12 +1659,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-03T22:57:43+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T22:51:27+00:00",
-      "source": "BBC Business"
     },
     {
       "title": "An iPhone with 12 GB of RAM handled an AI workload spanning 69.5 GB of data",
@@ -2887,7 +3109,7 @@
     {
       "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
       "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-      "date": "2026-12-02T16:28:19+00:00",
+      "date": "2026-12-02T16:28:20+00:00",
       "source": "NY Times World"
     },
     {
@@ -11289,14 +11511,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
       "date": "2026-11-05T16:00:00+00:00",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "INJC, The Canary Staked INJ ETF, Is Now Live on Nasdaq",
-      "url": "https://injective.com/blog/injc",
-      "date": "2026-11-05T00:00:00+00:00",
-      "source": "Injective Official",
-      "project": "INJ",
-      "datePrecision": "day"
     }
   ]
 }
