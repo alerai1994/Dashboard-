@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:35:28.040217+00:00",
+  "updatedAt": "2026-12-05T22:51:10.690110+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Solana Agave releases": {
       "ok": true,
-      "items": 6
+      "items": 5
     },
     "Chainlink Blog": {
       "ok": false,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 28
+      "items": 24
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 11
+      "items": 8
     },
     "Federal Reserve": {
       "ok": true,
@@ -134,6 +134,138 @@
     }
   },
   "items": [
+    {
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "date": "2026-12-05T22:08:10+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T22:02:07+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T21:48:29+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "date": "2026-12-05T21:31:28+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+      "date": "2026-12-05T21:31:08+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "US military executes Fort Hood murderer by firing squad",
+      "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+      "date": "2026-12-05T21:07:45+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:56:26+00:00",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:46:13+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+      "date": "2026-12-05T20:35:27+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:16:36+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+      "date": "2026-12-05T19:59:07+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "date": "2026-12-05T19:33:59+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "date": "2026-12-05T19:26:21+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+      "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+      "date": "2026-12-05T19:15:45+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T19:04:15+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T18:55:01+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
+      "url": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
+      "date": "2026-12-05T18:20:37+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "date": "2026-12-05T17:56:00+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "date": "2026-12-05T17:13:38+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "date": "2026-12-05T17:01:02+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T16:59:38+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "date": "2026-12-05T16:46:36+00:00",
+      "source": "The Block"
+    },
     {
       "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
@@ -165,12 +297,6 @@
       "source": "Financial Times"
     },
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T15:39:33+00:00",
-      "source": "BBC World"
-    },
-    {
       "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
       "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
       "date": "2026-12-05T15:37:42+00:00",
@@ -179,7 +305,7 @@
     {
       "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
       "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-      "date": "2026-12-05T15:13:10+00:00",
+      "date": "2026-12-05T15:13:11+00:00",
       "source": "NY Times World"
     },
     {
@@ -225,7 +351,7 @@
       "source": "Decrypt"
     },
     {
-      "title": "I called a $49,000 Bitcoin bottom. It fell below $42,000",
+      "title": "Why I called $49,000 for Bitcoin last year before any of this AI cryptography panic",
       "url": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
       "date": "2026-12-05T14:00:25+00:00",
       "source": "CryptoSlate"
@@ -237,34 +363,16 @@
       "source": "NY Times Business"
     },
     {
-      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-      "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-      "date": "2026-12-05T13:47:08+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
       "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
       "date": "2026-12-05T13:23:06+00:00",
       "source": "NY Times World"
     },
     {
-      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-      "date": "2026-12-05T13:13:49+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
       "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
       "date": "2026-12-05T13:08:28+00:00",
       "source": "NY Times Technology"
-    },
-    {
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-      "date": "2026-12-05T13:03:12+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
@@ -277,12 +385,6 @@
       "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
       "date": "2026-12-05T13:00:00+00:00",
       "source": "CoinDesk"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T12:28:39+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Community cafe tackles food poverty and isolation",
@@ -324,19 +426,13 @@
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T10:59:40+00:00",
-      "source": "BBC World"
+      "source": "BBC Technology"
     },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-05T10:23:00+00:00",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "date": "2026-12-05T10:16:42+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
@@ -461,7 +557,7 @@
     {
       "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
       "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-      "date": "2026-12-05T05:01:18+00:00",
+      "date": "2026-12-05T05:01:19+00:00",
       "source": "NY Times World"
     },
     {
@@ -1555,7 +1651,7 @@
     {
       "title": "How to Get Your Ski Gear to the Mountain",
       "url": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
-      "date": "2026-12-04T10:01:01+00:00",
+      "date": "2026-12-04T10:01:02+00:00",
       "source": "NY Times Business"
     },
     {
@@ -2055,12 +2151,6 @@
       "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
       "date": "2026-12-03T20:12:56+00:00",
       "source": "The Block"
-    },
-    {
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-      "date": "2026-12-03T19:53:31+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
@@ -11730,15 +11820,6 @@
       "source": "Ethereum Foundation",
       "project": "ETH",
       "official": true
-    },
-    {
-      "title": "Solana Agave releases: Release v4.4.1",
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.1",
-      "date": "2026-11-05T19:38:43+00:00",
-      "source": "Solana Agave releases",
-      "project": "SOL",
-      "official": true,
-      "kind": "software-release"
     }
   ]
 }
