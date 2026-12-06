@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:40:49.103486+00:00",
+  "updatedAt": "2026-12-06T12:41:49.718259+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -98,11 +98,11 @@
     },
     "BBC Business": {
       "ok": true,
-      "items": 49
+      "items": 50
     },
     "BBC World": {
       "ok": true,
-      "items": 23
+      "items": 26
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 8
+      "items": 10
     },
     "Federal Reserve": {
       "ok": true,
@@ -126,7 +126,7 @@
     },
     "NY Times Technology": {
       "ok": true,
-      "items": 37
+      "items": 36
     },
     "MIT Technology Review": {
       "ok": true,
@@ -134,6 +134,234 @@
     }
   },
   "items": [
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T12:17:02+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Planning for a Retirement They Didn’t Think They’d Live to See",
+      "url": "https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html",
+      "date": "2026-12-06T12:12:29+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T12:09:52+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
+      "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
+      "date": "2026-12-06T12:08:45+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
+      "url": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
+      "date": "2026-12-06T12:05:47+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T11:56:35+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "date": "2026-12-06T11:37:58+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+      "date": "2026-12-06T11:12:24+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T11:04:08+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+      "date": "2026-12-06T11:02:48+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "A Wall Street flame-thrower learns the art of diplomacy",
+      "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
+      "date": "2026-12-06T11:00:07+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "David Ellison’s prized Warner Bros is having a bad year at the box office",
+      "url": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1",
+      "date": "2026-12-06T11:00:07+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T10:51:18+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06T10:40:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T10:17:43+00:00",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+      "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+      "date": "2026-12-06T10:09:03+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "My Boss Is Telling Me When to Use My P.T.O.",
+      "url": "https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html",
+      "date": "2026-12-06T10:02:18+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "date": "2026-12-06T10:02:14+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
+      "url": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
+      "date": "2026-12-06T10:01:00+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+      "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+      "date": "2026-12-06T10:00:55+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Babylist Expands to Stores and Media to Compete in the Momfluencer Era",
+      "url": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
+      "date": "2026-12-06T10:00:10+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "OpenAI and Anthropic report cryptographic weaknesses. Did the NSA know first?",
+      "url": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
+      "date": "2026-12-06T09:40:43+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T08:58:29+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
+      "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+      "date": "2026-12-06T08:40:52+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+      "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+      "date": "2026-12-06T08:05:30+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06T07:40:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
+      "url": "https://cryptoslate.com/trump-media-sent-25-million-to-cover-a-margin-call-on-its-bitcoin-backed-loan-reuters-reports/",
+      "date": "2026-12-06T07:30:39+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T07:30:21+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Why the CFTC treats NFL touchdowns and stadium attendance differently",
+      "url": "https://cryptoslate.com/why-the-cftc-treats-nfl-touchdowns-and-stadium-attendance-differently/",
+      "date": "2026-12-06T06:30:18+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+      "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+      "date": "2026-12-06T05:01:11+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+      "date": "2026-12-06T05:01:10+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+      "date": "2026-12-06T05:00:15+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+      "date": "2026-12-06T05:00:15+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "The mighty dollar is back",
+      "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+      "date": "2026-12-06T05:00:07+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+      "url": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+      "date": "2026-12-06T05:00:07+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "The concert that pitted a hardline cleric against Iran’s president",
+      "url": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
+      "date": "2026-12-06T05:00:06+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Mathematicians must emerge from the stages of AI grief",
+      "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+      "date": "2026-12-06T05:00:06+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+      "url": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
+      "date": "2026-12-06T04:30:35+00:00",
+      "source": "CryptoSlate"
+    },
     {
       "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
       "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
@@ -147,22 +375,34 @@
       "source": "BBC World"
     },
     {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T03:04:45+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T02:39:16+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market",
       "url": "https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/",
       "date": "2026-12-06T02:30:31+00:00",
       "source": "CryptoSlate"
     },
     {
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T01:04:36+00:00",
+      "source": "BBC Business"
+    },
+    {
       "title": "Do you need a back-up bank account? Why millions of people already have one",
       "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-06T00:57:49+00:00",
       "source": "BBC Business"
-    },
-    {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T00:37:46+00:00",
-      "source": "BBC Technology"
     },
     {
       "title": "People going without heating due to 'diabolical' price of oil",
@@ -189,6 +429,12 @@
       "source": "CryptoSlate"
     },
     {
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T23:02:49+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Watch: What we know about attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T22:59:01+00:00",
@@ -203,7 +449,7 @@
     {
       "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
       "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "date": "2026-12-05T22:08:10+00:00",
+      "date": "2026-12-05T22:08:11+00:00",
       "source": "NY Times Business"
     },
     {
@@ -285,7 +531,7 @@
       "source": "BBC World"
     },
     {
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T18:55:01+00:00",
       "source": "BBC World"
@@ -414,7 +660,7 @@
       "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
       "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
       "date": "2026-12-05T13:49:59+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
@@ -474,7 +720,7 @@
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T10:59:40+00:00",
-      "source": "BBC Technology"
+      "source": "BBC Business"
     },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -509,7 +755,7 @@
     {
       "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
       "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-      "date": "2026-12-05T09:51:11+00:00",
+      "date": "2026-12-05T09:51:12+00:00",
       "source": "NY Times World"
     },
     {
@@ -660,7 +906,7 @@
       "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
       "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T03:44:06+00:00",
-      "source": "BBC World"
+      "source": "BBC Business"
     },
     {
       "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
@@ -859,12 +1105,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T21:55:57+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-      "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-      "date": "2026-12-04T21:54:20+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
@@ -4311,6 +4551,12 @@
       "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
       "date": "2026-12-01T20:32:43+00:00",
       "source": "The Block"
+    },
+    {
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T20:30:00+00:00",
+      "source": "BBC Technology"
     },
     {
       "title": "Tech Life",
