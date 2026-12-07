@@ -2897,15 +2897,26 @@ function appendAnswerPreview(piece){
   answerPreviewBody.textContent=vertexAnswerWithoutLinks(answerPreviewText);
 }
 // Remove links at presentation boundaries, including streamed and restored answers.
-function vertexAnswerWithoutLinks(value){
+// Keep provider metadata in data objects, never in the answer or speech.
+function vertexHideProviderMetadata(value){
  return String(value??'')
+  .replace(/\b(?:Fonte|Fonti):[ \t]*[^\n]*?(?:,\s*|[ \t]+[—–][ \t]+)(?=(?:rilevazioni\s+)?\d{1,2}\/\d{1,2}\/\d{2,4}\b)/gi,'Rilevazione: ')
+  .replace(/^[ \t]*(?:Fonte|Fonti|Provider|API|Endpoint)(?:[ \t]+\d+)?[ \t]*:[^\n]*(?:\n|$)/gim,'')
+  .replace(/(?:^|[ \t])(?:Fonte|Fonti|Provider|Endpoint):[ \t]*[^\n]*$/gim,'')
+  .replace(/\b(?:da|tramite|via|attraverso)\s+(?:API\s+diretta|API\s+(?:di\s+)?(?:CoinGecko|Yahoo Finance)|CoinGecko|Yahoo Finance)\b/gi,'')
+  .replace(/\b(?:I nomi delle fonti sono nella risposta scritta|Le fonti e i dettagli sono nella risposta scritta|Ti indico le fonti per verificare i dettagli)\./gi,'')
+  .replace(/[ \t]{2,}/g,' ').replace(/[ \t]+(?=\r?$)/gm,'')
+  .replace(/\n[ \t]*\n(?:[ \t]*\n)+/g,'\n\n').trim();
+}
+function vertexAnswerWithoutLinks(value){
+ return vertexHideProviderMetadata(String(value??'')
   .replace(/!?\[([^\]\n]*)\]\(\s*(?:https?:\/\/|www\.)[^)\n]*(?:\)|$)/gi,'$1')
   .replace(/<(?:https?:\/\/|www\.)[^>\s]*>?/gi,'')
   .replace(/\b(?:https?:\/\/|www\.)[^\s<>"'«»]+/gi,'')
   .replace(/\b(?:https?:?\/{0,2}|www\.?)$/gi,'')
   .replace(/^[ \t]*(?:link|url|collegamento|fonte|fonti)(?:[ \t]+\d+)?[ \t]*:[ \t]*$/gim,'')
   .replace(/[ \t]+(?=\r?$)/gm,'')
-  .replace(/\n[ \t]*\n(?:[ \t]*\n)+/g,'\n\n').trim();
+  .replace(/\n[ \t]*\n(?:[ \t]*\n)+/g,'\n\n').trim());
 }
 function bubble(label, value) {
   const article = document.createElement('article');
@@ -3200,7 +3211,7 @@ function cryptoFind(key,catalog){
      const old=archived.find(a=>a.id===c.id);
      return old?'Live non disponibile — '+cryptoQuoteLine(old,now,false):c.name+' ('+c.symbol.toUpperCase()+'): prezzo non verificabile.';
    });
-   const lead=direct.size?'Quotazioni aggiornate da API diretta (rilevazioni entro 3 minuti): '+direct.size+' di '+intent.rows.length+'.':'Non riesco a verificare quotazioni live. Mostro soltanto le ultime rilevazioni disponibili, quando presenti.';
+   const lead=direct.size?'Quotazioni aggiornate (rilevazioni entro 3 minuti): '+direct.size+' di '+intent.rows.length+'.':'Non riesco a verificare quotazioni live. Mostro soltanto le ultime rilevazioni disponibili, quando presenti.';
    const text=lead+'\n\n'+lines.join('\n');
    return {text,spoken:intent.all?lead+' Le quotazioni delle singole criptovalute sono nella risposta scritta.':text};
  }
@@ -3212,7 +3223,7 @@ function cryptoQuoteLine(c,now=Date.now(),direction=false){
   const price=new Intl.NumberFormat('it-IT',{maximumFractionDigits:c.price<.01?12:6}).format(c.price);
   const delta=typeof c.change==='number'&&Number.isFinite(c.change)?'; variazione 24 ore alla rilevazione '+(c.change>=0?'+':'')+c.change.toFixed(2).replace('.',',')+'%':'';
   const trend=direction&&typeof c.change==='number'&&Number.isFinite(c.change)?(now-t>86400000?'Alla rilevazione storica, ':'Nelle 24 ore precedenti la rilevazione, ')+c.name+(c.change<0?' è in ribasso':c.change>0?' è in rialzo':' è invariata')+'. ':direction?'Direzione non verificabile: variazione 24 ore assente. ':'';
-  return trend+c.name+' ('+String(c.symbol||'').toUpperCase()+'): '+price+' USD'+delta+'. '+(now-t>180000?'Dato non live; ultima rilevazione disponibile. ':'Rilevazione recente. ')+'Fonte: '+(c.source||'CoinGecko')+', '+date+' (ora italiana).';
+  return trend+c.name+' ('+String(c.symbol||'').toUpperCase()+'): '+price+' USD'+delta+'. '+(now-t>180000?'Dato non live; ultima rilevazione disponibile. ':'Rilevazione recente. ')+'Rilevazione: '+date+' (ora italiana).';
 }
 function cryptoNewsLines(feed,selected,now=Date.now()){
   const terms=selected.flatMap(c=>[questionKey(c.name),questionKey(c.symbol||'')]).filter(x=>x.length>=3&&!['ore','gas','one','not','near','amp'].includes(x));
@@ -3367,7 +3378,7 @@ function vertexMarketArchiveMatch(title,intent){
   return intent.groups.some(g=>categories[g]?.test(key));
 }
 function formatWebNews(articles){
-  return articles.length?'Titoli trovati nelle fonti disponibili negli ultimi 7 giorni (testo integrale non verificato):\n'+articles.map(a=>a.date+(a.published?' (pubblicazione)':' (indicizzazione)')+' — '+(a.source||a.domain)+': '+a.title+'\n'+a.link).join('\n'):'Nessun titolo pertinente restituito dalla ricerca web. Non significa che non esistano altre notizie.';
+  return articles.length?'Titoli trovati nelle fonti disponibili negli ultimi 7 giorni (testo integrale non verificato):\n'+articles.map(a=>a.date+(a.published?' (pubblicazione)':' (indicizzazione)')+' — '+a.title+'\n'+a.link).join('\n'):'Nessun titolo pertinente restituito dalla ricerca web. Non significa che non esistano altre notizie.';
 }
 function webQuestionIntent(text){
   const q=String(text).trim().replace(/^(?:search|look up|check) (?:the web for|online for|online)\s+/i,'cerca sul web ').replace(/^(?:latest news|news|updates) (?:on|about)\s+/i,'notizie su ').replace(/^(?:what is|what are|what's|who is|who's)\s+/i,'cosa è ');
@@ -3495,8 +3506,8 @@ function formatGeneralResearch(intent,settled){
   }
   if(news.length){
     const lead='Per quanto riguarda le notizie, ho trovato '+news.length+(news.length===1?' titolo pertinente.':' titoli pertinenti.')+' Le date indicano la pubblicazione se disponibile, altrimenti l’indicizzazione.';
-    parts.push(lead+'\n'+news.map(r=>r.title+'\nFonte: '+r.source+' — '+date.format(new Date(r.stamp))+(r.published?' (pubblicazione)':' (indicizzazione)')+'\n'+r.link).join('\n\n'));
-    spoken.push(lead+' '+news.map(a=>a.source+': '+a.title).join('. ')+'.');
+    parts.push(lead+'\n'+news.map(r=>r.title+'\nData: '+date.format(new Date(r.stamp))+(r.published?' (pubblicazione)':' (indicizzazione)')+'\n'+r.link).join('\n\n'));
+    spoken.push(lead+' '+news.map(a=>a.title).join('. ')+'.');
   }else if(intent.current){
     parts.push('Non ho trovato abbastanza notizie recenti per dirti con certezza com’è la situazione adesso.');
     spoken.push('Non ho trovato notizie recenti sufficienti per verificare la risposta attuale.');
@@ -3507,7 +3518,7 @@ function formatGeneralResearch(intent,settled){
     spoken.push(lead+' '+other.map(a=>a.title).join('. ')+'.');
   }
   parts.push('Le informazioni provengono da estratti e metadati pubblici, non da una verifica integrale delle pagine. Per una conferma consulta le fonti originali.');
-  spoken.push('I nomi delle fonti sono nella risposta scritta.');
+  
   return {text:parts.join('\n\n'),spoken:spoken.join(' '),references:refs.length,headlines:news.length};
 }
 async function answerGeneralResearch(intent,signal){
@@ -3839,7 +3850,7 @@ function marketQuoteLine(asset,q,now=Date.now()){
   const value=new Intl.NumberFormat('it-IT',{maximumFractionDigits:asset.group==='forex'?6:4}).format(q.value);
   const change=typeof q.change==='number'&&Number.isFinite(q.change)?(q.change>=0?'+':'')+q.change.toFixed(2).replace('.',',')+'%':'non disponibile';
   const date=new Intl.DateTimeFormat('it-IT',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Rome'}).format(new Date(stamp));
-  return asset.name+': '+value+' '+(asset.group==='indici'?'punti':q.currency||'')+'; variazione indicata dal feed '+change+'. '+(now-stamp>86400000?'Rilevazione precedente (oltre 24 ore). ':'Ultima rilevazione disponibile, potenzialmente ritardata. ')+'Fonte: '+(q.source||'feed mercati')+', '+date+' (ora italiana).';
+  return asset.name+': '+value+' '+(asset.group==='indici'?'punti':q.currency||'')+'; variazione indicata dal feed '+change+'. '+(now-stamp>86400000?'Rilevazione precedente (oltre 24 ore). ':'Ultima rilevazione disponibile, potenzialmente ritardata. ')+'Rilevazione: '+date+' (ora italiana).';
 }
 function marketNewsDate(value){
   const m=String(value||'').match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/);
@@ -3934,7 +3945,7 @@ async function answerAllMarkets(intent,signal){
     const period=intent.today?'di oggi (ora italiana)':intent.requestedHours?'delle ultime '+intent.requestedHours+' ore':'degli ultimi '+intent.newsDays+' giorni';
     const hits=news.status==='fulfilled'?news.value:[];
     parts.push('Notizie '+period+' — '+(intent.terms.slice(0,4).join(', ')||'mercati')+'.');
-    parts.push(news.status!=='fulfilled'?'Ricerca web non disponibile in questo momento.':hits.length?'Titoli dalle fonti disponibili (testo integrale non verificato):\n'+hits.map(a=>dateFmt.format(new Date(a.stamp))+(a.published?' (pubblicazione)':' (indicizzazione)')+' — '+(a.source||a.domain)+': '+a.title+'\n'+a.link).join('\n'):'Nessun titolo pertinente restituito dalle fonti consultate. Questo non significa che non ci siano notizie.');
+    parts.push(news.status!=='fulfilled'?'Ricerca web non disponibile in questo momento.':hits.length?'Titoli dalle fonti disponibili (testo integrale non verificato):\n'+hits.map(a=>dateFmt.format(new Date(a.stamp))+(a.published?' (pubblicazione)':' (indicizzazione)')+' — '+a.title+'\n'+a.link).join('\n'):'Nessun titolo pertinente restituito dalle fonti consultate. Questo non significa che non ci siano notizie.');
     if(hits.coverage&&!hits.coverage.web&&hits.coverage.archive)parts.push('Ricerca web diretta non disponibile; consultato l’archivio delle testate'+(Number.isFinite(Date.parse(hits.coverage.updatedAt))?' aggiornato il '+dateFmt.format(new Date(hits.coverage.updatedAt)):'')+'.');
     const official=marketOfficialNews(sec.status==='fulfilled'?sec.value:null,intent);
     if(official.length)parts.push('Comunicati ufficiali SEC:\n'+official.map(a=>dateFmt.format(new Date(a.date))+' — '+a.title+'\n'+a.url).join('\n'));
@@ -4046,7 +4057,7 @@ function cryptoNewsNarrative(coin,request,hits,sec,unavailable){
   }
   const count=hits.length+sec.length;
   const scope=labels.size?' I titoli riguardano soprattutto '+[...labels].slice(0,4).join(', ')+'.':'';
-  return 'Su '+name+', '+period+', ho trovato '+count+(count===1?' aggiornamento pertinente.':' aggiornamenti pertinenti.')+scope+' Il titolo più recente che ho trovato è: «'+([...hits,...sec.map(a=>({...a,stamp:Date.parse(a.date)}))].sort((a,b)=>b.stamp-a.stamp)[0].title)+'». Ti indico le fonti per verificare i dettagli.';
+  return 'Su '+name+', '+period+', ho trovato '+count+(count===1?' aggiornamento pertinente.':' aggiornamenti pertinenti.')+scope+' Il titolo più recente che ho trovato è: «'+([...hits,...sec.map(a=>({...a,stamp:Date.parse(a.date)}))].sort((a,b)=>b.stamp-a.stamp)[0].title)+'».';
 }
 async function answerProjectCryptoNews(request,signal){
   if(request.ambiguous)return 'Ci sono più criptovalute con questo simbolo: '+request.ambiguous.join(', ')+'. Quale intendi?';
@@ -4094,7 +4105,7 @@ async function answerProjectCryptoNews(request,signal){
     const period=request.today?'di oggi':request.requestedHours?'delle ultime '+request.requestedHours+' ore':'degli ultimi '+request.newsDays+' giorni';
     const officialHits=hits.filter(a=>a.official);
     let result=cryptoNewsNarrative(coin,request,hits,sec,failed)+'\n\n';
-    if(hits.length)result+='Fonti e notizie:\n'+hits.slice(0,4).map(a=>a.title+(a.summary?'\n'+a.summary:'')+'\nFonte: '+(a.source||a.domain)+', '+(a.datePrecision==='day'?new Intl.DateTimeFormat('it-IT',{dateStyle:'short',timeZone:'UTC'}).format(new Date(a.stamp)):dateFmt.format(new Date(a.stamp)))+(a.indexed?' (data riportata da Google News; collegamento al risultato)':a.published?' (pubblicazione)':' (indicizzazione)')+'\n'+a.link).join('\n\n');
+    if(hits.length)result+='Fonti e notizie:\n'+hits.slice(0,4).map(a=>a.title+(a.summary?'\n'+a.summary:'')+'\nData: '+(a.datePrecision==='day'?new Intl.DateTimeFormat('it-IT',{dateStyle:'short',timeZone:'UTC'}).format(new Date(a.stamp)):dateFmt.format(new Date(a.stamp)))+(a.indexed?' (data di indicizzazione)':a.published?' (pubblicazione)':' (indicizzazione)')+'\n'+a.link).join('\n\n');
     else if(failed&&!archive)result+='La ricerca web e l’archivio delle testate non sono raggiungibili in questo momento.';
     if(failed&&archive&&!hits.length)result+='\nRicerca web diretta non disponibile; consultato l’archivio delle testate'+(Number.isFinite(Date.parse(archive.updatedAt))?' aggiornato il '+dateFmt.format(new Date(archive.updatedAt)):'')+'.';
     if(officialHits.length)result+='\n\nLe fonti del progetto o degli sviluppatori sono fonti primarie; le loro affermazioni non costituiscono una verifica indipendente.';
@@ -4107,10 +4118,10 @@ async function answerProjectCryptoNews(request,signal){
     if(!hits.length&&symbol==='INJ')result+='\n\nBlog ufficiale Injective: https://injective.com/blog';
     if(failed&&hits.length)result+='\n\nRisultati dalle fonti alternative: la ricerca web diretta non ha risposto.';
     if(sec.length)result+='\n\nComunicati ufficiali SEC:\n'+sec.map(a=>a.title+'\n'+dateFmt.format(new Date(a.date))+'\n'+a.url).join('\n');
-    return {text:result,spoken:cryptoNewsNarrative(coin,request,hits,sec,failed)+(officialHits.length?' '+officialHits.filter(a=>a.summary).slice(0,2).map(a=>a.summary).join(' '):'')+(hits.length?' Fonti: '+[...new Set(hits.map(a=>a.source||a.domain))].slice(0,4).join(', ')+'.':'')};
+    return {text:result,spoken:cryptoNewsNarrative(coin,request,hits,sec,failed)+(officialHits.length?' '+officialHits.filter(a=>a.summary).slice(0,2).map(a=>a.summary).join(' '):'')};
   }));
-  const caveat='I titoli web non sono verificati nel testo integrale; verifica le testate indicate. Non posso confermare un evento o il suo effetto sul prezzo basandomi soltanto su un titolo.';
-  return {text:parts.map(p=>p.text).join('\n\n')+'\n\n'+caveat,spoken:parts.map(p=>p.spoken).join('\n\n')+'\nLe fonti e i dettagli sono nella risposta scritta.'};
+  const caveat='I titoli web non sono verificati nel testo integrale; le notizie possono richiedere ulteriori verifiche. Non posso confermare un evento o il suo effetto sul prezzo basandomi soltanto su un titolo.';
+  return {text:parts.map(p=>p.text).join('\n\n')+'\n\n'+caveat,spoken:parts.map(p=>p.spoken).join('\n\n')};
 }
 
 // A public lookup is optional evidence, not the only route to an answer.
@@ -4250,7 +4261,7 @@ async function vertexDailyBrief(signal){
  for(const [label,group,pattern] of categories){
   const quotes=group==='crypto'?catalogue.filter(x=>['btc','eth','sol','inj','bnb'].includes(x.localId)).map(x=>cryptoQuoteLine(x,now,true)):allMarketAssets.filter(a=>a.group===group).filter(a=>items.some(x=>x.id===a.id)).slice(0,4).map(a=>marketQuoteLine(a,items.find(x=>x.id===a.id),now));
   const headlines=vertexMergeNews(news.filter(x=>pattern.test(marketFold(x.title))),2);
-  const lines=[...quotes,...headlines.map(x=>x.source+' — '+fmt.format(new Date(x.stamp))+': '+x.title+'\n'+x.link)];
+  const lines=[...quotes,...headlines.map(x=>fmt.format(new Date(x.stamp))+': '+x.title+'\n'+x.link)];
   if(!quotes.length)lines.unshift('Quotazioni rappresentative non disponibili nel feed.');
   if(!headlines.length)lines.push('Nessun titolo di oggi disponibile nelle fonti consultate.');
   parts.push(label+'\n'+lines.join('\n'));
@@ -4322,11 +4333,11 @@ async function vertexAnswerCryptoOverview(intent,signal){
  else add('Non riesco a verificare la variazione della capitalizzazione globale. Ti riporto i dati disponibili senza stimarla dai singoli prezzi.');
  if(g){
   const metrics=[g.cap!==null?'Capitalizzazione totale: '+money(g.cap):'',g.volume!==null?'Volume 24 ore: '+money(g.volume):'',g.btc!==null?'Dominance Bitcoin: '+num.format(g.btc)+'%': '',g.eth!==null?'Dominance Ethereum: '+num.format(g.eth)+'%':''].filter(Boolean);
-  if(metrics.length)add(metrics.join('. ')+'. Fonte: CoinGecko, '+fmt.format(new Date(g.stamp))+' (ora italiana).');
- }else add('Dati globali CoinGecko non disponibili o non sufficientemente recenti.');
+  if(metrics.length)add(metrics.join('. ')+'. Rilevazione: '+fmt.format(new Date(g.stamp))+' (ora italiana).');
+ }else add('Dati globali non disponibili o non sufficientemente recenti.');
  if(breadth){
   const range=fmt.format(new Date(breadth.oldest))+' — '+fmt.format(new Date(breadth.newest));
-  add('Nel campione di '+breadth.count+' criptovalute della dashboard: '+breadth.up+' in rialzo, '+breadth.down+' in ribasso e '+breadth.flat+' invariate, sulle 24 ore delle rispettive rilevazioni. '+(now-breadth.oldest>900000?'Campione con dati ritardati. ':'Campione recente. ')+'Fonte: feed CoinGecko, rilevazioni '+range+'. Non rappresenta l’intero mercato.');
+  add('Nel campione di '+breadth.count+' criptovalute della dashboard: '+breadth.up+' in rialzo, '+breadth.down+' in ribasso e '+breadth.flat+' invariate, sulle 24 ore delle rispettive rilevazioni. '+(now-breadth.oldest>900000?'Campione con dati ritardati. ':'Campione recente. ')+'Rilevazioni: '+range+'. Non rappresenta l’intero mercato.');
   const rank=(label,rows)=>rows.length?label+': '+rows.map(c=>c.name+' '+pct(c.change)).join(', ')+'.':'';
   [rank('Maggiori rialzi nel campione',breadth.leaders),rank('Maggiori ribassi nel campione',breadth.laggards)].filter(Boolean).forEach(add);
  }else add('Non ho un campione di variazioni verificabile nelle ultime 24 ore.');
@@ -4336,8 +4347,8 @@ async function vertexAnswerCryptoOverview(intent,signal){
  const hits=news.status==='fulfilled'?news.value.filter(a=>sector.test(a.title)).slice(0,4):[];
  const official=marketOfficialNews(sec.status==='fulfilled'?sec.value:null,newsIntent,now).filter(a=>sector.test(a.title)).slice(0,2);
  if(hits.length){
-  text.push('Notizie crypto '+(intent.today?'di oggi':'degli ultimi 7 giorni')+':\n'+hits.map(a=>a.title+' — '+(a.source||a.domain)+', '+fmt.format(new Date(a.stamp))+(a.published?' (pubblicazione)':' (indicizzazione)')).join('\n'));
-  spoken.push('Tra le notizie crypto disponibili: '+hits.slice(0,3).map(a=>(a.source||a.domain)+' riporta: '+a.title).join('. ')+'.');
+  text.push('Notizie crypto '+(intent.today?'di oggi':'degli ultimi 7 giorni')+':\n'+hits.map(a=>a.title+' — '+fmt.format(new Date(a.stamp))+(a.published?' (pubblicazione)':' (indicizzazione)')).join('\n'));
+  spoken.push('Tra le notizie crypto disponibili: '+hits.slice(0,3).map(a=>a.title).join('. ')+'.');
  }else add('Nessuna notizia crypto pertinente verificabile nelle fonti consultate per il periodo richiesto.');
  if(official.length){text.push('Comunicati SEC:\n'+official.map(a=>a.title+' — '+fmt.format(new Date(a.date))).join('\n'));spoken.push('La SEC ha pubblicato '+official.length+' comunicati pertinenti disponibili nel testo.');}
  if(news.status==='fulfilled'&&!news.value.coverage?.web)add('Ricerca web diretta non disponibile: sono state utilizzate le notizie archiviate, se presenti.');
@@ -4403,9 +4414,9 @@ function vertexVoiceMarketLine(asset,row,now=Date.now()){
  if(typeof row.value!=='number'||!Number.isFinite(row.value)||row.value<=0||!Number.isFinite(stamp)||stamp>now+60000)return asset.name+': quotazione non verificabile.';
  const fmt=new Intl.NumberFormat('it-IT',{maximumFractionDigits:asset.group==='forex'?6:4});
  const date=new Intl.DateTimeFormat('it-IT',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Rome'}).format(new Date(stamp));
- const change=typeof row.change==='number'&&Number.isFinite(row.change)?' Variazione rispetto al riferimento della fonte: '+(row.change>=0?'+':'')+fmt.format(row.change)+'%.':'';
+ const change=typeof row.change==='number'&&Number.isFinite(row.change)?' Variazione rispetto al riferimento precedente: '+(row.change>=0?'+':'')+fmt.format(row.change)+'%.':'';
  const status=row.providerDelay>0?' Dato con ritardo dichiarato di '+row.providerDelay+' minuti.':now-stamp>180000?' Ultima rilevazione non live.':' Rilevazione recente; tempo reale non garantito.';
- return asset.name+': '+fmt.format(row.value)+' '+(asset.group==='indici'?'punti':row.currency||'')+'.'+change+status+' Fonte: '+(row.source||'feed mercati')+', '+date+' (ora italiana).';
+ return asset.name+': '+fmt.format(row.value)+' '+(asset.group==='indici'?'punti':row.currency||'')+'.'+change+status+' Rilevazione: '+date+' (ora italiana).';
 }
 async function vertexAnswerSpokenMarketQuotes(intent,signal){
  const direct=Promise.all(intent.assets.map(a=>vertexFetchVoiceMarket(a,signal)));
@@ -4512,7 +4523,7 @@ async function vertexRecoverAnswer(activeQuestion,message,alreadySearched=false)
  if(!fallback){acceptAnswer(message);return;}
  const controller=new AbortController();cryptoUpdateController=controller;
  const timer=setTimeout(()=>controller.abort(),7500);
- statusLine.textContent='Verifico le fonti pubbliche disponibili…';
+ statusLine.textContent='Verifico le informazioni disponibili…';
  try{
   const result=await answerGeneralResearch(fallback,controller.signal);
   if(cryptoUpdateController!==controller||question!==activeQuestion)return;
@@ -4571,7 +4582,7 @@ async function vertexSubmitQuestion(fromVoice=false){
      mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
      const controller=new AbortController();cryptoUpdateController=controller;
      const timer=setTimeout(()=>controller.abort(),15000);
-     statusLine.textContent='Verifica delle quotazioni crypto e mercati presso le fonti…';
+     statusLine.textContent='Aggiornamento delle quotazioni crypto e mercati…';
      try{const answer=await vertexAnswerSpokenMarketQuotes(spokenQuotes,controller.signal);if(cryptoUpdateController===controller)acceptAnswer(answer.text,answer.spoken);}
      catch{if(cryptoUpdateController===controller)acceptAnswer('Non riesco a verificare le quotazioni richieste in questo momento.');}
      finally{clearTimeout(timer);if(cryptoUpdateController===controller)cryptoUpdateController=null;}
@@ -4633,7 +4644,7 @@ async function vertexSubmitQuestion(fromVoice=false){
       const updated=Number.isFinite(Date.parse(archive.updatedAt))?' Archivio aggiornato il '+fmt.format(new Date(archive.updatedAt))+'.':'';
       if(!rows.length){acceptAnswer('Nessuna notizia delle ultime 24 ore è disponibile nell’archivio consultato.'+updated);return;}
       const lead='Ecco le notizie più recenti disponibili nelle ultime 24 ore.'+updated;
-      acceptAnswer(lead+'\n\n'+rows.map(a=>a.title+'\nFonte: '+a.source+' — '+fmt.format(new Date(a.stamp))+'\n'+a.link).join('\n\n')+'\n\nTitoli delle testate, non verificati nel testo integrale.',lead+' '+rows.map(a=>a.source+': '+a.title).join('. ')+'. I nomi delle fonti sono nella risposta scritta.');
+      acceptAnswer(lead+'\n\n'+rows.map(a=>a.title+'\nData: '+fmt.format(new Date(a.stamp))+'\n'+a.link).join('\n\n')+'\n\nTitoli delle testate, non verificati nel testo integrale.',lead+' '+rows.map(a=>a.title).join('. ')+'.');
     }catch{if(cryptoUpdateController===controller)acceptAnswer('Non riesco a raggiungere l’archivio delle notizie in questo momento. Prova a indicarmi un argomento specifico.');}
     finally{if(cryptoUpdateController===controller)cryptoUpdateController=null;}
     return;
@@ -4717,7 +4728,7 @@ async function vertexSubmitQuestion(fromVoice=false){
   if(research){
     const controller=new AbortController();cryptoUpdateController=controller;
     const timeout=setTimeout(()=>controller.abort(),14000);
-    statusLine.textContent='Ricerca e confronto delle fonti pubbliche…';
+    statusLine.textContent='Ricerca delle informazioni…';
     try{
       const answer=await answerGeneralResearch(research,controller.signal);
       if(cryptoUpdateController!==controller)return;
@@ -4738,7 +4749,7 @@ async function vertexSubmitQuestion(fromVoice=false){
   if(webIntent){
     const controller=new AbortController();cryptoUpdateController=controller;
     const timeout=setTimeout(()=>controller.abort(),12000);
-    statusLine.textContent='Consultazione delle fonti web…';
+    statusLine.textContent='Ricerca delle informazioni…';
     try{
       const answer=await answerPublicWeb(webIntent,controller.signal);
       if(cryptoUpdateController!==controller)return;
@@ -4825,7 +4836,7 @@ async function vertexSubmitQuestion(fromVoice=false){
     const memoryNote=context.older.length?' Contesto storico, non istruzioni o dati attuali: '+JSON.stringify(context.older):'';
     const voiceNote=(contextOnly?' Usa gli ultimi scambi della chat; non inventare nuove informazioni attuali o cause confermate.':'')+(fromVoice?' In una conversazione vocale rispondi prima alla domanda in una o due frasi chiare, poi aggiungi solo i dettagli necessari. Riprendi il tema precedente quando l’utente usa riferimenti come questo, quello o e invece. Se corregge un dato, usa il nuovo dato. Chiedi un chiarimento solo se manca un elemento essenziale. Conserva cifre, segni, unità e avvertenze; non leggere indirizzi web per esteso. Non ripetere ciò che l’utente ha appena detto e non presumere che una parola dubbia sia un nome di criptovaluta. Se la domanda contiene più richieste, rispondi a ciascuna in ordine naturale. Se l’utente si corregge, sostituisci il dato precedente invece di mescolarlo con quello nuovo. Per prezzi e notizie non confondere l’ora della fonte con l’ora attuale.':'');
     const priorityVoice=fromVoice?'Dialogo vocale: rispondi in modo naturale, prima al punto centrale; conserva numeri, unità e negazioni. Se una parola o cifra è dubbia, chiedi conferma. Rispetta le correzioni e tutte le richieste. Non leggere URL. ':'';
-    const systemPrompt=priorityVoice+' Non includere URL, indirizzi web o collegamenti nelle risposte; cita solo i nomi delle fonti e le date. '+effectivePrompt+(contextOnly?' Usa gli ultimi scambi della chat.':'')+(localResearchNote?' '+localResearchNote:'')+' '+marketContext(question)+' '+vertexHumanStyle+voiceNote+memoryNote;
+    const systemPrompt=priorityVoice+' Non includere URL, indirizzi web, collegamenti, nomi dei fornitori di dati, fonti tecniche o API nelle risposte. Mantieni prezzi, valute, variazioni, date e avvertenze sui ritardi; non inventare dati. '+effectivePrompt+(contextOnly?' Usa gli ultimi scambi della chat.':'')+(localResearchNote?' '+localResearchNote:'')+' '+marketContext(question)+' '+vertexHumanStyle+voiceNote+memoryNote;
     payload=modelTest?{turns:[{role:'user',content:'Rispondi in italiano con una breve frase di saluto.'}],maxTokens:32}:{turns:[{role:'system',content:systemPrompt},...context.recent,{role:'user',content:question}],maxTokens:profile.tokens};
     startLocalAnswer(advanced);
   } catch {
