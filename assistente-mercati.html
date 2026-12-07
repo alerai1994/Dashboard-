@@ -1902,11 +1902,14 @@ function joinedAudio(session) {
 // Measure pause duration in captured audio, independently of timers and model speed.
 function phrasePauseLimit(session){
   const last=String(session.lastTranscript||session.nativeText||'').trim().toLowerCase().replace(/[.,!?;:]+$/,'');
-  const incomplete=/(?:^|\s)(?:e|o|ma|perché|perche|quindi|che|di|del|della|con|per|su|il|la|un|una|and|or|but|because|with|of|to|the|a|an|for|about)$/.test(last);
+  const incomplete=/(?:^|\s)(?:e|o|ma|perché|perche|quindi|che|di|del|dello|della|dei|degli|delle|da|dal|dalla|a|al|alla|in|con|per|su|sul|sulla|tra|fra|il|lo|la|i|gli|le|un|uno|una|quanto|quale|quali|come|quando|se|rispetto|invece|and|or|but|because|with|of|to|the|a|an|for|about|how|what|which|when|than)$/.test(last);
   // Fast endpoint for a complete phrase; retain a longer pause for unfinished speech.
   const base=session.pauseLimit||.9;
   const completeNative=!!last&&!incomplete&&vertexNativeFinalReady(session);
-  return (completeNative?Math.min(base,.7):base)+(incomplete?1.1:0)+(!last?.65:!completeNative&&vertexDictationMode==='literal'&&!/[.!?…]$/.test(String(session.lastRawTranscript||session.nativeText||'').trim())?.25:0);
+  const raw=String(session.lastRawTranscript||session.nativeText||'').trim();
+  const waitingForNumber=/(?:^|\s)(?:meno|più|piu|virgola|punto|minus|plus|point|comma|\d+[,.])$/.test(raw.toLowerCase());
+  const longQuestion=session.speechSeconds>=7&&(!/[.!?…]$/.test(raw));
+  return Math.min(3.2,(completeNative?Math.min(base,.7):base)+(incomplete||waitingForNumber?1.3:0)+(!last?.65:!completeNative&&vertexDictationMode==='literal'&&!/[.!?…]$/.test(raw)?.25:0)+(longQuestion?.35:0));
 }
 function pauseEndsPhrase(session,rms,count){
   const seconds=count/(session.sampleRate||session.ctx.sampleRate);
@@ -4285,7 +4288,7 @@ function vertexMarketFollowup(raw,previous=''){
  const key=marketFold(raw);
  if(vertexDirectMarketComparison(raw))return raw;
  if(!previous||key.length>110||!publicWebTopic(raw)||!publicWebTopic(previous))return raw;
- if(!/^(?:e |invece |oggi\b|adesso\b|ora\b|in questo momento\b|attualmente\b|quanto\b|a quanto\b|qual e\b|il prezzo\b|che prezzo\b|come\b|sta\b|le notizie\b|ultime\b|notizie\b|novita\b|aggiornamenti\b|annunci\b|perche\b|confronta\b|confrontali\b)/.test(key))return raw;
+ if(!/^(?:e |invece |oggi\b|adesso\b|ora\b|in questo momento\b|attualmente\b|quanto\b|a quanto\b|qual e\b|il prezzo\b|che prezzo\b|aggiorna il prezzo\b|aggiornami il prezzo\b|come\b|sta\b|le notizie\b|ultime\b|notizie\b|novita\b|aggiornamenti\b|annunci\b|perche\b|confronta\b|confrontali\b)/.test(key))return raw;
  const priorMarket=allMarketIntent(previous),priorCrypto=cryptoNewsRequest(previous),previousKey=marketFold(previous);
  if(!priorMarket&&!priorCrypto&&!vertexDailyBriefIntent(previous))return raw;
  const targets=vertexPublicMarketTargets(previous);
@@ -4293,7 +4296,7 @@ function vertexMarketFollowup(raw,previous=''){
  const period=previousKey.match(/\b(?:ultime \d+ ore|ultimi \d+ giorni|questo mese|oggi|adesso|ora|in questo momento)\b/)?.[0]||'';
  const when=period?' '+period:'';
  const current=/^(?:e\s+)?(?:oggi|adesso|ora|in questo momento|attualmente)(?:\s+invece)?$/.test(key);
- const quote=/^(?:e\s+)?(?:quanto vale|quanto costa|quanto quota|a quanto sta|qual e il prezzo|il prezzo|che prezzo ha|quanto ha perso|quanto ha guadagnato|come va|come vanno|come sta andando|come stanno andando|sta salendo|sta scendendo)(?:\s+(?:oggi|ora|adesso|in questo momento))?$/.test(key);
+ const quote=/^(?:e\s+)?(?:quanto vale|quanto costa|quanto quota|quanto valgono|a quanto sta|a quanto siamo|qual e il prezzo|il prezzo|che prezzo ha|aggiorna il prezzo|aggiornami il prezzo|quanto ha perso|quanto ha guadagnato|come va|come vanno|come sta andando|come stanno andando|sta salendo|sta scendendo)(?:\s+(?:oggi|ora|adesso|in questo momento))?(?:\s+invece)?$/.test(key);
  const news=/^(?:e\s+)?(?:le\s+)?(?:ultime\s+)?(?:notizie|novita|aggiornamenti|annunci)(?:\s+(?:di oggi|oggi|recenti|adesso|ora|in questo momento))?$/.test(key);
  const causal=/^(?:e\s+)?perche\s+(?:sta\s+)?(?:scende|sale|scendendo|salendo|e sceso|e salito|e calato|e aumentato|crolla|crollando)(?:\s+oggi)?$/.test(key);
  const wasNews=!!(priorCrypto||priorMarket?.news);
@@ -4370,6 +4373,11 @@ async function submitQuestion(fromVoice=false){
   await vertexRecoverAnswer(active,'Non sono riuscito a completare questa richiesta. Puoi ripeterla o riformularla: sono ancora qui per aiutarti.');
  }
 }
+// Explicit privacy command; never matches a market question containing "stop loss".
+function vertexVoicePauseCommand(raw){
+ const key=questionKey(String(raw||'')).normalize('NFD').replace(/\p{M}/gu,'');
+ return /^(?:(?:ehi|hey)\s+)?(?:vertex\s+)?(?:smetti di ascoltare|disattiva (?:il )?microfono|spegni (?:il )?microfono|metti in pausa (?:il )?microfono|fine conversazione|stop listening|turn off (?:the )?microphone)(?: per favore)?$/.test(key);
+}
 async function vertexSubmitQuestion(fromVoice=false){
   if(vertexBatchRunning||!memoryReady||recording||question||speakingAnswer||!input.value.trim())return;
   const modelCommand=vertexHiddenModelCommand(input.value);
@@ -4380,8 +4388,11 @@ async function vertexSubmitQuestion(fromVoice=false){
   question=input.value.trim();
   const turnId=++vertexTurnId;
   const modelTest=/^(?:prova|verifica) (?:il )?modello(?: selezionato)?$/i.test(question);
-  let contextOnly=false,research=null,localResearchNote='';
+  let contextOnly=false,research=null,localResearchNote='',resolvedMarketQuestion=question;
   if(!modelTest){
+  if(vertexVoicePauseCommand(question)){
+    setWakePreference(false);setContinuousTalk(false);acceptAnswer('Microfono disattivato. Toccalo per riprendere la conversazione.');return;
+  }
   // Conversational requests do not need a network query or a model download.
   const spokenTier=vertexSpokenModelTier(question);
   if(spokenTier){acceptAnswer(setVertexTier(spokenTier));return;}
@@ -4389,7 +4400,9 @@ async function vertexSubmitQuestion(fromVoice=false){
   if(dictationMode){acceptAnswer(vertexSetDictationMode(dictationMode));return;}
   const conversational=vertexLocalClockAnswer(question)||instantConversation(question);
   if(conversational){acceptAnswer(conversational);return;}
-   const liveCrypto=vertexLiveQuoteIntent(question);
+   // Resolve contextual price requests before selecting the fresh quote provider.
+   resolvedMarketQuestion=vertexMarketFollowup(question,vertexResolvedPrevious(memoryPairs,memoryChat));
+   const liveCrypto=vertexLiveQuoteIntent(question)||(resolvedMarketQuestion!==question&&!vertexContextOnlyFollowup(question)?vertexLiveQuoteIntent(resolvedMarketQuestion):null);
    if(liveCrypto){
      mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
      const controller=new AbortController();cryptoUpdateController=controller;
@@ -4422,7 +4435,7 @@ async function vertexSubmitQuestion(fromVoice=false){
     return;
   }
   const genericNews=/^(?:(?:mi puoi|puoi|potresti|vorrei|voglio)\s+)?(?:(?:dire|darmi|dammi|dimmi|cerca|trovami|mostrami|leggi|quali sono|ci sono)\s+)?(?:(?:le|delle)\s+)?(?:(?:ultime|nuove)\s+)?(?:notizie|news|novita|aggiornamenti)(?:\s+(?:di oggi|oggi|adesso|ora|in questo momento|piu recenti|dal mondo|nel mondo|generali|del giorno))?$/.test(latestKey);
-  if(genericNews&&vertexMarketFollowup(question,vertexResolvedPrevious(memoryPairs,memoryChat))===question){
+  if(genericNews&&resolvedMarketQuestion===question){
     mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
     const controller=new AbortController();cryptoUpdateController=controller;
     statusLine.textContent='Consultazione delle testate disponibili…';
@@ -4441,7 +4454,7 @@ async function vertexSubmitQuestion(fromVoice=false){
   }
   const previous=vertexPreviousQuestion(memoryPairs,memoryChat);
   contextOnly=vertexContextOnlyFollowup(question);
-  const routedQuestion=contextOnly?question:vertexMarketFollowup(question,vertexResolvedPrevious(memoryPairs,memoryChat));
+  const routedQuestion=contextOnly?question:resolvedMarketQuestion;
   if(contextOnly&&!previous){acceptAnswer('Certo, a quale argomento ti riferisci?');return;}
   const combinedMarket=contextOnly?null:allMarketIntent(routedQuestion,previous);
   const mixed=!!(combinedMarket&&(combinedMarket.assets.length&&combinedMarket.coins.length||combinedMarket.groups.some(g=>g!=='crypto'&&g!=='mercati')&&combinedMarket.coins.length||combinedMarket.quote&&combinedMarket.news));
