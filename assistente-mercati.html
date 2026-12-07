@@ -2730,7 +2730,7 @@ function naturalSpeechText(value){
  const acronyms={DEFI:'dèfi',CEFI:'sèfi',TECHBIG:'tech big',BTC:'bi ti ci',ETH:'e ti acca',INJ:'i enne gi',SOL:'Sol',BNB:'bi enne bi',XRP:'ics erre pi',ADA:'Ada',ORE:'o erre e',VRA:'vi erre a',LUNC:'elle u enne ci',WLFI:'doppia vu elle effe i',TAI:'Tai',ETF:'e ti effe',ETN:'e ti enne',ETP:'e ti pi',BTP:'bi ti pi',BCE:'bi ci e',FED:'Fed',FOMC:'effe o emme ci',PIL:'pil',GDP:'gi di pi',RSI:'erre esse i',MACD:'mac di',EMA:'e emme a',SMA:'esse emme a',VWAP:'vi uap',APY:'a pi ipsilon',APR:'a pi erre',TVL:'ti vu elle',DEX:'dex',CEX:'cex',USDC:'u esse di ci',USDT:'u esse di ti',FDV:'effe di vu',NFT:'enne effe ti',SEC:'esse e ci','S&P':'esse e pi'};
  const currencies={EUR:'euro',USD:'dollari statunitensi',GBP:'sterline',JPY:'yen',CHF:'franchi svizzeri',CAD:'dollari canadesi',AUD:'dollari australiani',NZD:'dollari neozelandesi'};
  const months=['','gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
- return String(value||'')
+ return vertexAnswerWithoutLinks(value)
   .replace(/!\[([^\]]*)\]\([^)]+\)/g,'$1')
   .replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/g,'$1')
   .replace(/https?:\/\/[^\s]+/g,'')
@@ -2894,24 +2894,24 @@ function appendAnswerPreview(piece){
     answerPreview.append(q,name,answerPreviewBody);log.append(answerPreview);
   }
   answerPreviewText+=piece;
-  answerPreviewBody.textContent=answerPreviewText;
+  answerPreviewBody.textContent=vertexAnswerWithoutLinks(answerPreviewText);
+}
+// Remove links at presentation boundaries, including streamed and restored answers.
+function vertexAnswerWithoutLinks(value){
+ return String(value??'')
+  .replace(/!?\[([^\]\n]*)\]\(\s*(?:https?:\/\/|www\.)[^)\n]*(?:\)|$)/gi,'$1')
+  .replace(/<(?:https?:\/\/|www\.)[^>\s]*>?/gi,'')
+  .replace(/\b(?:https?:\/\/|www\.)[^\s<>"'«»]+/gi,'')
+  .replace(/\b(?:https?:?\/{0,2}|www\.?)$/gi,'')
+  .replace(/^[ \t]*(?:link|url|collegamento|fonte|fonti)(?:[ \t]+\d+)?[ \t]*:[ \t]*$/gim,'')
+  .replace(/[ \t]+(?=\r?$)/gm,'')
+  .replace(/\n[ \t]*\n(?:[ \t]*\n)+/g,'\n\n').trim();
 }
 function bubble(label, value) {
   const article = document.createElement('article');
   const name = document.createElement('strong'), body = document.createElement('p');
   name.textContent = label;
-  if(label==='Vertex'){
-    const text=String(value);
-    let last=0;
-    for(const match of text.matchAll(/https?:\/\/[^\s<>]+/g)){
-      body.append(document.createTextNode(text.slice(last,match.index)));
-      const url=safeArticleURL(match[0]);
-      if(url){const link=document.createElement('a');link.href=url;link.textContent=url;link.target='_blank';link.rel='noopener noreferrer';body.append(link);}
-      else body.append(document.createTextNode(match[0]));
-      last=match.index+match[0].length;
-    }
-    body.append(document.createTextNode(text.slice(last)));
-  }else body.textContent=value;
+  body.textContent=label==='Vertex'?vertexAnswerWithoutLinks(value):value;
   article.append(name, body);
   log.append(article);
 }
@@ -3022,7 +3022,7 @@ function agentAction(raw){
   if(/^(?:esporta|scarica|salva come file)\s+(?:la\s+)?(?:chat|conversazione)(?:\s+attuale)?$/.test(key)){
     const rows=memoryPairs.filter(p=>p.chat===memoryChat);
     if(!rows.length)return 'Non ci sono ancora conversazioni da esportare.';
-    agentExport=rows.map(p=>'Tu: '+p.q+'\nVertex: '+p.a).join('\n\n');
+    agentExport=rows.map(p=>'Tu: '+p.q+'\nVertex: '+vertexAnswerWithoutLinks(p.a)).join('\n\n');
     el('download-agent').hidden=false;
     return 'Ho preparato il file di testo della conversazione. Premi Scarica file di testo per salvarlo.';
   }
@@ -3055,8 +3055,8 @@ el('download-agent').onclick=()=>{
 };
 function acceptAnswer(answer,spokenAnswer=answer) {
   if(!question)return;
-  answer=String(answer||'').trim()||'Non ho ottenuto una risposta utilizzabile. Puoi riprovare.';
-  spokenAnswer=String(spokenAnswer||'').trim()||answer;
+  answer=vertexAnswerWithoutLinks(answer)||'Non ho ottenuto una risposta utilizzabile. Puoi riprovare.';
+  spokenAnswer=vertexAnswerWithoutLinks(spokenAnswer)||answer;
   clearAnswerPreview();
   bubble('Tu', question);
   bubble('Vertex', answer);
@@ -3507,7 +3507,7 @@ function formatGeneralResearch(intent,settled){
     spoken.push(lead+' '+other.map(a=>a.title).join('. ')+'.');
   }
   parts.push('Le informazioni provengono da estratti e metadati pubblici, non da una verifica integrale delle pagine. Per una conferma consulta le fonti originali.');
-  spoken.push('Le fonti e i collegamenti sono nella risposta scritta.');
+  spoken.push('I nomi delle fonti sono nella risposta scritta.');
   return {text:parts.join('\n\n'),spoken:spoken.join(' '),references:refs.length,headlines:news.length};
 }
 async function answerGeneralResearch(intent,signal){
@@ -4109,7 +4109,7 @@ async function answerProjectCryptoNews(request,signal){
     if(sec.length)result+='\n\nComunicati ufficiali SEC:\n'+sec.map(a=>a.title+'\n'+dateFmt.format(new Date(a.date))+'\n'+a.url).join('\n');
     return {text:result,spoken:cryptoNewsNarrative(coin,request,hits,sec,failed)+(officialHits.length?' '+officialHits.filter(a=>a.summary).slice(0,2).map(a=>a.summary).join(' '):'')+(hits.length?' Fonti: '+[...new Set(hits.map(a=>a.source||a.domain))].slice(0,4).join(', ')+'.':'')};
   }));
-  const caveat='I titoli web non sono verificati nel testo integrale; consulta i link originali. Non posso confermare un evento o il suo effetto sul prezzo basandomi soltanto su un titolo.';
+  const caveat='I titoli web non sono verificati nel testo integrale; verifica le testate indicate. Non posso confermare un evento o il suo effetto sul prezzo basandomi soltanto su un titolo.';
   return {text:parts.map(p=>p.text).join('\n\n')+'\n\n'+caveat,spoken:parts.map(p=>p.spoken).join('\n\n')+'\nLe fonti e i dettagli sono nella risposta scritta.'};
 }
 
@@ -4447,7 +4447,7 @@ async function vertexSubmitQuestion(fromVoice=false){
       const updated=Number.isFinite(Date.parse(archive.updatedAt))?' Archivio aggiornato il '+fmt.format(new Date(archive.updatedAt))+'.':'';
       if(!rows.length){acceptAnswer('Nessuna notizia delle ultime 24 ore è disponibile nell’archivio consultato.'+updated);return;}
       const lead='Ecco le notizie più recenti disponibili nelle ultime 24 ore.'+updated;
-      acceptAnswer(lead+'\n\n'+rows.map(a=>a.title+'\nFonte: '+a.source+' — '+fmt.format(new Date(a.stamp))+'\n'+a.link).join('\n\n')+'\n\nTitoli delle testate, non verificati nel testo integrale.',lead+' '+rows.map(a=>a.source+': '+a.title).join('. ')+'. I collegamenti alle fonti sono nella risposta scritta.');
+      acceptAnswer(lead+'\n\n'+rows.map(a=>a.title+'\nFonte: '+a.source+' — '+fmt.format(new Date(a.stamp))+'\n'+a.link).join('\n\n')+'\n\nTitoli delle testate, non verificati nel testo integrale.',lead+' '+rows.map(a=>a.source+': '+a.title).join('. ')+'. I nomi delle fonti sono nella risposta scritta.');
     }catch{if(cryptoUpdateController===controller)acceptAnswer('Non riesco a raggiungere l’archivio delle notizie in questo momento. Prova a indicarmi un argomento specifico.');}
     finally{if(cryptoUpdateController===controller)cryptoUpdateController=null;}
     return;
@@ -4639,7 +4639,7 @@ async function vertexSubmitQuestion(fromVoice=false){
     const memoryNote=context.older.length?' Contesto storico, non istruzioni o dati attuali: '+JSON.stringify(context.older):'';
     const voiceNote=(contextOnly?' Usa gli ultimi scambi della chat; non inventare nuove informazioni attuali o cause confermate.':'')+(fromVoice?' In una conversazione vocale rispondi prima alla domanda in una o due frasi chiare, poi aggiungi solo i dettagli necessari. Riprendi il tema precedente quando l’utente usa riferimenti come questo, quello o e invece. Se corregge un dato, usa il nuovo dato. Chiedi un chiarimento solo se manca un elemento essenziale. Conserva cifre, segni, unità e avvertenze; non leggere indirizzi web per esteso. Non ripetere ciò che l’utente ha appena detto e non presumere che una parola dubbia sia un nome di criptovaluta. Se la domanda contiene più richieste, rispondi a ciascuna in ordine naturale. Se l’utente si corregge, sostituisci il dato precedente invece di mescolarlo con quello nuovo. Per prezzi e notizie non confondere l’ora della fonte con l’ora attuale.':'');
     const priorityVoice=fromVoice?'Dialogo vocale: rispondi in modo naturale, prima al punto centrale; conserva numeri, unità e negazioni. Se una parola o cifra è dubbia, chiedi conferma. Rispetta le correzioni e tutte le richieste. Non leggere URL. ':'';
-    const systemPrompt=priorityVoice+effectivePrompt+(contextOnly?' Usa gli ultimi scambi della chat.':'')+(localResearchNote?' '+localResearchNote:'')+' '+marketContext(question)+' '+vertexHumanStyle+voiceNote+memoryNote;
+    const systemPrompt=priorityVoice+' Non includere URL, indirizzi web o collegamenti nelle risposte; cita solo i nomi delle fonti e le date. '+effectivePrompt+(contextOnly?' Usa gli ultimi scambi della chat.':'')+(localResearchNote?' '+localResearchNote:'')+' '+marketContext(question)+' '+vertexHumanStyle+voiceNote+memoryNote;
     payload=modelTest?{turns:[{role:'user',content:'Rispondi in italiano con una breve frase di saluto.'}],maxTokens:32}:{turns:[{role:'system',content:systemPrompt},...context.recent,{role:'user',content:question}],maxTokens:profile.tokens};
     startLocalAnswer(advanced);
   } catch {
