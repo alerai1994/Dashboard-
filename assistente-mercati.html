@@ -3180,7 +3180,33 @@ function cryptoFind(key,catalog){
    if(typeof price!=='number'||!Number.isFinite(price)||price<=0||!Number.isFinite(stamp)||stamp<=0||stamp>now+60000||now-stamp>180000)return null;
    return {...coin,price,change:typeof row.usd_24h_change==='number'&&Number.isFinite(row.usd_24h_change)?row.usd_24h_change:null,observedAt:new Date(stamp).toISOString(),source:'CoinGecko · API diretta'};
  }
+ // Secondary exchange quotes use an explicit canonical-ID-to-USD-pair mapping.
+ const vertexVoiceUsdPairs={bitcoin:'BTC-USD',ethereum:'ETH-USD',solana:'SOL-USD',ripple:'XRP-USD',dogecoin:'DOGE-USD',cardano:'ADA-USD','avalanche-2':'AVAX-USD',chainlink:'LINK-USD',polkadot:'DOT-USD',litecoin:'LTC-USD','bitcoin-cash':'BCH-USD','injective-protocol':'INJ-USD',stellar:'XLM-USD',sui:'SUI-USD',aave:'AAVE-USD',uniswap:'UNI-USD'};
+ function vertexExchangeVoiceRow(coin,pair,data,now=Date.now()){
+   if(vertexVoiceUsdPairs[coin.id]!==pair||typeof data?.price!=='string'||typeof data?.time!=='string')return null;
+   const price=Number(data.price),stamp=Date.parse(data.time);
+   if(!Number.isFinite(price)||price<=0||!Number.isFinite(stamp)||stamp>now+60000||now-stamp>60000)return null;
+   // The ticker is the last trade, not a 24h return; never borrow a percentage from another venue.
+   return {...coin,price,change:null,observedAt:new Date(stamp).toISOString(),source:'Coinbase Exchange Spot USD'};
+ }
+ function vertexNewestVoiceCrypto(primary,secondary){
+   if(!primary)return secondary||null;
+   if(!secondary)return primary;
+   return Date.parse(secondary.observedAt)>Date.parse(primary.observedAt)+15000?secondary:primary;
+ }
+ async function vertexExchangeVoiceQuotes(coins,signal){
+   const selected=coins.filter(c=>vertexVoiceUsdPairs[c.id]).slice(0,16),result=new Map();
+   await Promise.allSettled(selected.map(async coin=>{
+     const pair=vertexVoiceUsdPairs[coin.id];
+     const url=new URL('https://api.exchange.coinbase.com/products/'+encodeURIComponent(pair)+'/ticker');
+     const data=await publicWebJSON(url,signal,4200);
+     const row=vertexExchangeVoiceRow(coin,pair,data);
+     if(row)result.set(coin.id,row);
+   }));
+   return result;
+ }
  async function vertexLiveCryptoFetch(coins,signal){
+   const secondary=vertexExchangeVoiceQuotes(coins,signal);
    const groups=[];for(let i=0;i<coins.length;i+=50)groups.push(coins.slice(i,i+50));
    const result=new Map();
    await Promise.allSettled(groups.map(async group=>{
@@ -3195,23 +3221,28 @@ function cryptoFind(key,catalog){
        for(const c of group){const row=vertexLiveCryptoRow(c,data?.[c.id]);if(row)result.set(c.id,row);}
      }finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}
    }));
+   const alternative=await secondary;
+   for(const [id,row] of alternative)result.set(id,vertexNewestVoiceCrypto(result.get(id),row));
    return result;
  }
  async function vertexAnswerLiveCrypto(intent,signal){
+   const archiveJob=Promise.allSettled([fetchCryptoFile('crypto-heatmap-data.json',signal,true),fetchCryptoFile('market-quotes.json',signal,true)]);
    const direct=await vertexLiveCryptoFetch(intent.rows,signal);
    if(signal?.aborted)throw Error('Annullato');
    let archived=[];
    if(direct.size<intent.rows.length){
-     const [heat,quotes]=await Promise.allSettled([fetchCryptoFile('crypto-heatmap-data.json',signal),fetchCryptoFile('market-quotes.json',signal)]);
+     const [heat,quotes]=await archiveJob;
      archived=cryptoCatalog(heat.status==='fulfilled'?heat.value:null,quotes.status==='fulfilled'?quotes.value:null);
    }
-   const now=Date.now(),lines=intent.rows.map(c=>{
+   const now=Date.now();
+   const recentCount=intent.rows.filter(c=>{const row=direct.get(c.id);return row&&now-Date.parse(row.observedAt)<=180000;}).length;
+   const lines=intent.rows.map(c=>{
      const live=direct.get(c.id);
      if(live)return cryptoQuoteLine(live,now,false);
      const old=archived.find(a=>a.id===c.id);
      return old?'Live non disponibile — '+cryptoQuoteLine(old,now,false):c.name+' ('+c.symbol.toUpperCase()+'): prezzo non verificabile.';
    });
-   const lead=direct.size?'Quotazioni aggiornate (rilevazioni entro 3 minuti): '+direct.size+' di '+intent.rows.length+'.':'Non riesco a verificare quotazioni live. Mostro soltanto le ultime rilevazioni disponibili, quando presenti.';
+   const lead=recentCount?'Quotazioni aggiornate (rilevazioni entro 3 minuti): '+recentCount+' di '+intent.rows.length+'.':'Non riesco a verificare quotazioni live. Mostro soltanto le ultime rilevazioni disponibili, quando presenti.';
    const text=lead+'\n\n'+lines.join('\n');
    return {text,spoken:intent.all?lead+' Le quotazioni delle singole criptovalute sono nella risposta scritta.':text};
  }
@@ -3281,14 +3312,14 @@ async function vertexGatherResearch(intent,signal){
     });
   }finally{clearTimeout(grace);clearTimeout(deadline);signal?.removeEventListener('abort',abort);if(finishOnAbort)signal?.removeEventListener('abort',finishOnAbort);child.abort();}
 }
-async function fetchCryptoFile(path,signal){
+async function fetchCryptoFile(path,signal,fresh=false){
   if(signal?.aborted)throw Error('Annullato');
   if(!/^[a-z0-9-]+\.json$/.test(path))throw Error('Feed non valido');
-  const key='feed:'+path,cached=vertexCachedPublic(key);if(cached!==undefined)return cached;
+  const key='feed:'+path,cached=fresh?undefined:vertexCachedPublic(key);if(cached!==undefined)return cached;
   const controller=new AbortController(),abort=()=>controller.abort();
   signal?.addEventListener('abort',abort,{once:true});
   const timer=setTimeout(abort,8500);
-  const version=Math.floor(Date.now()/60000);
+  const version=fresh?Date.now():Math.floor(Date.now()/60000);
   const sources=['./'+path+'?v='+version,'https://raw.githubusercontent.com/alerai1994/Dashboard-/main/'+path+'?v='+version];
   const load=async url=>{
     const response=await fetch(url,{cache:'no-store',signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer'});
@@ -3299,7 +3330,7 @@ async function fetchCryptoFile(path,signal){
   };
   try{
     let data;
-    if(path==='crypto-news.json'||path==='sec-news.json'||path==='project-news-reference.json'||path==='crypto-project-news.json'){
+    if(fresh||path==='crypto-news.json'||path==='sec-news.json'||path==='project-news-reference.json'||path==='crypto-project-news.json'){
       // Prefer the newest archive, independently of the browser and deployment cache.
       const results=await Promise.allSettled(sources.map(load));
       const available=results.filter(r=>r.status==='fulfilled').map(r=>r.value);
@@ -4370,7 +4401,7 @@ function vertexSpokenMarketQuoteIntent(raw,previous=''){
  if(!publicWebTopic(raw))return null;
  const key=vertexSpokenQuoteKey(raw);
  if(/\b(?:notizie|news|novita|annunci|roadmap|previsioni|previsione|target|domani|ieri|settimana|mese|anno|anni|perche|causa|calcola|calcolami|comprare|acquistare|investire|significa|come funziona|capitalizzazione|dominance|dominanza)\b/.test(key))return null;
- const ask=/\b(?:prezz[oi]|quotazion[ei]|quanto (?:vale|valgono|sta|stanno|costa|costano|quota|quotano)|a quanto|valore attuale|in tempo reale|live|laiv|in diretta)\b/.test(key);
+ const ask=/\b(?:prezz[oi]|quotazion[ei]|quanto (?:vale|valgono|sta|stanno|costa|costano|quota|quotano)|a quanto|valore attuale|in tempo reale|live|laiv|in diretta|aggiorna(?:mi)?|come (?:va|vanno|sta andando|stanno andando)|sta (?:salendo|scendendo)|quanto ha (?:perso|guadagnato))\b/.test(key);
  if(!ask)return null;
  const groups=marketGroupPatterns.filter(([,p])=>p.test(key)).map(([g])=>g);
  const crypto=groups.includes('crypto'),all=/\b(?:tutte|tutti|288)\b/.test(key);
@@ -4378,6 +4409,8 @@ function vertexSpokenMarketQuoteIntent(raw,previous=''){
  // Resolve only exact known instruments; prefer Nasdaq 100 over the broader Nasdaq alias.
  if(assets.some(a=>a.id==='ndx'))assets=assets.filter(a=>a.id!=='nasdaq');
  let coins=cryptoFind(key,vertexLiveCryptoCatalog);
+ // General crypto-market updates still use the global overview rather than just a few prices.
+ if(!assets.length&&!coins.length&&crypto&&!/\b(?:prezz[oi]|quotazion[ei]|live|in tempo reale|in diretta)\b/.test(key))return null;
  if(assets.length&&!crypto)coins=coins.filter(c=>!assets.some(a=>a.aliases.some(z=>marketFold(z)===marketFold(c.name)||marketFold(z)===marketFold(c.symbol))||a.id.startsWith('etf-')));
  if(!assets.length&&!coins.length&&!groups.length&&previous){
   const contextual=vertexMarketFollowup(raw,previous);
@@ -4404,9 +4437,18 @@ function vertexYahooVoiceQuote(asset,payload,now=Date.now()){
 }
 async function vertexFetchVoiceMarket(asset,signal){
  const symbol=vertexVoiceMarketSymbols[asset.id];if(!symbol)return null;
- const url=new URL('https://query1.finance.yahoo.com/v8/finance/chart/'+encodeURIComponent(symbol));
- url.search=new URLSearchParams({interval:'1m',range:'1d'}).toString();
- try{return vertexYahooVoiceQuote(asset,await publicWebJSON(url,signal,4500));}catch{return null;}
+ let best=null;
+ for(const host of ['query1.finance.yahoo.com','query2.finance.yahoo.com']){
+  if(signal?.aborted)break;
+  const url=new URL('https://'+host+'/v8/finance/chart/'+encodeURIComponent(symbol));
+  url.search=new URLSearchParams({interval:'1m',range:'1d'}).toString();
+  try{
+   const candidate=vertexYahooVoiceQuote(asset,await publicWebJSON(url,signal,3800));
+   if(candidate&&(!best||Date.parse(candidate.time)>Date.parse(best.time)))best=candidate;
+   if(best&&Date.now()-Date.parse(best.time)<=180000&&!(best.providerDelay>0))break;
+  }catch{}
+ }
+ return best;
 }
 function vertexVoiceMarketLine(asset,row,now=Date.now()){
  if(!row)return asset.name+': quotazione non verificabile.';
@@ -4421,7 +4463,7 @@ function vertexVoiceMarketLine(asset,row,now=Date.now()){
 async function vertexAnswerSpokenMarketQuotes(intent,signal){
  const direct=Promise.all(intent.assets.map(a=>vertexFetchVoiceMarket(a,signal)));
  const crypto=intent.rows.length?vertexAnswerLiveCrypto({rows:intent.rows,all:intent.all},signal):Promise.resolve(null);
- const feed=intent.assets.length?fetchCryptoFile('market-quotes.json',signal):Promise.resolve(null);
+ const feed=intent.assets.length?fetchCryptoFile('market-quotes.json',signal,true):Promise.resolve(null);
  const [d,c,f]=await Promise.allSettled([direct,crypto,feed]);
  if(signal?.aborted)throw Error('Annullato');
  const snapshot=f.status==='fulfilled'?f.value:null;
