@@ -179,6 +179,7 @@ marketforce:['Forza mercato','Conta mercati rialzisti, neutri e ribassisti con d
 markets:['Markets','Prezzi, variazioni, grafici e mercati mondiali.'],
 watchlist:['Watchlist','I mercati che vuoi seguire, salvati sul tuo dispositivo.'],
 portfolio:['Portfolio','Tieni traccia delle posizioni inserite manualmente.'],
+wallet:['Wallet & Rewards','Monitora indirizzi pubblici, staking, premi e obiettivi dei tuoi portafogli.'],
 news:['Notizie','Calendario economico degli eventi ad alto impatto.'],
 analytics:['Analytics','Indicatori e andamento dei principali mercati mondiali.'],
 orderbook:['Order Book','Ordini Spot di acquisto e vendita delle criptovalute.'],
@@ -6458,7 +6459,7 @@ function workspacePage(){
 }
 
 window.__vertexPriceBoardBackend=Object.freeze({assets:ASSETS,getQuote:quote,formatValue,getStatus:instrumentQuoteStatus,pct,getAlertBoundary:cryptoBoundaryFor});
-const PAGE_RENDERERS={home:homePage,global:globalPage,marketforce:marketForcePage,markets:marketsPage,watchlist:watchlistPage,portfolio:portfolioPage,news:newsPage,analytics:analyticsPage,orderbook:orderBookPage,workspace:workspacePage,etf:etfPage,priceboard:()=>window.VertexPriceBoard?.page()||'<section class="panel">Display non disponibile.</section>',settings:settingsPage};
+const PAGE_RENDERERS={home:homePage,global:globalPage,marketforce:marketForcePage,markets:marketsPage,watchlist:watchlistPage,portfolio:portfolioPage,wallet:()=>{window.VertexWalletRewards?.configure({assets:ASSETS.filter(a=>a.group==='crypto'),quote:portfolioScenarioMarketQuote});return window.VertexWalletRewards?.page()||'<section class="panel">Wallet non disponibile.</section>'},news:newsPage,analytics:analyticsPage,orderbook:orderBookPage,workspace:workspacePage,etf:etfPage,priceboard:()=>window.VertexPriceBoard?.page()||'<section class="panel">Display non disponibile.</section>',settings:settingsPage};
 function updateNav(){
  $$('.side-link[data-page]').forEach(b=>{const sel=b.dataset.page===state.page;b.classList.toggle('active',sel);if(sel)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  updateCryptoAlertIndicator();
@@ -6488,6 +6489,7 @@ function render(){
   main.innerHTML='<section class="panel" style="padding:24px"><h2>Impossibile mostrare questa sezione</h2><p>Riprova a ricaricare la pagina. I servizi dati sono indipendenti dalla dashboard.</p></section>';
  }
  if(state.page==='priceboard')window.VertexPriceBoard?.paint();
+ if(state.page==='wallet')window.VertexWalletRewards?.activate();
  if(state.page==='portfolio'){patchPortfolioScenario();void loadPortfolioScenarioHistory();}
  if(state.page==='markets')window.VertexHeatmap?.activate();
  if(['markets','workspace'].includes(state.page))
@@ -6513,7 +6515,7 @@ function render(){
    try{if(typeof loadExtraGlobalCharts==='function')loadExtraGlobalCharts()}catch(err){console.error('Special charts:',err)}
   }
  }
- const hideSearch=['global','marketforce','portfolio','settings','analytics','orderbook','workspace','etf','news'].includes(state.page);
+ const hideSearch=['global','marketforce','portfolio','wallet','settings','analytics','orderbook','workspace','etf','news'].includes(state.page);
  const searchWrap=$('.search-wrap');
  if(searchWrap)searchWrap.hidden=hideSearch;
  if(hideSearch){
@@ -10348,6 +10350,7 @@ function startVertexApp(){
  setupEvents();updateVertexAppIcon();applyTheme();applyFontStyle();applyBrightness();updateClock();
  vertexRomeMarketDay=vertexRomeDayKey();
  setInterval(()=>{updateClock();checkVertexRomeMidnight();tickNewsCalendar()},1000);
+ setInterval(()=>{if(state.page==='wallet')window.VertexWalletRewards?.tick()},5000);
  setInterval(()=>{if(state.adaptiveBrightness&&!document.hidden)applyBrightness()},60000);
  setInterval(updateWorldSunlight,1000);
  setInterval(()=>{
