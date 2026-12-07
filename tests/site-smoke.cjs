@@ -1374,7 +1374,7 @@ assert(liveVoiceSource.includes('recognition.interimResults=true'));
 assert(liveVoiceSource.includes('function vertexNativeFinalReady(session)'));
 assert(liveVoiceSource.includes('if(vertexCommitNativeFinal(session))return;'));
 assert(liveVoiceSource.includes('recognition.processLocally=true'),'Recognition must stay local');
-assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-no-links-v1-20261207'));
+assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-crypto-overview-v1-20261207'));
 
 assert(liveVoiceSource.includes('!session.nativeIncomplete&&!session.nativeUncertain'));
 assert(liveVoiceSource.includes('id="voice-spoken-caption"'));
@@ -1409,6 +1409,21 @@ assert(!liveVoiceSource.includes('startLocalAnswer(false);return;'));
 assert(liveVoiceSource.includes("review:complex&&(tier!=='base'||!followup)"));
 
 assert(liveVoiceSource.includes('function vertexLiveQuoteIntent(raw)'));
+const overviewSource=liveVoiceSource.slice(liveVoiceSource.indexOf('function vertexCryptoOverviewIntent(raw'),liveVoiceSource.indexOf('async function vertexAnswerCryptoOverview(intent,signal)'));
+const overview=new Function('publicWebTopic','marketFold','bilingualMarketQuestion','marketCryptoMatches','marketAssetMatches','marketGroupPatterns',overviewSource+';return {intent:vertexCryptoOverviewIntent,global:vertexCryptoGlobalMetrics,breadth:vertexCryptoBreadth};')(s=>s,s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim(),s=>s,k=>/\bsolana\b/.test(k)?[{}]:[],()=>[],[]);
+assert(overview.intent('Come vanno le criptovalute oggi?'));
+assert(overview.intent('Perché il mercato crypto sta scendendo?').causal);
+assert(overview.intent('Le notizie', 'Come va il mercato crypto?'));
+assert(!overview.intent('Prezzo di Solana crypto'));
+assert(!overview.intent('Previsioni crypto domani'));
+const overviewNow=Date.now();
+const overviewData={data:{updated_at:Math.floor(overviewNow/1000),total_market_cap:{usd:2e12},total_volume:{usd:5e10},market_cap_percentage:{btc:55,eth:12},market_cap_change_percentage_24h_usd:-2}};
+assert.equal(overview.global(overviewData,overviewNow).change,-2);
+assert.equal(overview.global(overviewData,overviewNow+1800000),null);
+const sample=overview.breadth([{id:'a',price:1,change:4,observedAt:new Date(overviewNow).toISOString()},{id:'b',price:2,change:-1,observedAt:new Date(overviewNow).toISOString()},{id:'c',price:1,change:20,observedAt:new Date(overviewNow-90000000).toISOString()}],overviewNow);
+assert.equal(sample.count,2);assert.equal(sample.up,1);assert.equal(sample.down,1);
+assert(liveVoiceSource.includes('await vertexAnswerCryptoOverview(cryptoOverview,controller.signal)'));
+
 assert(liveVoiceSource.includes('vertexLiveQuoteIntent(resolvedMarketQuestion)'),'Follow-up prices must use the live provider');
 assert(liveVoiceSource.includes('incomplete||waitingForNumber?1.3:0'));
 assert(liveVoiceSource.includes('if(vertexVoicePauseCommand(question))'));
