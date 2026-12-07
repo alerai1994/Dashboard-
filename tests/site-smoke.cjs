@@ -1374,7 +1374,7 @@ assert(liveVoiceSource.includes('recognition.interimResults=true'));
 assert(liveVoiceSource.includes('function vertexNativeFinalReady(session)'));
 assert(liveVoiceSource.includes('if(vertexCommitNativeFinal(session))return;'));
 assert(liveVoiceSource.includes('recognition.processLocally=true'),'Recognition must stay local');
-assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-hidden-providers-v1-20261207'));
+assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-fresh-quotes-v2-20261207'));
 
 assert(liveVoiceSource.includes('!session.nativeIncomplete&&!session.nativeUncertain'));
 assert(liveVoiceSource.includes('id="voice-spoken-caption"'));
@@ -1451,6 +1451,19 @@ assert(!pauseCommand('Spiegami lo stop loss'));
 assert(!pauseCommand('Come disattivare il microfono?'));
 assert(liveVoiceSource.includes('include_last_updated_at:'));
 assert(liveVoiceSource.includes('now-stamp>180000'));
+const exchangeSrc=liveVoiceSource.slice(liveVoiceSource.indexOf('const vertexVoiceUsdPairs='),liveVoiceSource.indexOf('async function vertexExchangeVoiceQuotes(coins,signal)'));
+const exchangeVoice=new Function(exchangeSrc+';return {row:vertexExchangeVoiceRow,newest:vertexNewestVoiceCrypto};')();
+const exchangeNow=Date.now(),exchangeCoin={id:'bitcoin',symbol:'btc',name:'Bitcoin'};
+const exchangePrice=exchangeVoice.row(exchangeCoin,'BTC-USD',{price:'65000.25',time:new Date(exchangeNow-1000).toISOString()},exchangeNow);
+assert.equal(exchangePrice.price,65000.25);
+assert.equal(exchangePrice.change,null);
+assert.equal(exchangeVoice.row(exchangeCoin,'BTC-USDT',{price:'65000',time:new Date(exchangeNow).toISOString()},exchangeNow),null);
+assert.equal(exchangeVoice.row(exchangeCoin,'BTC-USD',{price:'65000',time:new Date(exchangeNow-120000).toISOString()},exchangeNow),null);
+assert.equal(exchangeVoice.newest({observedAt:new Date(exchangeNow-90000).toISOString()},exchangePrice),exchangePrice);
+assert(liveVoiceSource.includes("fetchCryptoFile('market-quotes.json',signal,true)"));
+assert(liveVoiceSource.includes("['query1.finance.yahoo.com','query2.finance.yahoo.com']"));
+assert(liveVoiceSource.includes('const secondary=vertexExchangeVoiceQuotes(coins,signal)'));
+
 assert(liveVoiceSource.includes('Live non disponibile — '));
 
 // Review must not introduce unsupported numbers or URLs, and preserve voice instructions.
