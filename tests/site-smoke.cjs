@@ -1374,7 +1374,7 @@ assert(liveVoiceSource.includes('recognition.interimResults=true'));
 assert(liveVoiceSource.includes('function vertexNativeFinalReady(session)'));
 assert(liveVoiceSource.includes('if(vertexCommitNativeFinal(session))return;'));
 assert(liveVoiceSource.includes('recognition.processLocally=true'),'Recognition must stay local');
-assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-voice-context-v2-20261207'));
+assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-no-links-v1-20261207'));
 
 assert(liveVoiceSource.includes('!session.nativeIncomplete&&!session.nativeUncertain'));
 assert(liveVoiceSource.includes('id="voice-spoken-caption"'));
@@ -1425,7 +1425,15 @@ assert(liveVoiceSource.includes('Live non disponibile — '));
 // Review must not introduce unsupported numbers or URLs, and preserve voice instructions.
 assert(liveVoiceSource.includes('vertexUsableReview(draft,revised,turns)'));
 assert(liveVoiceSource.includes('const allowedLinks=new Set(links(known)),allowedNumbers=new Set(numbers(known))'));
-assert(liveVoiceSource.includes('const systemPrompt=priorityVoice+effectivePrompt'));
+assert(liveVoiceSource.includes("const systemPrompt=priorityVoice+' Non includere URL"));
+const noLinksSrc=liveVoiceSource.slice(liveVoiceSource.indexOf('function vertexAnswerWithoutLinks(value)'),liveVoiceSource.indexOf('function bubble(label, value)'));
+const noLinks=new Function(noLinksSrc+';return vertexAnswerWithoutLinks;')();
+assert.equal(noLinks('[Reuters](https://example.com/news)\nFonte: Reuters\nhttps://example.com/news'),'Reuters\nFonte: Reuters');
+assert.equal(noLinks('Bitcoin: 12,34 USD\nwww.example.com'),'Bitcoin: 12,34 USD');
+assert.equal(noLinks('Fonte: Reuters — 7 dicembre 2026'),'Fonte: Reuters — 7 dicembre 2026');
+assert(liveVoiceSource.includes('answerPreviewBody.textContent=vertexAnswerWithoutLinks(answerPreviewText)'));
+assert(liveVoiceSource.includes("body.textContent=label==='Vertex'?vertexAnswerWithoutLinks(value):value"));
+assert(liveVoiceSource.includes('spokenAnswer=vertexAnswerWithoutLinks(spokenAnswer)||answer;'));
 
 assert(read('script.js').includes('function portfolioScenarioMath('));
 assert(read('script.js').includes('function portfolioScenarioHistorical('));
