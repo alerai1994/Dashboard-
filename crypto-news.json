@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:58:49.783590+00:00",
+  "updatedAt": "2026-12-07T02:28:48.335365+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -98,11 +98,11 @@
     },
     "BBC Business": {
       "ok": true,
-      "items": 49
+      "items": 50
     },
     "BBC World": {
       "ok": true,
-      "items": 34
+      "items": 37
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 8
+      "items": 10
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 59
+      "items": 57
     },
     "NY Times Technology": {
       "ok": true,
@@ -134,6 +134,156 @@
     }
   },
   "items": [
+    {
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+      "date": "2026-12-07T02:07:12+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+      "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+      "date": "2026-12-07T01:44:22+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
+      "url": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
+      "date": "2026-12-07T01:40:27+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T01:32:32+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-07T00:57:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T00:45:21+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T00:28:13+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T00:05:38+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T00:05:33+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06T23:49:31+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "date": "2026-12-06T23:34:57+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06T23:18:18+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "date": "2026-12-06T23:09:18+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "date": "2026-12-06T23:01:32+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T22:51:59+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "date": "2026-12-06T22:39:01+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+      "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+      "date": "2026-12-06T22:10:21+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Eisenkot still has work to do before he can become prime minister.",
+      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+      "date": "2026-12-06T21:53:22+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "date": "2026-12-06T21:53:21+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Israel’s Eisenkot says he can form government",
+      "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+      "date": "2026-12-06T21:30:14+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
+      "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+      "date": "2026-12-06T21:28:58+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T21:27:27+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+      "date": "2026-12-06T21:15:58+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+      "url": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+      "date": "2026-12-06T21:10:09+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
+      "date": "2026-12-06T21:06:36+00:00",
+      "source": "NY Times World"
+    },
     {
       "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
       "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
@@ -147,16 +297,16 @@
       "source": "NY Times World"
     },
     {
+      "title": "Six things we learnt from the Man City ruling",
+      "url": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1",
+      "date": "2026-12-06T20:41:00+00:00",
+      "source": "Financial Times"
+    },
+    {
       "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
       "url": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
       "date": "2026-12-06T20:40:07+00:00",
       "source": "CryptoSlate"
-    },
-    {
-      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-      "date": "2026-12-06T20:37:49+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
@@ -165,40 +315,16 @@
       "source": "NY Times Business"
     },
     {
-      "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
-      "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-      "date": "2026-12-06T20:23:17+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Here’s the latest.",
-      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-      "date": "2026-12-06T20:20:09+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
       "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
       "date": "2026-12-06T20:13:40+00:00",
       "source": "The Block"
     },
     {
-      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-      "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-      "date": "2026-12-06T20:13:24+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
       "url": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
       "date": "2026-12-06T20:10:56+00:00",
       "source": "CryptoSlate"
-    },
-    {
-      "title": "Eisenkot still has work to do before he can become prime minister.",
-      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
-      "date": "2026-12-06T20:08:19+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Here are 5 things to know about Gadi Eisenkot.",
@@ -229,6 +355,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-06T18:53:33+00:00",
       "source": "BBC World"
+    },
+    {
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T18:46:09+00:00",
+      "source": "BBC Business"
     },
     {
       "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
@@ -287,7 +419,7 @@
     {
       "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
       "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "date": "2026-12-06T16:46:39+00:00",
+      "date": "2026-12-06T16:46:40+00:00",
       "source": "NY Times World"
     },
     {
@@ -441,6 +573,12 @@
       "source": "BBC World"
     },
     {
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T12:09:25+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
       "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
       "date": "2026-12-06T12:08:45+00:00",
@@ -521,7 +659,7 @@
     {
       "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
       "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-      "date": "2026-12-06T10:00:55+00:00",
+      "date": "2026-12-06T10:00:56+00:00",
       "source": "NY Times Business"
     },
     {
@@ -551,7 +689,7 @@
     {
       "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
       "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-      "date": "2026-12-06T08:05:30+00:00",
+      "date": "2026-12-06T08:05:31+00:00",
       "source": "NY Times Business"
     },
     {
@@ -669,6 +807,12 @@
       "source": "BBC Business"
     },
     {
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T00:28:18+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "People going without heating due to 'diabolical' price of oil",
       "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-06T00:04:01+00:00",
@@ -759,12 +903,6 @@
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T20:46:13+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-      "date": "2026-12-05T20:35:27+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "Greece tax site temporarily taken offline over cyber-attack",
@@ -1911,7 +2049,7 @@
     {
       "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
       "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
-      "date": "2026-12-04T14:00:04+00:00",
+      "date": "2026-12-04T14:00:05+00:00",
       "source": "NY Times Business"
     },
     {
