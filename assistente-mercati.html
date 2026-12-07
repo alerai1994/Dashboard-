@@ -4262,6 +4262,88 @@ async function vertexDailyBrief(signal){
  const caveat=update+' Quotazioni rappresentative, non una lista completa di tutti gli strumenti. I titoli non sono verificati nel testo integrale; le fonti possono avere ritardi.';
  return {text:[...parts,caveat].join('\n\n'),spoken:[...spoken,caveat].join('\n')};
 }
+// Whole crypto market: verified aggregate metrics, breadth, leaders and sector news.
+function vertexCryptoOverviewIntent(raw,previous=''){
+ if(!publicWebTopic(raw))return null;
+ const key=marketFold(bilingualMarketQuestion(raw));
+ const group=/\b(?:cripto|crypto|criptovalut[ae]|mercato criptovalutario|altcoin|altcoins)\b/.test(key);
+ const metric=/\b(?:dominance|dominanza|capitalizzazione globale|capitalizzazione totale|market cap globale|market cap totale)\b/.test(key);
+ const short=/^(?:e\s+)?(?:(?:le|gli|i|il|la)\s+)?(?:notizie|novita|aggiornamenti|andamento|situazione|dominance|dominanza|capitalizzazione|volume|volumi|perche (?:scende|sale|crolla|scendono|salgono|sta scendendo|sta salendo)|come va|come vanno|oggi|adesso|ora)(?:\s+(?:di oggi|oggi|adesso|ora|invece))?$/.test(key);
+ if(!group&&!metric&&!(short&&previous&&vertexCryptoOverviewIntent(previous)))return null;
+ if(/\b(?:definizione|cosa significa|che significa|come funziona|come comprare|come acquistare|calcola|calcolami|traduci|pronuncia|previsioni|previsione|target|domani|ieri|settimana|mese|anno|anni|ultim[ei] \d+ giorni|ultime \d+ ore|comprare|investire|consigliami|portafoglio)\b/.test(key))return null;
+ if(!metric&&(marketCryptoMatches(key).length||marketAssetMatches(key).length||marketGroupPatterns.some(([g,p])=>g!=='crypto'&&g!=='mercati'&&g!=='macro'&&p.test(key))))return null;
+ if(/\b(?:tutte|tutti|288)\b/.test(key)&&/\b(?:prezz[oi]|quotazion[ei])\b/.test(key))return null;
+ const relevant=metric||short||/\b(?:mercat[oi]|andamento|situazione|panoramica|riepilogo|bollettino|come va|come vanno|come sta|come stanno|cosa succede|che succede|cosa sta succedendo|notizie|news|novita|aggiornament[oi]|aggiornami|oggi|adesso|ora|sale|salgono|scende|scendono|crolla|crollano|rialzo|ribasso|capitalizzazione|volum[ei]|migliori|peggiori|guadagnano|perdono|trend|sentiment|perche)\b/.test(key);
+ if(!relevant&&!/^(?:le |il )?(?:cripto|crypto|criptovalute|altcoin)$/.test(key))return null;
+ return {news:true,causal:/\b(?:perche|motivo|causa|ragioni)\b/.test(key),today:/\b(?:oggi|adesso|ora|in questo momento)\b/.test(key),metric};
+}
+function vertexCryptoGlobalMetrics(data,now=Date.now()){
+ const d=data?.data,stamp=Number(d?.updated_at)*1000;
+ if(!Number.isFinite(stamp)||stamp<=0||stamp>now+60000||now-stamp>900000)return null;
+ const positive=x=>typeof x==='number'&&Number.isFinite(x)&&x>0?x:null;
+ const pct=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0&&x<=100?x:null;
+ const delta=d.market_cap_change_percentage_24h_usd;
+ return {stamp,cap:positive(d.total_market_cap?.usd),volume:positive(d.total_volume?.usd),btc:pct(d.market_cap_percentage?.btc),eth:pct(d.market_cap_percentage?.eth),change:typeof delta==='number'&&Number.isFinite(delta)?delta:null};
+}
+function vertexCryptoBreadth(catalog,now=Date.now()){
+ const seen=new Set(),rows=[];
+ for(const c of catalog){
+  const stamp=Date.parse(c.observedAt);
+  if(!c.id||seen.has(c.id)||!Number.isFinite(stamp)||stamp>now+60000||now-stamp>86400000||typeof c.price!=='number'||!Number.isFinite(c.price)||c.price<=0||typeof c.change!=='number'||!Number.isFinite(c.change))continue;
+  seen.add(c.id);rows.push({...c,stamp});
+ }
+ const recent=rows.filter(c=>now-c.stamp<=900000);
+ // Prefer a broad recent sample; otherwise explicitly label the delayed sample.
+ const sample=recent.length>=20?recent:rows;
+ if(!sample.length)return null;
+ const ranked=sample.slice().sort((a,b)=>b.change-a.change);
+ return {count:sample.length,up:sample.filter(c=>c.change>0).length,down:sample.filter(c=>c.change<0).length,flat:sample.filter(c=>c.change===0).length,oldest:Math.min(...sample.map(c=>c.stamp)),newest:Math.max(...sample.map(c=>c.stamp)),leaders:ranked.filter(c=>c.change>0).slice(0,3),laggards:ranked.slice().reverse().filter(c=>c.change<0).slice(0,3)};
+}
+async function vertexAnswerCryptoOverview(intent,signal){
+ const newsIntent={assets:[],coins:[],specificMacro:[],groups:['crypto'],terms:['cryptocurrency','crypto market','Bitcoin','Ethereum','altcoins','stablecoin','DeFi'],newsDays:intent.today?1:7,today:intent.today,requestedHours:null};
+ const [global,heat,quotes,news,sec]=await Promise.allSettled([
+  publicWebJSON(new URL('https://api.coingecko.com/api/v3/global'),signal,5000),
+  fetchCryptoFile('crypto-heatmap-data.json',signal),
+  fetchCryptoFile('market-quotes.json',signal),
+  queryMarketNews(newsIntent,signal),
+  fetchCryptoFile('sec-news.json',signal)
+ ]);
+ if(signal?.aborted)throw Error('Annullato');
+ const now=Date.now(),g=vertexCryptoGlobalMetrics(global.status==='fulfilled'?global.value:null,now);
+ const catalogue=cryptoCatalog(heat.status==='fulfilled'?heat.value:null,quotes.status==='fulfilled'?quotes.value:null);
+ const breadth=vertexCryptoBreadth(catalogue,now);
+ const fmt=new Intl.DateTimeFormat('it-IT',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Rome'});
+ const num=new Intl.NumberFormat('it-IT',{maximumFractionDigits:2});
+ const pct=x=>(x>0?'+':'')+num.format(x)+'%';
+ const money=x=>num.format(x/1e9)+' miliardi di dollari';
+ const text=[],spoken=[];
+ function add(s){text.push(s);spoken.push(s);}
+ if(g&&g.change!==null)add('Il mercato globale delle criptovalute '+(g.change>0?'è in rialzo':g.change<0?'è in ribasso':'è invariato')+': '+pct(g.change)+' di capitalizzazione nelle 24 ore precedenti la rilevazione.');
+ else add('Non riesco a verificare la variazione della capitalizzazione globale. Ti riporto i dati disponibili senza stimarla dai singoli prezzi.');
+ if(g){
+  const metrics=[g.cap!==null?'Capitalizzazione totale: '+money(g.cap):'',g.volume!==null?'Volume 24 ore: '+money(g.volume):'',g.btc!==null?'Dominance Bitcoin: '+num.format(g.btc)+'%': '',g.eth!==null?'Dominance Ethereum: '+num.format(g.eth)+'%':''].filter(Boolean);
+  if(metrics.length)add(metrics.join('. ')+'. Fonte: CoinGecko, '+fmt.format(new Date(g.stamp))+' (ora italiana).');
+ }else add('Dati globali CoinGecko non disponibili o non sufficientemente recenti.');
+ if(breadth){
+  const range=fmt.format(new Date(breadth.oldest))+' — '+fmt.format(new Date(breadth.newest));
+  add('Nel campione di '+breadth.count+' criptovalute della dashboard: '+breadth.up+' in rialzo, '+breadth.down+' in ribasso e '+breadth.flat+' invariate, sulle 24 ore delle rispettive rilevazioni. '+(now-breadth.oldest>900000?'Campione con dati ritardati. ':'Campione recente. ')+'Fonte: feed CoinGecko, rilevazioni '+range+'. Non rappresenta l’intero mercato.');
+  const rank=(label,rows)=>rows.length?label+': '+rows.map(c=>c.name+' '+pct(c.change)).join(', ')+'.':'';
+  [rank('Maggiori rialzi nel campione',breadth.leaders),rank('Maggiori ribassi nel campione',breadth.laggards)].filter(Boolean).forEach(add);
+ }else add('Non ho un campione di variazioni verificabile nelle ultime 24 ore.');
+ const majors=catalogue.filter(c=>['btc','eth','sol','inj','bnb'].includes(c.localId)).filter(c=>Number.isFinite(Date.parse(c.observedAt))&&now-Date.parse(c.observedAt)<=86400000&&Date.parse(c.observedAt)<=now+60000);
+ if(majors.length)text.push('Principali criptovalute:\n'+majors.map(c=>cryptoQuoteLine(c,now,true)).join('\n'));
+ const sector=/\b(?:crypto|criptovalut[ae]|cripto|cryptocurrency|cryptocurrencies|bitcoin|ethereum|solana|blockchain|stablecoins?|defi|altcoins?|tokenization|digital assets?)\b/i;
+ const hits=news.status==='fulfilled'?news.value.filter(a=>sector.test(a.title)).slice(0,4):[];
+ const official=marketOfficialNews(sec.status==='fulfilled'?sec.value:null,newsIntent,now).filter(a=>sector.test(a.title)).slice(0,2);
+ if(hits.length){
+  text.push('Notizie crypto '+(intent.today?'di oggi':'degli ultimi 7 giorni')+':\n'+hits.map(a=>a.title+' — '+(a.source||a.domain)+', '+fmt.format(new Date(a.stamp))+(a.published?' (pubblicazione)':' (indicizzazione)')).join('\n'));
+  spoken.push('Tra le notizie crypto disponibili: '+hits.slice(0,3).map(a=>(a.source||a.domain)+' riporta: '+a.title).join('. ')+'.');
+ }else add('Nessuna notizia crypto pertinente verificabile nelle fonti consultate per il periodo richiesto.');
+ if(official.length){text.push('Comunicati SEC:\n'+official.map(a=>a.title+' — '+fmt.format(new Date(a.date))).join('\n'));spoken.push('La SEC ha pubblicato '+official.length+' comunicati pertinenti disponibili nel testo.');}
+ if(news.status==='fulfilled'&&!news.value.coverage?.web)add('Ricerca web diretta non disponibile: sono state utilizzate le notizie archiviate, se presenti.');
+ add(intent.causal?'Le notizie indicano possibili fattori da approfondire, ma non dimostrano la causa del movimento.':'I titoli non sono verificati nel testo integrale. I dati non costituiscono previsioni.');
+ return {text:text.join('\n\n'),spoken:spoken.join('\n')};
+}
 // Context is resolved from the public market catalogue, not private conversation text.
 const vertexMarketLabels={crypto:'criptovalute',indici:'indici azionari',azioni:'azioni',etf:'ETF',forex:'forex','materie prime':'materie prime',obbligazioni:'obbligazioni',macro:'macroeconomia',mercati:'mercati'};
 function vertexPublicMarketTargets(raw){
@@ -4401,7 +4483,19 @@ async function vertexSubmitQuestion(fromVoice=false){
   const conversational=vertexLocalClockAnswer(question)||instantConversation(question);
   if(conversational){acceptAnswer(conversational);return;}
    // Resolve contextual price requests before selecting the fresh quote provider.
-   resolvedMarketQuestion=vertexMarketFollowup(question,vertexResolvedPrevious(memoryPairs,memoryChat));
+   const priorMarketQuestion=vertexResolvedPrevious(memoryPairs,memoryChat);
+   resolvedMarketQuestion=vertexMarketFollowup(question,priorMarketQuestion);
+   const cryptoOverview=vertexCryptoOverviewIntent(question,priorMarketQuestion)||(!vertexContextOnlyFollowup(question)&&resolvedMarketQuestion!==question?vertexCryptoOverviewIntent(resolvedMarketQuestion):null);
+   if(cryptoOverview){
+     mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
+     const controller=new AbortController();cryptoUpdateController=controller;
+     const timer=setTimeout(()=>controller.abort(),13000);
+     statusLine.textContent='Verifica del mercato globale delle criptovalute e delle notizie…';
+     try{const answer=await vertexAnswerCryptoOverview(cryptoOverview,controller.signal);if(cryptoUpdateController===controller)acceptAnswer(answer.text,answer.spoken);}
+     catch{if(cryptoUpdateController===controller)acceptAnswer('Non riesco a completare la verifica del mercato crypto in questo momento. Riprova.');}
+     finally{clearTimeout(timer);if(cryptoUpdateController===controller)cryptoUpdateController=null;}
+     return;
+   }
    const liveCrypto=vertexLiveQuoteIntent(question)||(resolvedMarketQuestion!==question&&!vertexContextOnlyFollowup(question)?vertexLiveQuoteIntent(resolvedMarketQuestion):null);
    if(liveCrypto){
      mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
