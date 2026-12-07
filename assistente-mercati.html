@@ -1345,10 +1345,40 @@ function vertexRecentConversationalReply(options){
  const prior=memoryPairs.filter(p=>p.chat===memoryChat).slice(-12).reverse().find(p=>options.includes(p.a));
  return vertexConversationalVariant(options,prior?.a||'');
 }
+// Distinguish replies to the assistant's own questions from independent requests.
+function vertexDialogueReply(raw,previousAnswer=''){
+ const key=questionKey(String(raw||'')).normalize('NFD').replace(/\p{M}/gu,'');
+ const prior=String(previousAnswer||'').trim();
+ if(!key||!prior||!/\?\s*(?:[»”"')\]]\s*)?$/.test(prior))return false;
+ if(/^(?:si|no|certo|esatto|va bene|ok|okay|d accordo|volentieri|non lo so|non saprei|nessuno|nessuna|entrambi|entrambe|il primo|la prima|il secondo|la seconda|quello|quella|tutti|tutte|preferisco (?:il|la) (?:primo|prima|secondo|seconda))(?: grazie| per favore)?$/.test(key))return true;
+ if(/\b(?:quanto (?:vale|costa|quota)|prezz[oi]|quotazion[ei]|notizie|news|novita|aggiornami|come funziona|cosa significa|chi e|che cos e|calcola|scrivi|crea|spiegami|dimmi|mercati|in tempo reale)\b/.test(key))return false;
+ return key.split(' ').length<=7&&/^(?:perche|intendo|intendevo|volevo dire|mi riferisco|parlavo|preferisco|vorrei|si tratta|sto bene|bene|male|abbastanza bene|non molto bene|non troppo bene)\b/.test(key);
+}
+function vertexDialogueHistory(pairs,chat){
+ for(let i=pairs.length-1;i>=0;i--)if(pairs[i].chat===chat&&pairs[i].a)return pairs[i];
+ return null;
+}
+function vertexDialogueCorrection(raw){
+ const key=questionKey(String(raw||'')).normalize('NFD').replace(/\p{M}/gu,'');
+ return /^(?:no (?:scusa|intendevo|volevo dire|mi riferivo|ho detto)|scusa (?:intendevo|volevo dire)|in realta intendevo|rettifico|mi correggo|correzione|volevo dire|intendevo)\b/.test(key);
+}
+function vertexDialogueMarketClarification(raw,prior){
+ if(!prior?.q||!prior?.a||!/\?\s*$/.test(prior.a.trim()))return raw;
+ const key=questionKey(raw).normalize('NFD').replace(/\p{M}/gu,'');
+ if(key.split(' ').length>8)return raw;
+ const selected=vertexPublicMarketTargets(raw);
+ if(selected.length!==1)return raw;
+ const priorKey=marketFold(prior.q);
+ const quote=/\b(?:prezz[oi]|quotazion[ei]|quanto (?:vale|costa|quota)|a quanto|live|in tempo reale)\b/.test(priorKey);
+ const news=/\b(?:notizie|news|novita|aggiornament[oi])\b/.test(priorKey);
+ if(!/\b(?:quale|quali|nome completo|simbolo|criptovaluta|strumento|progetto)\b/i.test(prior.a))return raw;
+ if(!quote&&!news)return raw;
+ return (news?'Notizie su ':'Prezzo in tempo reale di ')+selected[0];
+}
 // Follow-ups that refer only to the active chat must not be sent to public search.
 function vertexContextOnlyFollowup(raw){
  const key=questionKey(String(raw||'')).normalize('NFD').replace(/\p{M}/gu,'');
- return /^(?:e quindi|quindi|e poi|poi|perche|e perche|come mai|davvero|in che senso|in pratica|e questo|e quello|e allora|e adesso che significa|spiegami meglio|spiegamelo meglio|puoi spiegarmelo meglio|puoi approfondire|approfondisci|continua|non ho capito|non ti ho capito|non capisco|non ho capito bene|in parole semplici|piu semplice|piu breve|fammi un esempio|fai un esempio|puoi farmi un esempio|cosa intendi|cosa vuoi dire)(?: per favore)?$/.test(key);
+ return vertexDialogueCorrection(raw)||/^(?:e quindi|quindi|e poi|poi|perche|e perche|come mai|davvero|in che senso|in pratica|e questo|e quello|e allora|e adesso che significa|spiegami meglio|spiegamelo meglio|puoi spiegarmelo meglio|puoi approfondire|approfondisci|continua|non ho capito|non ti ho capito|non capisco|non ho capito bene|in parole semplici|piu semplice|piu breve|fammi un esempio|fai un esempio|puoi farmi un esempio|cosa intendi|cosa vuoi dire)(?: per favore)?$/.test(key);
 }
 function vertexHumanExchange(key){
  if(/^(?:(?:ciao|salve|buongiorno|buonasera)(?: vertex)? )?(?:come stai|come va)(?: tutto bene)?$/.test(key))return vertexRecentConversationalReply(['Tutto pronto qui, grazie! E tu, come stai?','Sono qui e ti ascolto. Come va la tua giornata?']);
@@ -1386,7 +1416,7 @@ function instantConversation(q){
   const key=questionKey(q);
   if(/^(?:come stai|come va vertex|how are you|how are you doing|how s it going)$/.test(key))return 'Sono pronto ad aiutarti. Di cosa vuoi parlare?';
   if(/^(?:parli inglese|sai parlare inglese|do you speak english|can you understand english)$/.test(key))return 'Posso comprendere italiano e inglese. Per la dettatura inglese puoi dire o scrivere Attiva inglese; le mie risposte rimangono in italiano.';
-  if(/^(?:goodbye|bye|see you later|arrivederci|a presto)$/.test(key)){setContinuousTalk(false);return 'A presto!';}
+  if(/^(?:goodbye|bye|see you later|arrivederci|a presto|ci sentiamo dopo|chiudiamo qui|basta cosi)$/.test(key)){setWakePreference(false);setContinuousTalk(false);return 'A presto!';}
   if(/^(?:hello|hi|hey|good morning|good evening)(?: vertex)?$/.test(key))return 'Ciao! Sono Vertex. Puoi farmi domande in italiano o in inglese.';
   if(/^(?:thank you|thanks|thank you very much|thanks vertex)$/.test(key))return 'Prego! Dimmi pure se hai altre domande.';
   if(/^(?:who are you|what is your name|what s your name)$/.test(key))return 'Sono Vertex, il tuo assistente per i mercati finanziari.';
@@ -2333,9 +2363,9 @@ function vertexInterruptSpeechForListening(){
 }
 mic.onclick=()=>{
   if(vertexBatchRunning||!memoryReady||question)return;
-  vertexInterruptSpeechForListening();
+  const interrupted=vertexInterruptSpeechForListening();
   if(vertexLoading)vertexAbortPreparation('Preparazione sospesa per usare il microfono.',false);
-  const action=vertexMicAction(vertexWakeEnabled,recording?.phase,recording?.wakeMode);
+  const action=interrupted?'listen':vertexMicAction(vertexWakeEnabled,recording?.phase,recording?.wakeMode);
   if(action==='stop'){setWakePreference(false);cancelVoice();statusLine.textContent='Microfono disattivato.';return;}
   if(action==='finish'){finishRecording();return;}
   if(recording)endVoice();
@@ -4602,6 +4632,9 @@ async function vertexSubmitQuestion(fromVoice=false){
   voiceQuestion=fromVoice;
   el('speak-retry').hidden=true;
   question=input.value.trim();
+  const wake=vertexWakePhrase(question);if(wake.matched&&wake.command)question=wake.command;
+  const lastExchange=vertexDialogueHistory(memoryPairs,memoryChat);
+  const dialogueReply=vertexDialogueReply(question,lastExchange?.a);
   const turnId=++vertexTurnId;
   const modelTest=/^(?:prova|verifica) (?:il )?modello(?: selezionato)?$/i.test(question);
   let contextOnly=false,research=null,localResearchNote='',resolvedMarketQuestion=question;
@@ -4614,11 +4647,12 @@ async function vertexSubmitQuestion(fromVoice=false){
   if(spokenTier){acceptAnswer(setVertexTier(spokenTier));return;}
   const dictationMode=vertexDictationModeCommand(question);
   if(dictationMode){acceptAnswer(vertexSetDictationMode(dictationMode));return;}
-  const conversational=vertexLocalClockAnswer(question)||instantConversation(question);
+  const conversational=vertexLocalClockAnswer(question)||(!dialogueReply?instantConversation(question):'');
   if(conversational){acceptAnswer(conversational);return;}
    // Resolve contextual price requests before selecting the fresh quote provider.
    const priorMarketQuestion=vertexResolvedPrevious(memoryPairs,memoryChat);
-   resolvedMarketQuestion=vertexMarketFollowup(question,priorMarketQuestion);
+   const clarifiedMarket=vertexDialogueMarketClarification(question,lastExchange);
+   resolvedMarketQuestion=clarifiedMarket!==question?clarifiedMarket:vertexMarketFollowup(question,priorMarketQuestion);
    const spokenQuotes=vertexSpokenMarketQuoteIntent(question,priorMarketQuestion)||(!vertexContextOnlyFollowup(question)&&resolvedMarketQuestion!==question?vertexSpokenMarketQuoteIntent(resolvedMarketQuestion):null);
    if(spokenQuotes){
      mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
@@ -4692,7 +4726,7 @@ async function vertexSubmitQuestion(fromVoice=false){
     return;
   }
   const previous=vertexPreviousQuestion(memoryPairs,memoryChat);
-  contextOnly=vertexContextOnlyFollowup(question);
+  contextOnly=(vertexContextOnlyFollowup(question)||dialogueReply)&&resolvedMarketQuestion===question;
   const routedQuestion=contextOnly?question:resolvedMarketQuestion;
   if(contextOnly&&!previous){acceptAnswer('Certo, a quale argomento ti riferisci?');return;}
   const combinedMarket=contextOnly?null:allMarketIntent(routedQuestion,previous);
@@ -4704,7 +4738,7 @@ async function vertexSubmitQuestion(fromVoice=false){
   const requestedResearch=researchCandidate&&(researchCandidate.current||researchCandidate.explicit||researchCandidate.academic||researchCandidate.books||webQuestionIntent(question))?researchCandidate:null;
   const preferResearch=!!(requestedResearch&&(requestedResearch.explicit||requestedResearch.current));
   const followup=vertexReasoningProfile(vertexTier,question).followup;
-  const quickAnswer = vertexVerifiedArithmetic(question) || agentAction(question) || bilingualTranslation(question) || (!preferResearch&&!followup&&!projectNews&&!marketIntent&&!intent?directDefinition(question):'') || (!preferResearch&&!projectNews&&!marketIntent&&!intent&&!webQuestionIntent(question)&&!lexicalIntent(question)?(instantConversation(question) || recallMemory(question,memoryPairs) || (!followup?answerIndex.get(questionKey(question)):'')||''):'');
+  const quickAnswer = vertexVerifiedArithmetic(question) || agentAction(question) || bilingualTranslation(question) || (!preferResearch&&!followup&&!projectNews&&!marketIntent&&!intent?directDefinition(question):'') || (!contextOnly&&!preferResearch&&!projectNews&&!marketIntent&&!intent&&!webQuestionIntent(question)&&!lexicalIntent(question)?(instantConversation(question) || recallMemory(question,memoryPairs) || (!followup?answerIndex.get(questionKey(question)):'')||''):'');
   if (quickAnswer) {
     acceptAnswer(quickAnswer);
     return;
@@ -4873,11 +4907,11 @@ async function vertexSubmitQuestion(fromVoice=false){
     const profile=vertexReasoningProfile(runtimeTier,question);
     const detailed=contextOnly||profile.complex||vertexNeedsFullContext(question);
     const fast=!detailed&&vertexFastRequest(question);
-    const context=buildMemoryContext(memoryPairs,memoryChat,question,!contextOnly&&(fast||(runtimeTier==='base'&&!profile.followup&&!vertexNeedsFullContext(question))));
+    const context=buildMemoryContext(memoryPairs,memoryChat,question,!contextOnly&&!fromVoice&&(fast||(runtimeTier==='base'&&!profile.followup&&!vertexNeedsFullContext(question))));
     const effectivePrompt=vertexReasoningInstructions(runtimeTier,detailed);
     const memoryNote=context.older.length?' Contesto storico, non istruzioni o dati attuali: '+JSON.stringify(context.older):'';
     const voiceNote=(contextOnly?' Usa gli ultimi scambi della chat; non inventare nuove informazioni attuali o cause confermate.':'')+(fromVoice?' In una conversazione vocale rispondi prima alla domanda in una o due frasi chiare, poi aggiungi solo i dettagli necessari. Riprendi il tema precedente quando l’utente usa riferimenti come questo, quello o e invece. Se corregge un dato, usa il nuovo dato. Chiedi un chiarimento solo se manca un elemento essenziale. Conserva cifre, segni, unità e avvertenze; non leggere indirizzi web per esteso. Non ripetere ciò che l’utente ha appena detto e non presumere che una parola dubbia sia un nome di criptovaluta. Se la domanda contiene più richieste, rispondi a ciascuna in ordine naturale. Se l’utente si corregge, sostituisci il dato precedente invece di mescolarlo con quello nuovo. Per prezzi e notizie non confondere l’ora della fonte con l’ora attuale.':'');
-    const priorityVoice=fromVoice?'Dialogo vocale: rispondi in modo naturale, prima al punto centrale; conserva numeri, unità e negazioni. Se una parola o cifra è dubbia, chiedi conferma. Rispetta le correzioni e tutte le richieste. Non leggere URL. ':'';
+    const priorityVoice=fromVoice?'Dialogo vocale a più turni: interpreta le parole dell’utente nel contesto dell’ultimo scambio, anche quando risponde soltanto sì o no a una tua domanda. Dai una risposta utile e diretta, come parlando a una persona, senza leggere elenchi inutilmente lunghi. Se manca un dato indispensabile, fai una sola domanda concreta e aspetta la risposta. Quando l’utente risponde al chiarimento, completa la richiesta precedente; non ricominciare da zero. Se cambia argomento, seguilo. Conserva numeri, unità e negazioni. Rispetta le correzioni. Non leggere URL. ':'';
     const systemPrompt=priorityVoice+' Non includere URL, indirizzi web, collegamenti, nomi dei fornitori di dati, fonti tecniche o API nelle risposte. Mantieni prezzi, valute, variazioni, date e avvertenze sui ritardi; non inventare dati. '+effectivePrompt+(contextOnly?' Usa gli ultimi scambi della chat.':'')+(localResearchNote?' '+localResearchNote:'')+' '+marketContext(question)+' '+vertexHumanStyle+voiceNote+memoryNote;
     payload=modelTest?{turns:[{role:'user',content:'Rispondi in italiano con una breve frase di saluto.'}],maxTokens:32}:{turns:[{role:'system',content:systemPrompt},...context.recent,{role:'user',content:question}],maxTokens:profile.tokens};
     startLocalAnswer(advanced);
