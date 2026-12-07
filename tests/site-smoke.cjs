@@ -1374,7 +1374,7 @@ assert(liveVoiceSource.includes('recognition.interimResults=true'));
 assert(liveVoiceSource.includes('function vertexNativeFinalReady(session)'));
 assert(liveVoiceSource.includes('if(vertexCommitNativeFinal(session))return;'));
 assert(liveVoiceSource.includes('recognition.processLocally=true'),'Recognition must stay local');
-assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-fresh-quotes-v2-20261207'));
+assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-conversation-v3-20261207'));
 
 assert(liveVoiceSource.includes('!session.nativeIncomplete&&!session.nativeUncertain'));
 assert(liveVoiceSource.includes('id="voice-spoken-caption"'));
@@ -1451,6 +1451,18 @@ assert(!pauseCommand('Spiegami lo stop loss'));
 assert(!pauseCommand('Come disattivare il microfono?'));
 assert(liveVoiceSource.includes('include_last_updated_at:'));
 assert(liveVoiceSource.includes('now-stamp>180000'));
+const dialogueSrc=liveVoiceSource.slice(liveVoiceSource.indexOf('function vertexDialogueReply(raw'),liveVoiceSource.indexOf('// Follow-ups that refer only to the active chat'));
+const dialogue=new Function('questionKey','marketFold','vertexPublicMarketTargets',dialogueSrc+';return {reply:vertexDialogueReply,history:vertexDialogueHistory,correction:vertexDialogueCorrection,clarify:vertexDialogueMarketClarification};')(spokenFold,spokenFold,s=>/solana/i.test(s)?['cripto Solana']:[]);
+assert(dialogue.reply('Sì','Vuoi un esempio?'));
+assert(dialogue.reply('No','Intendevi Bitcoin?'));
+assert(!dialogue.reply('Quanto vale Solana?','Vuoi un esempio?'));
+assert(!dialogue.reply('Sì','Il mercato è in rialzo.'));
+assert(dialogue.correction('No, intendevo il prezzo di apertura'));
+assert.equal(dialogue.clarify('Solana',{q:'Quanto vale la cripto?',a:'Quale criptovaluta intendi?'}),'Prezzo in tempo reale di cripto Solana');
+assert.equal(dialogue.clarify('Solana',{q:'Quanto vale la cripto?',a:'Prezzo disponibile.'}),'Solana');
+assert.equal(dialogue.history([{chat:1,a:'vecchio'},{chat:2,a:'nuovo'}],1).a,'vecchio');
+assert(liveVoiceSource.includes("const action=interrupted?'listen':vertexMicAction"));
+
 const exchangeSrc=liveVoiceSource.slice(liveVoiceSource.indexOf('const vertexVoiceUsdPairs='),liveVoiceSource.indexOf('async function vertexExchangeVoiceQuotes(coins,signal)'));
 const exchangeVoice=new Function(exchangeSrc+';return {row:vertexExchangeVoiceRow,newest:vertexNewestVoiceCrypto};')();
 const exchangeNow=Date.now(),exchangeCoin={id:'bitcoin',symbol:'btc',name:'Bitcoin'};
