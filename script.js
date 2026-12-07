@@ -10350,7 +10350,7 @@ function startVertexApp(){
  setupEvents();updateVertexAppIcon();applyTheme();applyFontStyle();applyBrightness();updateClock();
  vertexRomeMarketDay=vertexRomeDayKey();
  setInterval(()=>{updateClock();checkVertexRomeMidnight();tickNewsCalendar()},1000);
- setInterval(()=>{if(state.page==='wallet')window.VertexWalletRewards?.tick()},5000);
+ setInterval(()=>{if(state.page==='wallet')window.VertexWalletRewards?.tick()},1000);
  setInterval(()=>{if(state.adaptiveBrightness&&!document.hidden)applyBrightness()},60000);
  setInterval(updateWorldSunlight,1000);
  setInterval(()=>{
