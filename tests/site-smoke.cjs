@@ -951,7 +951,25 @@ assert(!html.includes('vertex-liquidations.css'),'Removed Liquidation Heatmap mu
 assert(!html.includes('vertex-liquidations-prices.js'),'Removed Liquidation Heatmap price helper must not load');
 assert(!Object.prototype.hasOwnProperty.call(app.PAGE_RENDERERS,'liquidations'),
  'Liquidation Heatmap must not remain a navigable route');
-assert.equal(Object.keys(app.PAGE_RENDERERS).length,13);
+assert.equal(Object.keys(app.PAGE_RENDERERS).length,14);
+const walletModule=read('wallet-rewards.js');
+new (require('node:vm').Script)(walletModule,{filename:'wallet-rewards.js'});
+const walletTestSource=walletModule.replace('window.VertexWalletRewards={','window.__walletTest={total,pct,units,addrOK,networks,view};window.VertexWalletRewards={');
+new Function('window','document','localStorage',walletTestSource)(appWindow,document,emptyStorage);
+assert.equal(typeof app.PAGE_RENDERERS.wallet,'function');
+assert(html.includes('data-page="wallet"')&&html.includes('wallet-rewards.css?v=')&&html.includes('wallet-rewards.js?v='));
+assert(html.indexOf('wallet-rewards.js?v=')<html.indexOf('script.js?v='));
+const walletPage=app.PAGE_RENDERERS.wallet();
+assert(walletPage.includes('Nome del portafoglio')&&walletPage.includes('Indirizzo pubblico del wallet'));
+for(const a of allCrypto)assert(walletPage.includes('value="'+a.id+'"'),'Wallet selector missing '+a.id);
+const wr=appWindow.__walletTest;
+assert(Math.abs(wr.units('923041100000000000000',18)-923.0411)<1e-10);
+assert(Math.abs(wr.total({liquid:.0011,staked:923.0411,rewards:.2486,unbonding:0})-923.2908)<1e-8);
+assert(Math.abs(wr.pct(923.2908,2000)-46.16454)<1e-8);
+assert.equal(wr.total({liquid:5}),null,'Unknown rewards must not become zero');
+assert(!wr.addrOK(wr.networks.manual,'a'.repeat(64)));
+assert(wr.view({id:'fixture',label:'INJ test',asset:'inj',network:'manual',liquid:.0011,staked:923.0411,rewards:.2486,apr:6.784,target:2000,rewardTarget:1}).includes('0,1715592 INJ'));
+console.log('PASS Wallet & Rewards named accounts, catalog, amounts, goal and reward calculations');
 assert.equal(typeof app.PAGE_RENDERERS.workspace,'function','Workspace route missing');
 // Regression uses controlled fixture changes so it does not depend on live market direction.
 const savedForceQuotes=Object.fromEntries(['btc','inj','sp500'].map(id=>[id,app.state.quotes[id]]));
