@@ -4344,6 +4344,87 @@ async function vertexAnswerCryptoOverview(intent,signal){
  add(intent.causal?'Le notizie indicano possibili fattori da approfondire, ma non dimostrano la causa del movimento.':'I titoli non sono verificati nel testo integrale. I dati non costituiscono previsioni.');
  return {text:text.join('\n\n'),spoken:spoken.join('\n')};
 }
+// Route spoken financial vocabulary separately from the literal transcription.
+function vertexSpokenQuoteKey(raw){
+ return marketFold(vertexCorrectDistinctiveSpeech(normalizeMarketTerms(bilingualMarketQuestion(raw))))
+  .replace(/\b(?:quotazioni? laiv|quotazioni? live|quotazioni? in diretta|prezzi? laiv|prezzi? live|prezzi? in diretta)\b/g,'quotazioni in tempo reale')
+  .replace(/\b(?:esse e pi|esse pi|s and p|s p) (?:cinquecento|500)\b/g,'s p 500')
+  .replace(/\b(?:nasdaq cento|nasdaq 100)\b/g,'nasdaq 100')
+  .replace(/\b(?:bi ti ci|bi te ci)\b/g,'bitcoin')
+  .replace(/\b(?:i enne gi|i en gi)\b/g,'injective')
+  .replace(/\b(?:e ti acca|e ti h)\b/g,'ethereum');
+}
+const vertexVoiceMarketSymbols={sp500:'^GSPC',nasdaq:'^IXIC',tsx:'^GSPTSE',ibov:'^BVSP',ftse:'^FTSE',dax:'^GDAXI',cac:'^FCHI',jse:'^J203.JO',tadawul:'^TASI.SR',nikkei:'^N225',hsi:'^HSI',nifty:'^NSEI',kospi:'^KS11',asx:'^AXJO',ndx:'^NDX',sox:'^SOX',xlk:'XLK',qqq:'QQQ',smh:'SMH',nvda:'NVDA',msft:'MSFT',aapl:'AAPL',googl:'GOOGL',amzn:'AMZN',meta:'META',tsla:'TSLA',avgo:'AVGO',amd:'AMD',orcl:'ORCL',tsm:'TSM',asml:'ASML',gold:'GC=F',silver:'SI=F',brent:'BZ=F',wti:'CL=F',naturalgas:'NG=F',copper:'HG=F',eurusd:'EURUSD=X',gbpusd:'GBPUSD=X',usdjpy:'JPY=X',usdchf:'CHF=X',audusd:'AUDUSD=X',usdcny:'CNY=X','etf-ibit':'IBIT','etf-fbtc':'FBTC','etf-gbtc':'GBTC','etf-etha':'ETHA','etf-feth':'FETH','etf-ethe':'ETHE','etf-bsol':'BSOL','etf-fsol':'FSOL','etf-gsol':'GSOL','etf-ainj-amsterdam':'AINJ.AS','etf-ainj-paris':'AINJ.PA'};
+function vertexSpokenMarketQuoteIntent(raw,previous=''){
+ if(!publicWebTopic(raw))return null;
+ const key=vertexSpokenQuoteKey(raw);
+ if(/\b(?:notizie|news|novita|annunci|roadmap|previsioni|previsione|target|domani|ieri|settimana|mese|anno|anni|perche|causa|calcola|calcolami|comprare|acquistare|investire|significa|come funziona|capitalizzazione|dominance|dominanza)\b/.test(key))return null;
+ const ask=/\b(?:prezz[oi]|quotazion[ei]|quanto (?:vale|valgono|sta|stanno|costa|costano|quota|quotano)|a quanto|valore attuale|in tempo reale|live|laiv|in diretta)\b/.test(key);
+ if(!ask)return null;
+ const groups=marketGroupPatterns.filter(([,p])=>p.test(key)).map(([g])=>g);
+ const crypto=groups.includes('crypto'),all=/\b(?:tutte|tutti|288)\b/.test(key);
+ let assets=marketAssetMatches(key);
+ // Resolve only exact known instruments; prefer Nasdaq 100 over the broader Nasdaq alias.
+ if(assets.some(a=>a.id==='ndx'))assets=assets.filter(a=>a.id!=='nasdaq');
+ let coins=cryptoFind(key,vertexLiveCryptoCatalog);
+ if(assets.length&&!crypto)coins=coins.filter(c=>!assets.some(a=>a.aliases.some(z=>marketFold(z)===marketFold(c.name)||marketFold(z)===marketFold(c.symbol))||a.id.startsWith('etf-')));
+ if(!assets.length&&!coins.length&&!groups.length&&previous){
+  const contextual=vertexMarketFollowup(raw,previous);
+  if(contextual!==raw)return vertexSpokenMarketQuoteIntent(contextual);
+ }
+ const broad=groups.includes('mercati')||/\bmercat[oi] finanziari[oa]\b/.test(key);
+ const traditionalGroups=groups.filter(g=>['indici','azioni','etf','forex','materie prime','obbligazioni'].includes(g));
+ if(!assets.length&&(traditionalGroups.length||broad&&!crypto||broad&&crypto&&/\b(?:e mercati|mercati e|mercati finanziari|borse)\b/.test(key))){
+  const defaults={indici:['sp500','nasdaq','dax','nikkei'],azioni:['nvda','aapl','msft'],etf:['qqq','xlk','etf-ibit'],forex:['eurusd','gbpusd','usdjpy'], 'materie prime':['gold','silver','brent'],obbligazioni:[]};
+  const ids=(traditionalGroups.length?traditionalGroups:['indici','azioni','forex','materie prime','etf']).flatMap(g=>defaults[g]||[]);
+  assets=ids.map(id=>allMarketAssets.find(a=>a.id===id)).filter(Boolean);
+ }
+ if(crypto&&!coins.length)coins=all?vertexLiveCryptoCatalog:vertexLiveCryptoCatalog.filter(c=>['btc','eth','sol','inj','bnb'].includes(c.localId));
+ if(!assets.length&&!coins.length)return null;
+ return {assets:assets.slice(0,15),rows:all&&crypto?vertexLiveCryptoCatalog:[...new Map(coins.map(c=>[c.id,c])).values()],all:all&&crypto};
+}
+function vertexYahooVoiceQuote(asset,payload,now=Date.now()){
+ const m=payload?.chart?.result?.[0]?.meta;
+ const expected=vertexVoiceMarketSymbols[asset.id];
+ const stamp=Number(m?.regularMarketTime)*1000,price=m?.regularMarketPrice;
+ if(!expected||m?.symbol!==expected||typeof price!=='number'||!Number.isFinite(price)||price<=0||!Number.isFinite(stamp)||stamp<=0||stamp>now+60000||now-stamp>7*86400000||typeof m.currency!=='string')return null;
+ const prev=m.chartPreviousClose??m.previousClose;
+ return {id:asset.id,value:price,time:new Date(stamp).toISOString(),currency:m.currency,source:'Yahoo Finance, interrogazione diretta',change:typeof prev==='number'&&prev>0&&Number.isFinite(prev)?(price/prev-1)*100:null,providerDelay:typeof m.exchangeDataDelayedBy==='number'?m.exchangeDataDelayedBy:null};
+}
+async function vertexFetchVoiceMarket(asset,signal){
+ const symbol=vertexVoiceMarketSymbols[asset.id];if(!symbol)return null;
+ const url=new URL('https://query1.finance.yahoo.com/v8/finance/chart/'+encodeURIComponent(symbol));
+ url.search=new URLSearchParams({interval:'1m',range:'1d'}).toString();
+ try{return vertexYahooVoiceQuote(asset,await publicWebJSON(url,signal,4500));}catch{return null;}
+}
+function vertexVoiceMarketLine(asset,row,now=Date.now()){
+ if(!row)return asset.name+': quotazione non verificabile.';
+ const stamp=Date.parse(row.time);
+ if(typeof row.value!=='number'||!Number.isFinite(row.value)||row.value<=0||!Number.isFinite(stamp)||stamp>now+60000)return asset.name+': quotazione non verificabile.';
+ const fmt=new Intl.NumberFormat('it-IT',{maximumFractionDigits:asset.group==='forex'?6:4});
+ const date=new Intl.DateTimeFormat('it-IT',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Rome'}).format(new Date(stamp));
+ const change=typeof row.change==='number'&&Number.isFinite(row.change)?' Variazione rispetto al riferimento della fonte: '+(row.change>=0?'+':'')+fmt.format(row.change)+'%.':'';
+ const status=row.providerDelay>0?' Dato con ritardo dichiarato di '+row.providerDelay+' minuti.':now-stamp>180000?' Ultima rilevazione non live.':' Rilevazione recente; tempo reale non garantito.';
+ return asset.name+': '+fmt.format(row.value)+' '+(asset.group==='indici'?'punti':row.currency||'')+'.'+change+status+' Fonte: '+(row.source||'feed mercati')+', '+date+' (ora italiana).';
+}
+async function vertexAnswerSpokenMarketQuotes(intent,signal){
+ const direct=Promise.all(intent.assets.map(a=>vertexFetchVoiceMarket(a,signal)));
+ const crypto=intent.rows.length?vertexAnswerLiveCrypto({rows:intent.rows,all:intent.all},signal):Promise.resolve(null);
+ const feed=intent.assets.length?fetchCryptoFile('market-quotes.json',signal):Promise.resolve(null);
+ const [d,c,f]=await Promise.allSettled([direct,crypto,feed]);
+ if(signal?.aborted)throw Error('Annullato');
+ const snapshot=f.status==='fulfilled'?f.value:null;
+ const rows=['markets','bigtech','commodities','forex','etfs'].flatMap(k=>Array.isArray(snapshot?.[k])?snapshot[k]:[]);
+ const now=Date.now(),lines=intent.assets.map((a,i)=>{
+  const directRow=d.status==='fulfilled'?d.value[i]:null,archived=rows.find(q=>q.id===a.id&&q.symbol===vertexVoiceMarketSymbols[a.id]);
+  const usable=directRow&&(!archived||Date.parse(directRow.time)>=Date.parse(archived.time))?directRow:archived;
+  return vertexVoiceMarketLine(a,usable,now);
+ });
+ const cryptoAnswer=c.status==='fulfilled'?c.value:null;
+ const market=lines.length?'Mercati finanziari. '+lines.join('\n'):'';
+ const cryptoText=intent.rows.length?(cryptoAnswer?.text||'Quotazioni crypto non verificabili in questo momento.'):'';
+ return {text:[market,cryptoText].filter(Boolean).join('\n\n'),spoken:[market,cryptoAnswer?.spoken||cryptoText].filter(Boolean).join('\n\n')};
+}
 // Context is resolved from the public market catalogue, not private conversation text.
 const vertexMarketLabels={crypto:'criptovalute',indici:'indici azionari',azioni:'azioni',etf:'ETF',forex:'forex','materie prime':'materie prime',obbligazioni:'obbligazioni',macro:'macroeconomia',mercati:'mercati'};
 function vertexPublicMarketTargets(raw){
@@ -4485,6 +4566,17 @@ async function vertexSubmitQuestion(fromVoice=false){
    // Resolve contextual price requests before selecting the fresh quote provider.
    const priorMarketQuestion=vertexResolvedPrevious(memoryPairs,memoryChat);
    resolvedMarketQuestion=vertexMarketFollowup(question,priorMarketQuestion);
+   const spokenQuotes=vertexSpokenMarketQuoteIntent(question,priorMarketQuestion)||(!vertexContextOnlyFollowup(question)&&resolvedMarketQuestion!==question?vertexSpokenMarketQuoteIntent(resolvedMarketQuestion):null);
+   if(spokenQuotes){
+     mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
+     const controller=new AbortController();cryptoUpdateController=controller;
+     const timer=setTimeout(()=>controller.abort(),15000);
+     statusLine.textContent='Verifica delle quotazioni crypto e mercati presso le fonti…';
+     try{const answer=await vertexAnswerSpokenMarketQuotes(spokenQuotes,controller.signal);if(cryptoUpdateController===controller)acceptAnswer(answer.text,answer.spoken);}
+     catch{if(cryptoUpdateController===controller)acceptAnswer('Non riesco a verificare le quotazioni richieste in questo momento.');}
+     finally{clearTimeout(timer);if(cryptoUpdateController===controller)cryptoUpdateController=null;}
+     return;
+   }
    const cryptoOverview=vertexCryptoOverviewIntent(question,priorMarketQuestion)||(!vertexContextOnlyFollowup(question)&&resolvedMarketQuestion!==question?vertexCryptoOverviewIntent(resolvedMarketQuestion):null);
    if(cryptoOverview){
      mic.disabled=true;input.readOnly=true;el('send').disabled=true;el('stop').hidden=false;
