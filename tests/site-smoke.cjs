@@ -1374,7 +1374,7 @@ assert(liveVoiceSource.includes('recognition.interimResults=true'));
 assert(liveVoiceSource.includes('function vertexNativeFinalReady(session)'));
 assert(liveVoiceSource.includes('if(vertexCommitNativeFinal(session))return;'));
 assert(liveVoiceSource.includes('recognition.processLocally=true'),'Recognition must stay local');
-assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128'));
+assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-voice-context-v2-20261207'));
 
 assert(liveVoiceSource.includes('!session.nativeIncomplete&&!session.nativeUncertain'));
 assert(liveVoiceSource.includes('id="voice-spoken-caption"'));
@@ -1409,6 +1409,15 @@ assert(!liveVoiceSource.includes('startLocalAnswer(false);return;'));
 assert(liveVoiceSource.includes("review:complex&&(tier!=='base'||!followup)"));
 
 assert(liveVoiceSource.includes('function vertexLiveQuoteIntent(raw)'));
+assert(liveVoiceSource.includes('vertexLiveQuoteIntent(resolvedMarketQuestion)'),'Follow-up prices must use the live provider');
+assert(liveVoiceSource.includes('incomplete||waitingForNumber?1.3:0'));
+assert(liveVoiceSource.includes('if(vertexVoicePauseCommand(question))'));
+const pauseCommandSource=liveVoiceSource.slice(liveVoiceSource.indexOf('function vertexVoicePauseCommand(raw)'),liveVoiceSource.indexOf('async function vertexSubmitQuestion(fromVoice=false)'));
+const pauseCommand=new Function('questionKey',pauseCommandSource+';return vertexVoicePauseCommand;')(s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim());
+assert(pauseCommand('Vertex, spegni il microfono'));
+assert(pauseCommand('Smetti di ascoltare per favore'));
+assert(!pauseCommand('Spiegami lo stop loss'));
+assert(!pauseCommand('Come disattivare il microfono?'));
 assert(liveVoiceSource.includes('include_last_updated_at:'));
 assert(liveVoiceSource.includes('now-stamp>180000'));
 assert(liveVoiceSource.includes('Live non disponibile — '));
