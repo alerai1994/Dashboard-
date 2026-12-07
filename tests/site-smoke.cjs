@@ -1374,7 +1374,7 @@ assert(liveVoiceSource.includes('recognition.interimResults=true'));
 assert(liveVoiceSource.includes('function vertexNativeFinalReady(session)'));
 assert(liveVoiceSource.includes('if(vertexCommitNativeFinal(session))return;'));
 assert(liveVoiceSource.includes('recognition.processLocally=true'),'Recognition must stay local');
-assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-crypto-overview-v1-20261207'));
+assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-live-voice-quotes-v1-20261207'));
 
 assert(liveVoiceSource.includes('!session.nativeIncomplete&&!session.nativeUncertain'));
 assert(liveVoiceSource.includes('id="voice-spoken-caption"'));
@@ -1409,6 +1409,22 @@ assert(!liveVoiceSource.includes('startLocalAnswer(false);return;'));
 assert(liveVoiceSource.includes("review:complex&&(tier!=='base'||!followup)"));
 
 assert(liveVoiceSource.includes('function vertexLiveQuoteIntent(raw)'));
+const spokenQuoteSource=liveVoiceSource.slice(liveVoiceSource.indexOf('function vertexSpokenQuoteKey(raw)'),liveVoiceSource.indexOf('async function vertexFetchVoiceMarket(asset,signal)'));
+const spokenFold=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const voiceAssets=[{id:'nasdaq',name:'Nasdaq Composite',group:'indici',aliases:['nasdaq']},{id:'ndx',name:'Nasdaq 100',group:'indici',aliases:['nasdaq 100']},{id:'sp500',name:'S&P 500',group:'indici',aliases:['s p 500']}];
+const voiceCoins=[{id:'bitcoin',localId:'btc',name:'Bitcoin',symbol:'btc'}];
+const voiceQuotes=new Function('marketFold','vertexCorrectDistinctiveSpeech','normalizeMarketTerms','bilingualMarketQuestion','publicWebTopic','marketGroupPatterns','marketAssetMatches','cryptoFind','vertexLiveCryptoCatalog','allMarketAssets','vertexMarketFollowup',spokenQuoteSource+';return {intent:vertexSpokenMarketQuoteIntent,yahoo:vertexYahooVoiceQuote};')(spokenFold,s=>s,s=>s,s=>s,s=>s,[['crypto',/\bcripto\b/],['mercati',/\bmercati\b/]],k=>voiceAssets.filter(a=>a.aliases.some(x=>k.includes(x))),k=>voiceCoins.filter(c=>k.includes('bitcoin')),voiceCoins,voiceAssets,(a,b)=>a);
+assert.equal(voiceQuotes.intent('Quotazione live Nasdaq cento').assets[0].id,'ndx');
+assert.equal(voiceQuotes.intent('Prezzo laiv bi ti ci').rows[0].id,'bitcoin');
+assert.equal(voiceQuotes.intent('Quanto vale Bitcoin e Nasdaq?').assets.length,1);
+assert.equal(voiceQuotes.intent('Notizie su Bitcoin live'),null);
+assert.equal(voiceQuotes.intent('Previsioni Nasdaq domani'),null);
+const voiceQuoteNow=Date.now(),voiceQuoteMeta={chart:{result:[{meta:{symbol:'^IXIC',regularMarketTime:Math.floor(voiceQuoteNow/1000),regularMarketPrice:12345,currency:'USD',chartPreviousClose:12000,exchangeDataDelayedBy:15}}]}};
+assert.equal(voiceQuotes.yahoo(voiceAssets[0],voiceQuoteMeta,voiceQuoteNow).providerDelay,15);
+assert.equal(voiceQuotes.yahoo(voiceAssets[1],voiceQuoteMeta,voiceQuoteNow),null);
+assert.equal(voiceQuotes.yahoo(voiceAssets[0],voiceQuoteMeta,voiceQuoteNow+8*86400000),null);
+assert(liveVoiceSource.includes('await vertexAnswerSpokenMarketQuotes(spokenQuotes,controller.signal)'));
+
 const overviewSource=liveVoiceSource.slice(liveVoiceSource.indexOf('function vertexCryptoOverviewIntent(raw'),liveVoiceSource.indexOf('async function vertexAnswerCryptoOverview(intent,signal)'));
 const overview=new Function('publicWebTopic','marketFold','bilingualMarketQuestion','marketCryptoMatches','marketAssetMatches','marketGroupPatterns',overviewSource+';return {intent:vertexCryptoOverviewIntent,global:vertexCryptoGlobalMetrics,breadth:vertexCryptoBreadth};')(s=>s,s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim(),s=>s,k=>/\bsolana\b/.test(k)?[{}]:[],()=>[],[]);
 assert(overview.intent('Come vanno le criptovalute oggi?'));
