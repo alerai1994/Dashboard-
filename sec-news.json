@@ -1,6 +1,6 @@
 {
   "source": "U.S. Securities and Exchange Commission",
-  "updated_at": "2026-12-09T12:37:19Z",
+  "updated_at": "2026-12-10T03:33:38Z",
   "seed_date": "2026-10-31T12:00:00Z",
   "feeds_updated": [
     "press",
@@ -8,6 +8,20 @@
     "testimony"
   ],
   "items": [
+    {
+      "category": "speeches",
+      "title": "Clear Eyes, Full Hearts, Ambitious Agenda",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926",
+      "date": "2026-12-09T21:40:28Z",
+      "summary": "Jamie Selway, Director, Division of Trading and Markets"
+    },
+    {
+      "category": "speeches",
+      "title": "Statement on Jury’s Verdict in Trial of Jonathan Farber and Aarif Jamani",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/woodcock-120926-statement-jurys-verdict-trial-jonathan-farber-aarif-jamani",
+      "date": "2026-12-09T21:30:37Z",
+      "summary": "David Woodcock, Director, Division of Enforcement"
+    },
     {
       "category": "speeches",
       "title": "What Changes When Lending Moves Onchain?",
