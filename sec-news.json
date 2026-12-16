@@ -1,6 +1,6 @@
 {
   "source": "U.S. Securities and Exchange Commission",
-  "updated_at": "2026-12-15T07:55:32Z",
+  "updated_at": "2026-12-16T03:38:53Z",
   "seed_date": "2026-10-31T12:00:00Z",
   "feeds_updated": [
     "press",
@@ -8,6 +8,13 @@
     "testimony"
   ],
   "items": [
+    {
+      "category": "press",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "date": "2026-12-15T18:00:14Z",
+      "summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Indu"
+    },
     {
       "category": "press",
       "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
@@ -28,6 +35,13 @@
       "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-ocm-121426",
       "date": "2026-12-14T15:27:19Z",
       "summary": "Commissioner Mark T. Uyeda"
+    },
+    {
+      "category": "speeches",
+      "title": "Statement at the Open Commission Meeting on the Public Company Accounting Oversight Board 2027 Budget and Accounting Support Fee",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-ocm-121426",
+      "date": "2026-12-14T15:26:48Z",
+      "summary": "Kurt Hohl, Chief Accountant"
     },
     {
       "category": "speeches",
