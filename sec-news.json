@@ -1,6 +1,6 @@
 {
   "source": "U.S. Securities and Exchange Commission",
-  "updated_at": "2026-12-16T14:49:18Z",
+  "updated_at": "2026-12-16T22:35:23Z",
   "seed_date": "2026-10-31T12:00:00Z",
   "feeds_updated": [
     "press",
@@ -8,6 +8,20 @@
     "testimony"
   ],
   "items": [
+    {
+      "category": "speeches",
+      "title": "Statement on Onchain Lending Pools",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+      "date": "2026-12-16T20:53:42Z",
+      "summary": "Division of Corporation Finance"
+    },
+    {
+      "category": "press",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "date": "2026-12-16T14:30:24Z",
+      "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it a"
+    },
     {
       "category": "press",
       "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
