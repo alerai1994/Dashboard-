@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:25:21.412536+00:00",
+  "updatedAt": "2026-12-17T02:46:36.072394+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -98,7 +98,7 @@
     },
     "BBC Business": {
       "ok": true,
-      "items": 46
+      "items": 47
     },
     "BBC World": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 12
+      "items": 11
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 55
+      "items": 56
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,10 +135,196 @@
   },
   "items": [
     {
+      "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+      "date": "2026-12-17T02:29:31+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T02:23:09+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T01:51:07+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T01:42:43+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Young Africans hired to play video games for Chinese players",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T01:28:36+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T01:19:32+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "date": "2026-12-17T01:16:25+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T01:00:52+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T00:59:09+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-17T00:44:15+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T00:30:57+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Engineering nature China-style",
+      "url": "https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1",
+      "date": "2026-12-17T00:30:06+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T00:18:13+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+      "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
+      "date": "2026-12-17T00:14:01+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T00:10:30+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
+      "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
+      "date": "2026-12-17T00:10:07+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+      "date": "2026-12-17T00:08:28+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T00:07:29+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-16T23:54:23+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+      "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+      "date": "2026-12-16T23:36:22+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+      "date": "2026-12-16T23:30:06+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "date": "2026-12-16T23:18:03+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
+      "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+      "date": "2026-12-16T23:15:04+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
+      "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+      "date": "2026-12-16T22:42:16+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+      "date": "2026-12-16T22:41:31+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+      "date": "2026-12-16T22:37:16+00:00",
+      "source": "NY Times Technology"
+    },
+    {
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "date": "2026-12-16T22:35:09+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T22:31:12+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
+      "url": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+      "date": "2026-12-16T22:30:22+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "UN Security Council deadlocked over choice of next secretary-general",
+      "url": "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1",
+      "date": "2026-12-16T22:27:17+00:00",
+      "source": "Financial Times"
+    },
+    {
       "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
       "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-      "date": "2026-12-16T22:23:27+00:00",
+      "date": "2026-12-16T22:23:28+00:00",
       "source": "NY Times World"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-16T22:18:37+00:00",
+      "source": "Cointelegraph"
     },
     {
       "title": "This Blood Test Promises Early Cancer Detection. For Many Patients, It Sows Confusion",
@@ -177,22 +363,16 @@
       "source": "BBC World"
     },
     {
-      "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-      "date": "2026-12-16T21:50:23+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T21:48:51+00:00",
-      "source": "BBC Business"
-    },
-    {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
       "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-16T21:44:46+00:00",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T21:30:21+00:00",
+      "source": "BBC World"
     },
     {
       "title": "New BBC licence fee plan for every household set out by culture secretary",
@@ -205,12 +385,6 @@
       "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
       "date": "2026-12-16T21:27:10+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "date": "2026-12-16T21:23:32+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
@@ -303,12 +477,6 @@
       "source": "NY Times World"
     },
     {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T20:46:34+00:00",
-      "source": "BBC World"
-    },
-    {
       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
       "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
       "date": "2026-12-16T20:36:03+00:00",
@@ -337,12 +505,6 @@
       "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-16T20:20:56+00:00",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
-      "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-      "date": "2026-12-16T20:13:50+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
@@ -375,7 +537,7 @@
       "source": "NY Times World"
     },
     {
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T19:26:16+00:00",
       "source": "BBC World"
@@ -397,12 +559,6 @@
       "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
       "date": "2026-12-16T19:06:40+00:00",
       "source": "Financial Times"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T19:05:16+00:00",
-      "source": "BBC Business"
     },
     {
       "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
@@ -487,12 +643,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T17:45:34+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "date": "2026-12-16T17:32:12+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "Why a new shortcut still leaves Bitcoin private keys out of reach",
@@ -585,7 +735,7 @@
       "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
       "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
       "date": "2026-12-16T16:08:29+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times World"
     },
     {
       "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
@@ -660,12 +810,6 @@
       "source": "CryptoSlate"
     },
     {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T14:30:12+00:00",
-      "source": "BBC Business"
-    },
-    {
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T14:22:58+00:00",
@@ -730,12 +874,6 @@
       "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
       "date": "2026-12-16T13:50:30+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-16T13:44:09+00:00",
-      "source": "Cointelegraph"
     },
     {
       "title": "Meta launches changes for teens in US following $18bn settlement",
@@ -1078,12 +1216,6 @@
       "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
       "date": "2026-12-16T05:40:00+00:00",
       "source": "The Block"
-    },
-    {
-      "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
-      "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
-      "date": "2026-12-16T05:01:07+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "What should Europe do about China?",
@@ -1961,7 +2093,7 @@
       "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
       "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
       "date": "2026-12-15T11:03:14+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "Oklahoma town reels after police force quits following violent traffic stop",
