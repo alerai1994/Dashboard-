@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:46:36.072394+00:00",
+  "updatedAt": "2026-12-17T08:57:53.983271+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -63,7 +63,7 @@
     },
     "CoinDesk": {
       "ok": true,
-      "items": 25
+      "items": 15
     },
     "Cointelegraph": {
       "ok": true,
@@ -98,11 +98,11 @@
     },
     "BBC Business": {
       "ok": true,
-      "items": 47
+      "items": 46
     },
     "BBC World": {
       "ok": true,
-      "items": 28
+      "items": 33
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 11
+      "items": 10
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 56
+      "items": 57
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,16 +135,268 @@
   },
   "items": [
     {
-      "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T08:39:29+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T08:37:35+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down",
       "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-      "date": "2026-12-17T02:29:31+00:00",
+      "date": "2026-12-17T08:30:19+00:00",
       "source": "NY Times Business"
+    },
+    {
+      "title": "Poundland saved in last-minute rescue deal",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T08:26:10+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-17T08:17:35+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T08:13:32+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Charles Hoskinson wants Cardano executives to get rich by making ADA holders richer",
+      "url": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/",
+      "date": "2026-12-17T08:10:45+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Imperial Brands rejects £28.8bn bid from rivals",
+      "url": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
+      "date": "2026-12-17T08:09:28+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:58:48+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:52:54+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Philippine Vice President Sara Duterte Awaits Impeachment Verdict",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+      "date": "2026-12-17T07:29:10+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+      "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+      "date": "2026-12-17T07:16:27+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "What we know about Andy Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:10:05+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Trump vetoes bill to release more Epstein files",
+      "url": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+      "date": "2026-12-17T06:41:55+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "'Life saver' soft play centres close as costs rise",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:31:34+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:22:05+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Rising food prices deepen pressure on families",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:15:52+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "'The moment I realised I couldn't feed my family'",
+      "url": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:09:28+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Iran War Pushed Global Coal Use to a Record High",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "date": "2026-12-17T06:00:06+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-17T06:00:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "The Resurgence of Hamas",
+      "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+      "date": "2026-12-17T05:41:12+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "date": "2026-12-17T05:19:56+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-17T05:14:29+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T05:13:55+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "date": "2026-12-17T05:09:21+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+      "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+      "date": "2026-12-17T05:01:57+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+      "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+      "date": "2026-12-17T05:01:05+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+      "date": "2026-12-17T05:01:05+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Think the unthinkable and nationalise AI",
+      "url": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+      "date": "2026-12-17T05:00:17+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Gulf states seek their own paths out of Iran crosshairs",
+      "url": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
+      "date": "2026-12-17T05:00:17+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "The ghosts of corrections past",
+      "url": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+      "date": "2026-12-17T05:00:16+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+      "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+      "date": "2026-12-17T05:00:16+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Sergey Brin’s remaking of Google",
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+      "date": "2026-12-17T05:00:09+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T04:43:02+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "date": "2026-12-17T04:35:00+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+      "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+      "date": "2026-12-17T04:18:08+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T03:28:01+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "date": "2026-12-17T03:24:27+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+      "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+      "date": "2026-12-17T03:24:22+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+      "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+      "date": "2026-12-17T03:04:41+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "date": "2026-12-17T02:54:58+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Russia and Ukraine Swap Record Number of POWs",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "date": "2026-12-17T02:52:25+00:00",
+      "source": "NY Times World"
     },
     {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T02:23:09+00:00",
       "source": "BBC Business"
+    },
+    {
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T02:00:49+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Two catchy songs, one familiar tune and a $10m dispute",
@@ -175,12 +427,6 @@
       "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
       "date": "2026-12-17T01:16:25+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T01:00:52+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
@@ -249,12 +495,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Witnessing a Russia-Ukraine Prisoner Swap",
-      "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-      "date": "2026-12-16T23:36:22+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
       "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
       "date": "2026-12-16T23:30:06+00:00",
@@ -263,7 +503,7 @@
     {
       "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
       "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "date": "2026-12-16T23:18:03+00:00",
+      "date": "2026-12-16T23:18:04+00:00",
       "source": "NY Times World"
     },
     {
@@ -321,12 +561,6 @@
       "source": "NY Times World"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-16T22:18:37+00:00",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "This Blood Test Promises Early Cancer Detection. For Many Patients, It Sows Confusion",
       "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
       "date": "2026-12-16T22:16:58+00:00",
@@ -375,7 +609,7 @@
       "source": "BBC World"
     },
     {
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
       "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T21:27:42+00:00",
       "source": "BBC Business"
@@ -413,7 +647,7 @@
     {
       "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-      "date": "2026-12-16T21:15:50+00:00",
+      "date": "2026-12-16T21:15:51+00:00",
       "source": "NY Times World"
     },
     {
@@ -425,7 +659,7 @@
     {
       "title": "China Fends Off Another Push to Curb Its Cheap Exports",
       "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-      "date": "2026-12-16T21:13:51+00:00",
+      "date": "2026-12-16T21:13:52+00:00",
       "source": "NY Times Business"
     },
     {
@@ -449,7 +683,7 @@
     {
       "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
       "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
-      "date": "2026-12-16T20:57:22+00:00",
+      "date": "2026-12-16T20:57:23+00:00",
       "source": "NY Times Technology"
     },
     {
@@ -457,12 +691,6 @@
       "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
       "date": "2026-12-16T20:56:02+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "The Resurgence of Hamas",
-      "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-      "date": "2026-12-16T20:52:50+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
@@ -684,12 +912,6 @@
       "source": "NY Times Business"
     },
     {
-      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-      "date": "2026-12-16T16:54:35+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "Two arrested in fraud investigation at Evri",
       "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T16:53:13+00:00",
@@ -794,7 +1016,7 @@
     {
       "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "date": "2026-12-16T14:54:06+00:00",
+      "date": "2026-12-16T14:54:07+00:00",
       "source": "NY Times World"
     },
     {
@@ -838,12 +1060,6 @@
       "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "date": "2026-12-16T14:10:00+00:00",
       "source": "MIT Technology Review"
-    },
-    {
-      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-      "date": "2026-12-16T14:04:56+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Bitcoin's obituaries are back, and that's a good thing",
@@ -999,12 +1215,6 @@
       "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
       "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
       "date": "2026-12-16T12:14:46+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
-      "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
-      "date": "2026-12-16T12:13:27+00:00",
       "source": "NY Times World"
     },
     {
@@ -1452,12 +1662,6 @@
       "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
       "date": "2026-12-15T21:56:53+00:00",
       "source": "The Block"
-    },
-    {
-      "title": "Russia and Ukraine Swap Record Number of POWs",
-      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-      "date": "2026-12-15T21:50:06+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "WisdomTree secures SEC relief for tokenized ETF shares",
@@ -2466,12 +2670,6 @@
       "url": "https://cryptoslate.com/nears-buyback-wallet-is-growing-more-than-12-times-faster-than-its-network-burns/",
       "date": "2026-12-14T23:30:57+00:00",
       "source": "CryptoSlate"
-    },
-    {
-      "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-      "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-      "date": "2026-12-14T23:23:24+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
