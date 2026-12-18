@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T02:44:52.443654+00:00",
+  "updatedAt": "2026-12-18T08:55:14.548844+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
-      "items": 5
+      "items": 6
     },
     "Ethereum Foundation": {
       "ok": true,
@@ -98,11 +98,11 @@
     },
     "BBC Business": {
       "ok": true,
-      "items": 47
+      "items": 44
     },
     "BBC World": {
       "ok": true,
-      "items": 29
+      "items": 22
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 10
+      "items": 9
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 57
+      "items": 58
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,10 +135,214 @@
   },
   "items": [
     {
+      "title": "Grand Theft Auto VI release boosts UK retail sales",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T08:45:54+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "US tech stocks set to slide after one-day surge",
+      "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "date": "2026-12-18T08:27:29+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T08:22:27+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+      "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+      "date": "2026-12-18T08:15:18+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T08:12:12+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T08:07:32+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "date": "2026-12-18T07:52:10+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Japan Declares Its Deflationary Days Over",
+      "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+      "date": "2026-12-18T07:50:01+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T07:48:21+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "date": "2026-12-18T07:26:13+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-18T07:24:15+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T07:06:04+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T07:05:36+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "What to Know About the Air India Flight 171 Crash Investigation",
+      "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+      "date": "2026-12-18T06:48:20+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Half a Century of Punk",
+      "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
+      "date": "2026-12-18T06:43:41+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+      "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+      "date": "2026-12-18T06:16:22+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+      "date": "2026-12-18T06:12:39+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "'Judge me on the cost of living' says PM",
+      "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T06:00:23+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-18T06:00:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T05:44:39+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+      "date": "2026-12-18T05:40:00+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "date": "2026-12-18T05:30:56+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "date": "2026-12-18T05:01:12+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "France set to adopt budget after Lecornu proposes more generous pensions",
+      "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+      "date": "2026-12-18T05:00:31+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+      "url": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+      "date": "2026-12-18T05:00:23+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Young people’s mental health is improving — why?",
+      "url": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
+      "date": "2026-12-18T05:00:22+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+      "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1",
+      "date": "2026-12-18T05:00:22+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "FTAV’s big Xmas charts quiz",
+      "url": "https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1",
+      "date": "2026-12-18T05:00:13+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Anthropic debates whether AI chatbot might deserve rights",
+      "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
+      "date": "2026-12-18T05:00:04+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+      "date": "2026-12-18T04:44:13+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-18T04:43:46+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bank of Japan raises rates to 31-year high",
+      "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+      "date": "2026-12-18T04:19:52+00:00",
+      "source": "Financial Times"
+    },
+    {
       "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
       "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-      "date": "2026-12-18T02:41:37+00:00",
+      "date": "2026-12-18T03:32:43+00:00",
       "source": "NY Times Business"
+    },
+    {
+      "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+      "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+      "date": "2026-12-18T03:30:54+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T03:13:59+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
@@ -173,7 +377,7 @@
     {
       "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
       "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-      "date": "2026-12-18T02:06:53+00:00",
+      "date": "2026-12-18T02:06:54+00:00",
       "source": "NY Times World"
     },
     {
@@ -201,6 +405,12 @@
       "source": "Financial Times"
     },
     {
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T01:30:09+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
       "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
       "date": "2026-12-18T01:10:45+00:00",
@@ -213,10 +423,10 @@
       "source": "BBC World"
     },
     {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T00:32:48+00:00",
-      "source": "BBC World"
+      "source": "BBC Business"
     },
     {
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -243,10 +453,12 @@
       "source": "BBC Business"
     },
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T23:57:19+00:00",
-      "source": "BBC World"
+      "title": "A Recap of the First-Ever Injective Hacker House Injective Hacker House 2026 is officially a wrap. Co-hosted by Injective and HackQuest, the residency ran in Bangkok from December 1 to 10. A selected group of AI, RWA and Web3 founders moved in for ten days with one job. Build and ship on Injective.",
+      "url": "https://injective.com/blog/injective-2026-hacker-house-recap",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "Injective Official",
+      "project": "INJ",
+      "datePrecision": "day"
     },
     {
       "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
@@ -267,7 +479,7 @@
       "source": "Financial Times"
     },
     {
-      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+      "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
       "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
       "date": "2026-12-17T23:09:06+00:00",
       "source": "NY Times Business"
@@ -295,6 +507,12 @@
       "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
       "date": "2026-12-17T22:41:13+00:00",
       "source": "Decrypt"
+    },
+    {
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T22:41:04+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
@@ -330,12 +548,6 @@
       "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
       "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-17T22:02:28+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-17T21:59:21+00:00",
       "source": "Cointelegraph"
     },
     {
@@ -445,12 +657,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T20:47:12+00:00",
       "source": "BBC Business"
-    },
-    {
-      "title": "Half a Century of Punk",
-      "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
-      "date": "2026-12-17T20:44:59+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
@@ -907,7 +1113,7 @@
     {
       "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
       "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-      "date": "2026-12-17T15:03:19+00:00",
+      "date": "2026-12-17T15:03:20+00:00",
       "source": "NY Times World"
     },
     {
@@ -1460,7 +1666,7 @@
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T02:23:09+00:00",
-      "source": "BBC Business"
+      "source": "BBC Technology"
     },
     {
       "title": "Former Bachelor Australia star pleads guilty to strangling wife",
@@ -1629,7 +1835,7 @@
     {
       "title": "This Blood Test Promises Early Cancer Detection. For Many Patients, It Sows Confusion",
       "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
-      "date": "2026-12-16T22:16:58+00:00",
+      "date": "2026-12-16T22:16:59+00:00",
       "source": "NY Times Business"
     },
     {
@@ -2755,13 +2961,13 @@
     },
     {
       "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-15T21:00:00+00:00",
       "source": "BBC Technology"
     },
     {
       "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-15T21:00:00+00:00",
       "source": "BBC Technology"
     },
