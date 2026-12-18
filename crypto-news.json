@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:36:08.054346+00:00",
+  "updatedAt": "2026-12-18T02:44:52.443654+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 9
+      "items": 10
     },
     "Federal Reserve": {
       "ok": true,
@@ -135,10 +135,136 @@
   },
   "items": [
     {
+      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+      "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "date": "2026-12-18T02:41:37+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+      "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
+      "date": "2026-12-18T02:41:20+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T02:38:57+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "date": "2026-12-18T02:36:49+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+      "date": "2026-12-18T02:34:47+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T02:13:28+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+      "date": "2026-12-18T02:06:53+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T02:02:10+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-18T01:45:14+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+      "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+      "date": "2026-12-18T01:38:31+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+      "url": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+      "date": "2026-12-18T01:30:36+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+      "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+      "date": "2026-12-18T01:10:45+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T00:34:48+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T00:32:48+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-18T00:18:02+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T00:17:57+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T00:02:50+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T00:01:55+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T23:57:19+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
+      "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+      "date": "2026-12-17T23:50:43+00:00",
+      "source": "CryptoSlate"
+    },
+    {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T23:22:33+00:00",
       "source": "BBC Business"
+    },
+    {
+      "title": "Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly",
+      "url": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1",
+      "date": "2026-12-17T23:19:44+00:00",
+      "source": "Financial Times"
     },
     {
       "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
@@ -181,12 +307,6 @@
       "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
       "date": "2026-12-17T22:29:44+00:00",
       "source": "NY Times Technology"
-    },
-    {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T22:21:37+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
@@ -239,7 +359,7 @@
     {
       "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
       "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-      "date": "2026-12-17T21:42:03+00:00",
+      "date": "2026-12-17T21:42:04+00:00",
       "source": "NY Times World"
     },
     {
@@ -401,7 +521,7 @@
     {
       "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
       "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
-      "date": "2026-12-17T19:49:58+00:00",
+      "date": "2026-12-17T19:49:59+00:00",
       "source": "NY Times Technology"
     },
     {
@@ -437,7 +557,7 @@
     {
       "title": "European Central Bank Raises Rates for Third Time This Year",
       "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-      "date": "2026-12-17T19:06:37+00:00",
+      "date": "2026-12-17T19:06:38+00:00",
       "source": "NY Times Business"
     },
     {
@@ -445,12 +565,6 @@
       "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
       "date": "2026-12-17T19:00:10+00:00",
       "source": "CryptoSlate"
-    },
-    {
-      "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
-      "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
-      "date": "2026-12-17T18:57:49+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
@@ -475,12 +589,6 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
       "date": "2026-12-17T18:30:17+00:00",
       "source": "MIT Technology Review"
-    },
-    {
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T18:26:09+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
@@ -567,6 +675,12 @@
       "source": "Decrypt"
     },
     {
+      "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+      "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+      "date": "2026-12-17T17:05:57+00:00",
+      "source": "Financial Times"
+    },
+    {
       "title": "Witnessing a Russia-Ukraine Prisoner Swap",
       "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
       "date": "2026-12-17T17:02:13+00:00",
@@ -575,8 +689,14 @@
     {
       "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
       "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-      "date": "2026-12-17T17:01:46+00:00",
+      "date": "2026-12-17T17:01:47+00:00",
       "source": "NY Times World"
+    },
+    {
+      "title": "AI’s next frontier is the factory floor",
+      "url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+      "date": "2026-12-17T17:00:20+00:00",
+      "source": "Financial Times"
     },
     {
       "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
@@ -887,12 +1007,6 @@
       "source": "CryptoSlate"
     },
     {
-      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-      "date": "2026-12-17T13:18:10+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "What are the export controls at issue in Lutnick’s testimony?",
       "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
       "date": "2026-12-17T13:16:36+00:00",
@@ -1085,12 +1199,6 @@
       "source": "NY Times Business"
     },
     {
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "date": "2026-12-17T10:04:18+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
       "url": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
       "date": "2026-12-17T10:04:18+00:00",
@@ -1113,12 +1221,6 @@
       "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
       "date": "2026-12-17T09:56:37+00:00",
       "source": "The Block"
-    },
-    {
-      "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-      "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-      "date": "2026-12-17T09:45:06+00:00",
-      "source": "Financial Times"
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -2650,6 +2752,12 @@
       "url": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
       "date": "2026-12-15T21:00:50+00:00",
       "source": "Financial Times"
+    },
+    {
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15T21:00:00+00:00",
+      "source": "BBC Technology"
     },
     {
       "title": "Tech Life",
@@ -23332,12 +23440,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
       "date": "2026-11-18T19:00:00+00:00",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Europe plans to catch the next computer chip wave",
-      "url": "https://www.bbc.co.uk/news/articles/cqglwjd450k0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-18T00:00:24+00:00",
-      "source": "BBC Business"
     }
   ]
 }
