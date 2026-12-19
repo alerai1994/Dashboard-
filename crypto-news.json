@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:42:44.670072+00:00",
+  "updatedAt": "2026-12-19T14:45:23.242518+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -74,8 +74,9 @@
       "items": 20
     },
     "Decrypt": {
-      "ok": true,
-      "items": 37
+      "ok": false,
+      "items": 0,
+      "error": "TimeoutError"
     },
     "CryptoSlate": {
       "ok": true,
@@ -102,7 +103,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 22
+      "items": 24
     },
     "BBC Technology": {
       "ok": true,
@@ -122,11 +123,11 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 58
+      "items": 57
     },
     "NY Times Technology": {
       "ok": true,
-      "items": 39
+      "items": 37
     },
     "MIT Technology Review": {
       "ok": true,
@@ -134,6 +135,114 @@
     }
   },
   "items": [
+    {
+      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+      "date": "2026-12-19T14:25:15+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+      "date": "2026-12-19T14:20:43+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "date": "2026-12-19T14:13:35+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+      "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+      "date": "2026-12-19T14:00:00+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "date": "2026-12-19T13:26:14+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T13:01:23+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+      "date": "2026-12-19T13:00:05+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "date": "2026-12-19T13:00:00+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "date": "2026-12-19T12:39:00+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T12:37:58+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "China pulls first screenings of ‘Dune: Part Three’",
+      "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+      "date": "2026-12-19T11:39:02+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Short Story",
+      "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+      "date": "2026-12-19T11:23:10+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "The Canadian Books We Loved in 2026",
+      "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+      "date": "2026-12-19T11:00:08+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "date": "2026-12-19T11:00:00+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+      "date": "2026-12-19T10:02:02+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+      "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
+      "date": "2026-12-19T10:01:35+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
+      "url": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
+      "date": "2026-12-19T10:00:11+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T09:01:46+00:00",
+      "source": "BBC Business"
+    },
     {
       "title": "Why Evernorth needed 20 million more XRP just to stand still",
       "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
@@ -145,12 +254,6 @@
       "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
       "date": "2026-12-19T08:25:08+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-19T08:04:25+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
@@ -207,12 +310,6 @@
       "source": "NY Times World"
     },
     {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "date": "2026-12-19T05:01:06+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Santa Claude is coming to town. No more checking it twice",
       "url": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
       "date": "2026-12-19T05:00:41+00:00",
@@ -225,14 +322,14 @@
       "source": "Financial Times"
     },
     {
-      "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-      "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
+      "title": "Be a Buffett of ideas",
+      "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
       "date": "2026-12-19T05:00:30+00:00",
       "source": "Financial Times"
     },
     {
-      "title": "Be a Buffett of ideas",
-      "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+      "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+      "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
       "date": "2026-12-19T05:00:30+00:00",
       "source": "Financial Times"
     },
@@ -249,7 +346,7 @@
       "source": "BBC World"
     },
     {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-19T03:33:24+00:00",
       "source": "BBC World"
@@ -297,6 +394,12 @@
       "source": "NY Times World"
     },
     {
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T01:13:58+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Tech Now",
       "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-19T01:00:00+00:00",
@@ -327,7 +430,7 @@
       "source": "BBC World"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-19T00:12:39+00:00",
       "source": "BBC World"
@@ -369,28 +472,16 @@
       "source": "CryptoSlate"
     },
     {
-      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-      "date": "2026-12-18T23:30:31+00:00",
-      "source": "Financial Times"
-    },
-    {
       "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
       "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
       "date": "2026-12-18T23:02:44+00:00",
       "source": "NY Times World"
     },
     {
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T23:01:59+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-18T23:01:42+00:00",
-      "source": "BBC Business"
     },
     {
       "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
@@ -483,7 +574,7 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "How the cyber hackers stole Australian Christmas",
+      "title": "How cyber hackers stole Australia’s Christmas",
       "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
       "date": "2026-12-18T21:00:09+00:00",
       "source": "Financial Times"
@@ -1014,12 +1105,6 @@
       "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
       "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
       "date": "2026-12-18T10:27:39+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
-      "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-      "date": "2026-12-18T10:02:05+00:00",
       "source": "NY Times World"
     },
     {
@@ -1918,7 +2003,7 @@
       "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
       "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
       "date": "2026-12-17T16:08:49+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
@@ -24503,18 +24588,6 @@
       "title": "Some of the Gulf’s largest investors have put big bets on Anthropic.",
       "url": "https://www.nytimes.com/live/2026/11/19/technology/anthropic-ipo-ai/some-of-the-gulfs-largest-investors-have-put-big-bets-on-anthropic",
       "date": "2026-11-19T15:35:29+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "‘Did A.I. Break the Internet?’ and Other Things We’ve Worried About This Week",
-      "url": "https://www.nytimes.com/2026/11/19/podcasts/the-daily/tech-outages-internet.html",
-      "date": "2026-11-19T11:00:14+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "‘GTA Flu’ Has Schools and Jobs Bracing for Sick Days",
-      "url": "https://www.nytimes.com/2026/11/18/us/gta-6-sick-work-school.html",
-      "date": "2026-11-19T08:53:03+00:00",
       "source": "NY Times Technology"
     }
   ]
