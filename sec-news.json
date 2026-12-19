@@ -1,6 +1,6 @@
 {
   "source": "U.S. Securities and Exchange Commission",
-  "updated_at": "2026-12-18T21:03:00Z",
+  "updated_at": "2026-12-19T00:19:13Z",
   "seed_date": "2026-10-31T12:00:00Z",
   "feeds_updated": [
     "press",
@@ -8,6 +8,27 @@
     "testimony"
   ],
   "items": [
+    {
+      "category": "speeches",
+      "title": "Statement on Rescinding Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826",
+      "date": "2026-12-18T21:44:35Z",
+      "summary": "Paul S. Atkins, Chairman"
+    },
+    {
+      "category": "speeches",
+      "title": "Statement on the Amendments to Regulation NMS",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-regulation-nms-121826",
+      "date": "2026-12-18T21:31:54Z",
+      "summary": "Commissioner Mark T. Uyeda"
+    },
+    {
+      "category": "press",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "date": "2026-12-18T21:12:39Z",
+      "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains res"
+    },
     {
       "category": "press",
       "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
