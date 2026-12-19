@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:45:23.242518+00:00",
+  "updatedAt": "2026-12-19T18:56:02.251754+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -74,9 +74,8 @@
       "items": 20
     },
     "Decrypt": {
-      "ok": false,
-      "items": 0,
-      "error": "TimeoutError"
+      "ok": true,
+      "items": 37
     },
     "CryptoSlate": {
       "ok": true,
@@ -103,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 24
+      "items": 26
     },
     "BBC Technology": {
       "ok": true,
@@ -115,7 +114,7 @@
     },
     "Federal Reserve": {
       "ok": true,
-      "items": 15
+      "items": 14
     },
     "NY Times Business": {
       "ok": true,
@@ -135,6 +134,96 @@
     }
   },
   "items": [
+    {
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "date": "2026-12-19T18:39:05+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "date": "2026-12-19T18:32:21+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+      "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+      "date": "2026-12-19T18:30:43+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "date": "2026-12-19T18:17:53+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
+      "url": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
+      "date": "2026-12-19T17:30:06+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T17:22:40+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+      "date": "2026-12-19T16:53:49+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T15:59:59+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
+      "url": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
+      "date": "2026-12-19T15:53:29+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "date": "2026-12-19T15:37:06+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "date": "2026-12-19T15:23:08+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "date": "2026-12-19T15:01:03+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "date": "2026-12-19T15:00:00+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
+      "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
+      "date": "2026-12-19T14:53:26+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+      "date": "2026-12-19T14:45:52+00:00",
+      "source": "NY Times Business"
+    },
     {
       "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
       "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
@@ -160,12 +249,6 @@
       "source": "Financial Times"
     },
     {
-      "title": "Holiday Catalogs Don’t Have Prices. Why?",
-      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-      "date": "2026-12-19T13:26:14+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-19T13:01:23+00:00",
@@ -184,7 +267,7 @@
       "source": "CoinDesk"
     },
     {
-      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
       "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "date": "2026-12-19T12:39:00+00:00",
       "source": "CoinDesk"
@@ -250,12 +333,6 @@
       "source": "CryptoSlate"
     },
     {
-      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-      "date": "2026-12-19T08:25:08+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
       "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
       "date": "2026-12-19T07:46:10+00:00",
@@ -302,12 +379,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-19T05:13:33+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-      "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-      "date": "2026-12-19T05:01:13+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Santa Claude is coming to town. No more checking it twice",
@@ -450,7 +521,7 @@
     {
       "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
       "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "date": "2026-12-18T23:48:00+00:00",
+      "date": "2026-12-18T23:48:01+00:00",
       "source": "NY Times Business"
     },
     {
@@ -724,12 +795,6 @@
       "source": "Financial Times"
     },
     {
-      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-      "date": "2026-12-18T18:13:57+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "007 will return - James Bond game sequel revealed to be in the works",
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T18:08:57+00:00",
@@ -756,7 +821,7 @@
     {
       "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
       "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-      "date": "2026-12-18T17:42:21+00:00",
+      "date": "2026-12-18T17:42:22+00:00",
       "source": "NY Times Business"
     },
     {
@@ -2248,16 +2313,16 @@
       "source": "BBC Technology"
     },
     {
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "date": "2026-12-17T13:00:00+00:00",
-      "source": "CoinDesk"
-    },
-    {
       "title": "Tokenized stocks find an unlikely growth engine in memecoins",
       "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-17T13:00:00+00:00",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "date": "2026-12-17T13:00:00+00:00",
+      "source": "CoinDesk"
     },
     {
       "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
@@ -3081,7 +3146,7 @@
       "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
       "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
       "date": "2026-12-16T18:34:08+00:00",
-      "source": "NY Times World"
+      "source": "NY Times Technology"
     },
     {
       "title": "Anthropic’s AI agents could match March’s work volume in 3.8 hours by October",
@@ -24558,36 +24623,6 @@
       "title": "What are Anthropic’s financials?",
       "url": "https://www.nytimes.com/live/2026/11/19/technology/anthropic-ipo-ai/what-are-anthropics-financials",
       "date": "2026-11-19T19:30:04+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Anthropic’s unusual corporate structure mandates it balance safety and profit.",
-      "url": "https://www.nytimes.com/live/2026/11/19/technology/anthropic-ipo-ai/anthropics-unusual-corporate-structure-mandates-it-balance-safety-and-profit",
-      "date": "2026-11-19T18:53:18+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Tech Outages May Become Routine. Experts Say Don’t Panic, but Prepare.",
-      "url": "https://www.nytimes.com/2026/11/18/technology/tech-outages-emergency-prep.html",
-      "date": "2026-11-19T16:49:41+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Anthropic’s Trillion-Dollar Debut Is Watershed Moment for A.I.’s Risks and Rewards",
-      "url": "https://www.nytimes.com/2026/11/19/business/anthropic-ipo-washington.html",
-      "date": "2026-11-19T16:39:37+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "date": "2026-11-19T16:00:00+00:00",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Some of the Gulf’s largest investors have put big bets on Anthropic.",
-      "url": "https://www.nytimes.com/live/2026/11/19/technology/anthropic-ipo-ai/some-of-the-gulfs-largest-investors-have-put-big-bets-on-anthropic",
-      "date": "2026-11-19T15:35:29+00:00",
       "source": "NY Times Technology"
     }
   ]
