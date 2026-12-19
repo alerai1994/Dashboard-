@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:56:02.251754+00:00",
+  "updatedAt": "2026-12-19T22:02:59.044070+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Solana Agave releases": {
       "ok": true,
-      "items": 8
+      "items": 7
     },
     "Chainlink Blog": {
       "ok": false,
@@ -44,7 +44,7 @@
     "Electric Coin Company": {
       "ok": false,
       "items": 0,
-      "error": "ParseError"
+      "error": "HTTPError"
     },
     "dYdX Blog": {
       "ok": false,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 26
+      "items": 22
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 9
+      "items": 8
     },
     "Federal Reserve": {
       "ok": true,
@@ -135,10 +135,70 @@
   },
   "items": [
     {
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "date": "2026-12-19T21:47:34+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+      "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+      "date": "2026-12-19T21:40:28+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "date": "2026-12-19T21:38:35+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T20:38:17+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+      "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+      "date": "2026-12-19T20:30:04+00:00",
+      "source": "CryptoSlate"
+    },
+    {
       "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "date": "2026-12-19T18:39:05+00:00",
+      "date": "2026-12-19T20:04:12+00:00",
       "source": "NY Times World"
+    },
+    {
+      "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
+      "url": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+      "date": "2026-12-19T19:30:12+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "date": "2026-12-19T19:21:33+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "date": "2026-12-19T19:20:42+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T19:12:38+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T19:07:20+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
@@ -195,12 +255,6 @@
       "source": "NY Times World"
     },
     {
-      "title": "Holiday Catalogs Don’t Have Prices. Why?",
-      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-      "date": "2026-12-19T15:23:08+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
       "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
       "date": "2026-12-19T15:01:03+00:00",
@@ -234,12 +288,6 @@
       "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
       "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
       "date": "2026-12-19T14:20:43+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "date": "2026-12-19T14:13:35+00:00",
       "source": "NY Times World"
     },
     {
@@ -817,12 +865,6 @@
       "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
       "date": "2026-12-18T17:52:03+00:00",
       "source": "Decrypt"
-    },
-    {
-      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-      "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-      "date": "2026-12-18T17:42:22+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
@@ -24602,27 +24644,6 @@
       "title": "Why Is the Stock Market Down After Anthropic’s Successful IPO?",
       "url": "https://www.nytimes.com/2026/11/19/technology/anthropic-ipo-stock-market.html",
       "date": "2026-11-19T22:17:42+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "What You Should Know About Downdetector Before the Next Big Tech Outage",
-      "url": "https://www.nytimes.com/2026/11/19/technology/downdetector-tech-outages-microsoft-chase-apple.html",
-      "date": "2026-11-19T21:39:12+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Solana Agave releases: Release v5.0.0-alpha.1",
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1",
-      "date": "2026-11-19T21:29:46+00:00",
-      "source": "Solana Agave releases",
-      "project": "SOL",
-      "official": true,
-      "kind": "software-release"
-    },
-    {
-      "title": "What are Anthropic’s financials?",
-      "url": "https://www.nytimes.com/live/2026/11/19/technology/anthropic-ipo-ai/what-are-anthropics-financials",
-      "date": "2026-11-19T19:30:04+00:00",
       "source": "NY Times Technology"
     }
   ]
