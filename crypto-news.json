@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:12:32.127375+00:00",
+  "updatedAt": "2026-12-20T12:41:24.787654+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "Bitcoin Core releases": {
       "ok": true,
-      "items": 5
+      "items": 3
     },
     "Solana Agave releases": {
       "ok": true,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 23
+      "items": 24
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 8
+      "items": 9
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 56
+      "items": 58
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,16 +135,166 @@
   },
   "items": [
     {
+      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "date": "2026-12-20T12:26:37+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-20T12:15:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+      "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+      "date": "2026-12-20T12:13:03+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
+      "url": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
+      "date": "2026-12-20T12:12:31+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+      "date": "2026-12-20T12:10:36+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "The economics of Manchester United’s decline",
+      "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+      "date": "2026-12-20T12:00:01+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-20T11:53:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "date": "2026-12-20T11:34:16+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Jordan executes three men over deadly church shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T11:32:25+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T11:14:22+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+      "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+      "date": "2026-12-20T11:12:09+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+      "date": "2026-12-20T11:00:01+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "date": "2026-12-20T10:05:08+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Do My Colleagues Want to Ruin My Health?",
+      "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+      "date": "2026-12-20T10:01:43+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "date": "2026-12-20T10:00:38+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "date": "2026-12-20T10:00:16+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T09:37:08+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-20T09:05:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "date": "2026-12-20T08:53:31+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Dozens injured in Israel as anti-government protests turn violent",
+      "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+      "date": "2026-12-20T08:41:59+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+      "url": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+      "date": "2026-12-20T08:30:31+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-20T07:43:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "BBQ was used to heat home, fire service says",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T07:40:58+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "AI cut the cost of converting a batch of images from $6.23 to 34 cents",
+      "url": "https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/",
+      "date": "2026-12-20T07:30:16+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "The food banks relieving Christmas anxiety",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T06:47:12+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Kraken plans 24/7 trading for private stock tokens. What if nobody bids?",
+      "url": "https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/",
+      "date": "2026-12-20T06:30:00+00:00",
+      "source": "CryptoSlate"
+    },
+    {
       "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
       "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
       "date": "2026-12-20T06:00:07+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "Dozens injured as Israel anti-government protests turn violent",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T05:48:41+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short",
@@ -165,14 +315,14 @@
       "source": "NY Times World"
     },
     {
-      "title": "Gratitude doesn’t have to be a platitude",
-      "url": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+      "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+      "url": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
       "date": "2026-12-20T05:00:11+00:00",
       "source": "Financial Times"
     },
     {
-      "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
-      "url": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+      "title": "Gratitude doesn’t have to be a platitude",
+      "url": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
       "date": "2026-12-20T05:00:11+00:00",
       "source": "Financial Times"
     },
@@ -180,6 +330,12 @@
       "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
       "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
       "date": "2026-12-20T05:00:11+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Europe warned of threat to tax revenues from AI revolution",
+      "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+      "date": "2026-12-20T05:00:02+00:00",
       "source": "Financial Times"
     },
     {
@@ -191,6 +347,12 @@
     {
       "title": "Year in a word: P(doom)",
       "url": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+      "date": "2026-12-20T05:00:02+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+      "url": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
       "date": "2026-12-20T05:00:02+00:00",
       "source": "Financial Times"
     },
@@ -219,12 +381,6 @@
       "source": "NY Times World"
     },
     {
-      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "date": "2026-12-20T00:59:35+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "This family share a home with young offenders - and say it's tougher than regular prison",
       "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-20T00:49:44+00:00",
@@ -234,7 +390,7 @@
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-20T00:40:33+00:00",
-      "source": "BBC Technology"
+      "source": "BBC Business"
     },
     {
       "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
@@ -491,7 +647,7 @@
     {
       "title": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
       "url": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
-      "date": "2026-12-19T10:00:11+00:00",
+      "date": "2026-12-19T10:00:12+00:00",
       "source": "NY Times Business"
     },
     {
@@ -762,12 +918,6 @@
       "title": "Binance restricts KuCoin transactions following EU sanctions",
       "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-18T22:05:48+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-18T21:58:56+00:00",
       "source": "Cointelegraph"
     },
     {
@@ -2784,7 +2934,7 @@
       "title": "Iran War Pushed Global Coal Use to a Record High",
       "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
       "date": "2026-12-17T06:00:06+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times World"
     },
     {
       "title": "The Resurgence of Hamas",
@@ -4196,6 +4346,12 @@
       "url": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
       "date": "2026-12-15T21:00:50+00:00",
       "source": "Financial Times"
+    },
+    {
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15T21:00:00+00:00",
+      "source": "BBC Technology"
     },
     {
       "title": "Tech Life",
@@ -17439,12 +17595,6 @@
       "source": "BBC Technology"
     },
     {
-      "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T20:30:00+00:00",
-      "source": "BBC Technology"
-    },
-    {
       "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
       "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
       "date": "2026-12-01T20:28:30+00:00",
@@ -24723,36 +24873,6 @@
       "url": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
       "date": "2026-11-20T13:10:00+00:00",
       "source": "MIT Technology Review"
-    },
-    {
-      "title": "Bitcoin Core releases: Bitcoin Core 30.5",
-      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
-      "date": "2026-11-20T11:30:35+00:00",
-      "source": "Bitcoin Core releases",
-      "project": "BTC",
-      "official": true,
-      "kind": "software-release"
-    },
-    {
-      "title": "Bitcoin Core releases: Bitcoin Core 31.3",
-      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
-      "date": "2026-11-20T11:29:43+00:00",
-      "source": "Bitcoin Core releases",
-      "project": "BTC",
-      "official": true,
-      "kind": "software-release"
-    },
-    {
-      "title": "The Internet Broke Our Taste. Will A.I. Destroy It for Good?",
-      "url": "https://www.nytimes.com/2026/11/20/magazine/ai-slop-taste-aesthetic-silicon-valley.html",
-      "date": "2026-11-20T10:00:38+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Should AI be judging our credit worthiness?",
-      "url": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-20T07:32:19+00:00",
-      "source": "BBC Business"
     }
   ]
 }
