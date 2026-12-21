@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:58:35.394423+00:00",
+  "updatedAt": "2026-12-21T05:24:55.320376+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 10
+      "items": 9
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,11 +122,11 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 57
+      "items": 58
     },
     "NY Times Technology": {
       "ok": true,
-      "items": 36
+      "items": 35
     },
     "MIT Technology Review": {
       "ok": true,
@@ -134,6 +134,156 @@
     }
   },
   "items": [
+    {
+      "title": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "date": "2026-12-21T05:16:41+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+      "date": "2026-12-21T05:01:15+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+      "date": "2026-12-21T05:01:09+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+      "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+      "date": "2026-12-21T05:01:06+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Act now to avoid an AI sudden stop to the economy",
+      "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+      "date": "2026-12-21T05:00:13+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "EU to review free trade agreements to root out hidden barriers",
+      "url": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
+      "date": "2026-12-21T05:00:13+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+      "url": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+      "date": "2026-12-21T05:00:04+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+      "date": "2026-12-21T05:00:04+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "The new age of every nation for itself",
+      "url": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
+      "date": "2026-12-21T05:00:03+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T04:56:57+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-21T03:52:03+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
+      "url": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
+      "date": "2026-12-21T03:31:09+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T03:20:39+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "date": "2026-12-21T02:50:08+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T02:48:47+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "date": "2026-12-21T02:46:13+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T02:10:32+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T02:09:25+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-21T01:32:03+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T00:43:14+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Has Australia’s economic luck finally run out?",
+      "url": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+      "date": "2026-12-21T00:40:10+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T00:28:22+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T00:27:51+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "date": "2026-12-21T00:22:02+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T00:12:22+00:00",
+      "source": "BBC World"
+    },
     {
       "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
       "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
@@ -165,6 +315,12 @@
       "source": "The Block"
     },
     {
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T21:06:14+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
       "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
       "date": "2026-12-20T20:59:44+00:00",
@@ -173,7 +329,7 @@
     {
       "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
       "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-      "date": "2026-12-20T20:34:37+00:00",
+      "date": "2026-12-20T20:34:38+00:00",
       "source": "NY Times Business"
     },
     {
@@ -193,6 +349,12 @@
       "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
       "date": "2026-12-20T20:18:46+00:00",
       "source": "CryptoSlate"
+    },
+    {
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T20:05:13+00:00",
+      "source": "BBC Business"
     },
     {
       "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
@@ -237,6 +399,12 @@
       "source": "Financial Times"
     },
     {
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T18:20:30+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "When can France’s tax rules block a Bitcoin withdrawal?",
       "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
       "date": "2026-12-20T18:18:22+00:00",
@@ -249,22 +417,16 @@
       "source": "The Block"
     },
     {
-      "title": "China’s AI industry is in a dark mood",
-      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
-      "date": "2026-12-20T18:00:01+00:00",
-      "source": "Financial Times"
-    },
-    {
       "title": "Record numbers of people fly home for Christmas",
       "url": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
       "date": "2026-12-20T18:00:01+00:00",
       "source": "Financial Times"
     },
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T17:57:08+00:00",
-      "source": "BBC World"
+      "title": "China’s AI industry is in a dark mood",
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+      "date": "2026-12-20T18:00:01+00:00",
+      "source": "Financial Times"
     },
     {
       "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
@@ -295,12 +457,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-20T17:12:28+00:00",
       "source": "BBC World"
-    },
-    {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-      "date": "2026-12-20T16:54:43+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
@@ -827,7 +983,7 @@
     {
       "title": "Short Story",
       "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-      "date": "2026-12-19T11:23:10+00:00",
+      "date": "2026-12-19T11:23:11+00:00",
       "source": "NY Times World"
     },
     {
@@ -1105,12 +1261,6 @@
       "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
       "date": "2026-12-18T22:25:29+00:00",
       "source": "Financial Times"
-    },
-    {
-      "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-      "date": "2026-12-18T22:19:43+00:00",
-      "source": "NY Times Business"
     },
     {
       "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -1445,7 +1595,7 @@
     {
       "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
       "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-      "date": "2026-12-18T15:35:06+00:00",
+      "date": "2026-12-18T15:35:07+00:00",
       "source": "NY Times Business"
     },
     {
@@ -3222,7 +3372,7 @@
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T03:28:01+00:00",
-      "source": "BBC Business"
+      "source": "BBC Technology"
     },
     {
       "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
@@ -4547,13 +4697,13 @@
     },
     {
       "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_news_internet?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-15T21:00:00+00:00",
       "source": "BBC Technology"
     },
     {
       "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_news_internet?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-15T21:00:00+00:00",
       "source": "BBC Technology"
     },
@@ -25017,18 +25167,6 @@
       "url": "https://www.nytimes.com/2026/11/21/science/outages-tech-history.html",
       "date": "2026-11-21T10:02:10+00:00",
       "source": "NY Times Technology"
-    },
-    {
-      "title": "Alice Huang, Accused of Spying on Nvidia’s CEO, Is Linked to Firms With Ties to China’s Military",
-      "url": "https://www.nytimes.com/2026/11/20/us/politics/nvidia-alice-huang-chips-china.html",
-      "date": "2026-11-21T05:13:03+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "Tech Now",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-21T01:00:00+00:00",
-      "source": "BBC Technology"
     }
   ]
 }
