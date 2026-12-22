@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:50:04.011261+00:00",
+  "updatedAt": "2026-12-22T02:58:32.956471+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 35
+      "items": 37
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 9
+      "items": 10
     },
     "Federal Reserve": {
       "ok": true,
@@ -126,7 +126,7 @@
     },
     "NY Times Technology": {
       "ok": true,
-      "items": 33
+      "items": 32
     },
     "MIT Technology Review": {
       "ok": true,
@@ -135,28 +135,172 @@
   },
   "items": [
     {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T02:55:57+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+      "url": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
+      "date": "2026-12-22T02:30:14+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+      "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+      "date": "2026-12-22T02:28:12+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+      "date": "2026-12-22T02:27:12+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+      "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
+      "date": "2026-12-22T01:40:53+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T01:35:15+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "India looks to increase foreign ownership in public sector banks",
+      "url": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
+      "date": "2026-12-22T01:30:03+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Two crypto bridge attacks cost nearly $10 million in two days",
+      "url": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days/",
+      "date": "2026-12-22T01:10:10+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+      "date": "2026-12-22T00:55:47+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+      "date": "2026-12-22T00:55:14+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-22T00:25:54+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T00:01:13+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-21T23:56:36+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "How $200 million in tokenized subprime auto loans came to back AA-rated bonds",
+      "url": "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/",
+      "date": "2026-12-21T23:50:14+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
+      "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+      "date": "2026-12-21T23:49:53+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-21T23:08:15+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T23:06:49+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T23:02:47+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+      "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+      "date": "2026-12-21T22:51:03+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T22:46:57+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T22:44:35+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
+      "url": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/",
+      "date": "2026-12-21T22:40:55+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "UN to appoint its first interim leader in more than 60 years",
+      "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
+      "date": "2026-12-21T22:26:16+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+      "date": "2026-12-21T22:25:39+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-21T22:20:25+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+      "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+      "date": "2026-12-21T21:59:01+00:00",
+      "source": "Financial Times"
+    },
+    {
       "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
       "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
       "date": "2026-12-21T21:46:39+00:00",
       "source": "The Block"
     },
     {
-      "title": "US Congress passes export control legislation in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T21:43:20+00:00",
-      "source": "BBC Business"
-    },
-    {
       "title": "US Congress passes bill to ban prediction market bets on war, death",
       "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-21T21:40:33+00:00",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-      "date": "2026-12-21T21:40:20+00:00",
-      "source": "Financial Times"
     },
     {
       "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
@@ -195,12 +339,6 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-      "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-      "date": "2026-12-21T20:59:09+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
       "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
       "date": "2026-12-21T20:52:58+00:00",
@@ -213,7 +351,7 @@
       "source": "BBC Business"
     },
     {
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
       "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-21T20:38:35+00:00",
       "source": "Cointelegraph"
@@ -315,12 +453,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
-      "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-      "date": "2026-12-21T18:23:44+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "A.I. Is Slowing the Hiring of Young Workers",
       "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
       "date": "2026-12-21T18:19:04+00:00",
@@ -349,6 +481,12 @@
       "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
       "date": "2026-12-21T17:47:53+00:00",
       "source": "NY Times World"
+    },
+    {
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-21T17:42:56+00:00",
+      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
@@ -399,12 +537,6 @@
       "source": "NY Times Business"
     },
     {
-      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-      "date": "2026-12-21T16:37:18+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
       "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
       "date": "2026-12-21T16:30:54+00:00",
@@ -438,7 +570,7 @@
       "title": "China vows measures against US laws to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-21T15:54:41+00:00",
-      "source": "BBC World"
+      "source": "BBC Technology"
     },
     {
       "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
@@ -468,12 +600,6 @@
       "kind": "software-release"
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T14:53:39+00:00",
-      "source": "BBC Business"
-    },
-    {
       "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
       "url": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/",
       "date": "2026-12-21T14:40:40+00:00",
@@ -496,12 +622,6 @@
       "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
       "date": "2026-12-21T14:26:26+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-21T14:08:40+00:00",
-      "source": "Cointelegraph"
     },
     {
       "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
@@ -666,6 +786,12 @@
       "source": "CryptoSlate"
     },
     {
+      "title": "Year in a word: Cockroaches",
+      "url": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
+      "date": "2026-12-21T11:23:48+00:00",
+      "source": "Financial Times"
+    },
+    {
       "title": "South East Water shareholders exploring possible sale",
       "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-21T10:50:14+00:00",
@@ -770,7 +896,7 @@
     {
       "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
       "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
-      "date": "2026-12-21T10:00:21+00:00",
+      "date": "2026-12-21T10:00:22+00:00",
       "source": "NY Times World"
     },
     {
@@ -784,12 +910,6 @@
       "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
       "date": "2026-12-21T09:50:01+00:00",
       "source": "Decrypt"
-    },
-    {
-      "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
-      "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-      "date": "2026-12-21T09:46:25+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
@@ -1038,6 +1158,14 @@
       "source": "BBC World"
     },
     {
+      "title": "Neuberger Securitize High Income Tokenized Fund (HINC), From $616 Billion Asset Manager Neuberger, Launches on Injective The Neuberger Securitize High Income Tokenized Fund gives eligible investors onchain exposure to an actively managed high-income fixed income strategy, and it can be made available to applications on Injective as collateral for o",
+      "url": "https://injective.com/blog/hinc-fund-by-neuberger-securitize-now-live-on-injective",
+      "date": "2026-12-21T00:00:00+00:00",
+      "source": "Injective Official",
+      "project": "INJ",
+      "datePrecision": "day"
+    },
+    {
       "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
       "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
       "date": "2026-12-20T23:39:25+00:00",
@@ -1258,12 +1386,6 @@
       "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
       "date": "2026-12-20T14:53:50+00:00",
       "source": "The Block"
-    },
-    {
-      "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
-      "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-      "date": "2026-12-20T14:15:27+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
@@ -25490,20 +25612,20 @@
       "source": "BBC Business"
     },
     {
-      "title": "INJ Is Live on Base INJ is officially live on Base with Aero hosting day one liquidity and True Markets, Bitget Wallet, Maestro, 1inch, KyberSwap, Arcadia, and o1.exchange joining as launch partners.",
-      "url": "https://injective.com/blog/inj-on-base",
-      "date": "2026-11-24T00:00:00+00:00",
-      "source": "Injective Official",
-      "project": "INJ",
-      "datePrecision": "day"
-    },
-    {
       "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
       "url": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
       "date": "2026-11-24T00:00:00+00:00",
       "source": "Ethereum Foundation",
       "project": "ETH",
       "official": true
+    },
+    {
+      "title": "INJ Is Live on Base INJ is officially live on Base with Aero hosting day one liquidity and True Markets, Bitget Wallet, Maestro, 1inch, KyberSwap, Arcadia, and o1.exchange joining as launch partners.",
+      "url": "https://injective.com/blog/inj-on-base",
+      "date": "2026-11-24T00:00:00+00:00",
+      "source": "Injective Official",
+      "project": "INJ",
+      "datePrecision": "day"
     },
     {
       "title": "Trump Is Said to Have Pushed to Reinstate Nvidia CEO Jensen Huang",
