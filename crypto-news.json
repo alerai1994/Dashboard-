@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:54:04.707577+00:00",
+  "updatedAt": "2026-12-23T09:50:52.359428+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Solana Agave releases": {
       "ok": true,
-      "items": 8
+      "items": 9
     },
     "Chainlink Blog": {
       "ok": false,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 30
+      "items": 36
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 10
+      "items": 7
     },
     "Federal Reserve": {
       "ok": true,
@@ -135,6 +135,168 @@
   },
   "items": [
     {
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-23T09:38:14+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T09:23:59+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-23T09:00:17+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
+      "url": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
+      "date": "2026-12-23T08:55:04+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T08:04:26+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T08:03:46+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+      "date": "2026-12-23T07:31:47+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "A.I. vs. a Killer Disease",
+      "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+      "date": "2026-12-23T06:44:23+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "date": "2026-12-23T06:43:02+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T06:15:28+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Cost of living squeeze hitting foodbank donations",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T06:09:08+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "date": "2026-12-23T06:02:31+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+      "date": "2026-12-23T06:00:00+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-23T05:57:22+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "date": "2026-12-23T05:21:39+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+      "date": "2026-12-23T05:01:07+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+      "date": "2026-12-23T05:00:22+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html",
+      "date": "2026-12-23T05:00:21+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "The stock market winners and losers of 2026",
+      "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+      "date": "2026-12-23T05:00:13+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Rheinmetall boss loses €4mn betting on his own company",
+      "url": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
+      "date": "2026-12-23T05:00:04+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+      "date": "2026-12-23T05:00:03+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+      "url": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
+      "date": "2026-12-23T04:40:45+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-23T04:07:23+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Solana Agave releases: Release v4.5.2",
+      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2",
+      "date": "2026-12-23T03:43:41+00:00",
+      "source": "Solana Agave releases",
+      "project": "SOL",
+      "official": true,
+      "kind": "software-release"
+    },
+    {
+      "title": "Solana Agave releases: Release v5.0.0-beta.0",
+      "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0",
+      "date": "2026-12-23T03:20:56+00:00",
+      "source": "Solana Agave releases",
+      "project": "SOL",
+      "official": true,
+      "kind": "software-release"
+    },
+    {
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T03:03:02+00:00",
+      "source": "BBC Business"
+    },
+    {
       "title": "Clint Eastwood, actor and director, 1930-2026",
       "url": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
       "date": "2026-12-23T02:33:55+00:00",
@@ -151,6 +313,12 @@
       "url": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
       "date": "2026-12-23T02:30:51+00:00",
       "source": "CryptoSlate"
+    },
+    {
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T01:18:57+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
@@ -189,6 +357,24 @@
       "source": "Financial Times"
     },
     {
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T00:36:26+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T00:24:28+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T00:23:56+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Why TV prices are beating inflation",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T00:01:37+00:00",
@@ -207,21 +393,21 @@
       "source": "NY Times World"
     },
     {
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T23:17:10+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
       "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
       "date": "2026-12-22T23:14:06+00:00",
       "source": "NY Times Business"
     },
     {
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-22T23:02:28+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-22T22:41:22+00:00",
       "source": "Cointelegraph"
     },
     {
@@ -295,12 +481,6 @@
       "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
       "date": "2026-12-22T20:57:35+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "A.I. vs. a Killer Disease",
-      "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
-      "date": "2026-12-22T20:41:41+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "What to Know About the Anti-Government Protests in Israel",
@@ -444,7 +624,7 @@
       "source": "BBC World"
     },
     {
-      "title": "The good, the bad and the ugly in 2026",
+      "title": "2026 was a year of extremes",
       "url": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
       "date": "2026-12-22T18:04:47+00:00",
       "source": "Financial Times"
@@ -988,15 +1168,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-22T07:28:17+00:00",
       "source": "BBC Business"
-    },
-    {
-      "title": "Solana Agave releases: Release v4.5.2",
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2",
-      "date": "2026-12-22T07:12:27+00:00",
-      "source": "Solana Agave releases",
-      "project": "SOL",
-      "official": true,
-      "kind": "software-release"
     },
     {
       "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
@@ -26867,18 +27038,6 @@
       "url": "https://www.nytimes.com/2026/11/23/travel/5-mountain-hotels-winter.html",
       "date": "2026-11-23T10:00:42+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Behind China’s A.I. Anxieties, Fear of a Nuclear Checkmate",
-      "url": "https://www.nytimes.com/2026/11/23/world/asia/china-us-nuclear-ai.html",
-      "date": "2026-11-23T05:49:04+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "A Landmark Genocide Ruling",
-      "url": "https://www.nytimes.com/2026/11/22/world/genocide-myanmar-un-climate-talks.html",
-      "date": "2026-11-23T05:40:36+00:00",
-      "source": "NY Times World"
     }
   ]
 }
