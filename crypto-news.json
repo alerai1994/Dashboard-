@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:09:00.220004+00:00",
+  "updatedAt": "2026-12-26T22:53:08.770272+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Solana Agave releases": {
       "ok": true,
-      "items": 9
+      "items": 7
     },
     "Chainlink Blog": {
       "ok": false,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 29
+      "items": 30
     },
     "BBC Technology": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 53
+      "items": 52
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,27 +135,75 @@
   },
   "items": [
     {
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "date": "2026-12-26T22:42:03+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "date": "2026-12-26T22:27:05+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "date": "2026-12-26T22:26:50+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T21:38:10+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+      "date": "2026-12-26T21:23:08+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T20:45:16+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "date": "2026-12-26T20:45:09+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T20:33:37+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "date": "2026-12-26T20:18:06+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "date": "2026-12-26T19:09:56+00:00",
+      "source": "The Block"
+    },
+    {
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-26T19:03:59+00:00",
       "source": "BBC World"
     },
     {
-      "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "date": "2026-12-26T18:51:35+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
       "date": "2026-12-26T18:51:15+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Rubio, the Top Diplomat, Embraces Imperial Power Over Talk",
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "date": "2026-12-26T18:50:34+00:00",
       "source": "NY Times World"
     },
     {
@@ -168,12 +216,6 @@
       "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-26T18:27:47+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T18:18:43+00:00",
       "source": "BBC World"
     },
     {
@@ -396,12 +438,6 @@
       "title": "Best of 2026, Canada Edition",
       "url": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
       "date": "2026-12-26T11:00:09+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-      "date": "2026-12-26T10:54:18+00:00",
       "source": "NY Times World"
     },
     {
@@ -25755,156 +25791,6 @@
       "title": "My dad's watch stopped the moment he died - I found it in the ashes of Hong Kong tower fire",
       "url": "https://www.bbc.co.uk/news/videos/c6evr2y40v0jo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-26T23:03:16+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
-      "url": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26T22:39:46+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-      "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-26T22:06:20+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-26T22:01:22+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
-      "url": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
-      "date": "2026-11-26T22:01:02+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "LayerZero locks early ZRO deposits behind validators users cannot choose",
-      "url": "https://cryptoslate.com/layerzero-locks-early-zro-deposits-behind-validators-users-cannot-choose/",
-      "date": "2026-11-26T21:50:09+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-      "url": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26T21:42:43+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "U.K. Releases Files on Peter Mandelson, Ambassador Tied to Jeffrey Epstein",
-      "url": "https://www.nytimes.com/2026/11/26/world/europe/peter-mandelson-epstein-uk.html",
-      "date": "2026-11-26T21:40:10+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Ontario Premier Says He’d Use a Gun to Protect His Family",
-      "url": "https://www.nytimes.com/2026/11/26/world/canada/doug-ford-gun-home-invasion-toronto.html",
-      "date": "2026-11-26T21:36:16+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-      "url": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26T21:33:47+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu",
-      "url": "https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html",
-      "date": "2026-11-26T21:23:06+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-      "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-26T21:17:53+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Solana Agave releases: Release v4.5.0-beta.0",
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0",
-      "date": "2026-11-26T21:15:37+00:00",
-      "source": "Solana Agave releases",
-      "project": "SOL",
-      "official": true,
-      "kind": "software-release"
-    },
-    {
-      "title": "Solana Agave releases: Release v4.5.0-rc.0",
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0",
-      "date": "2026-11-26T21:14:48+00:00",
-      "source": "Solana Agave releases",
-      "project": "SOL",
-      "official": true,
-      "kind": "software-release"
-    },
-    {
-      "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-      "url": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26T21:13:53+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-      "url": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
-      "date": "2026-11-26T21:01:03+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts",
-      "url": "https://cryptoslate.com/chainlink-jumps-10-as-its-wall-street-ambitions-gain-momentum-on-two-fronts/",
-      "date": "2026-11-26T20:40:01+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Dan Carney Has Died. He Co-Founded Pizza Hut and Then Made It Ubiquitous.",
-      "url": "https://www.nytimes.com/2026/11/26/business/dan-carney-dead.html",
-      "date": "2026-11-26T20:37:15+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Two Italians killed in drone strike on Kuwait",
-      "url": "https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091?syn-25a6b1a6=1",
-      "date": "2026-11-26T20:23:24+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Japan weighs tighter oversight of DeFi, self-custodial wallets",
-      "url": "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26T20:05:18+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-26T19:55:58+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "European Central Bank Chooses Pablo Hernández de Cos as Next President",
-      "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
-      "date": "2026-11-26T19:41:35+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
-      "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
-      "date": "2026-11-26T19:33:06+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Bitcoin’s $60,000 recovery masks a growing threat that could push its price as low as $29,000",
-      "url": "https://cryptoslate.com/bitcoins-60000-recovery-masks-a-growing-threat-that-could-push-its-price-as-low-as-29000/",
-      "date": "2026-11-26T19:30:23+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-      "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-26T19:26:16+00:00",
       "source": "BBC World"
     }
   ]
