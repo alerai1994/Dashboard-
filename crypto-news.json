@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:01:32.895510+00:00",
+  "updatedAt": "2026-12-28T00:57:59.111095+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "Solana Agave releases": {
       "ok": true,
-      "items": 7
+      "items": 6
     },
     "Chainlink Blog": {
       "ok": false,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 55
+      "items": 53
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,10 +135,88 @@
   },
   "items": [
     {
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T00:45:30+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T00:20:31+00:00",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Trump says China export controls bill will become law without his signature",
+      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "date": "2026-12-27T23:35:47+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+      "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+      "date": "2026-12-27T23:00:18+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T22:57:46+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "US builds up military presence near Cuba as speculation of strike mounts",
+      "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+      "date": "2026-12-27T22:38:57+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T22:37:54+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+      "url": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
+      "date": "2026-12-27T22:00:34+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T21:55:31+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "date": "2026-12-27T21:30:21+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "date": "2026-12-27T21:20:35+00:00",
+      "source": "The Block"
+    },
+    {
       "title": "Serbia's student-led movement declares victory in presidential election",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T20:57:47+00:00",
+      "date": "2026-12-27T21:08:48+00:00",
       "source": "BBC World"
+    },
+    {
+      "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+      "date": "2026-12-27T21:06:46+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
+      "url": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
+      "date": "2026-12-27T21:00:12+00:00",
+      "source": "CryptoSlate"
     },
     {
       "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
@@ -151,12 +229,6 @@
       "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
       "date": "2026-12-27T20:31:08+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "US builds up military presence near Cuba as speculation of strike mounts",
-      "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-      "date": "2026-12-27T20:13:52+00:00",
-      "source": "Financial Times"
     },
     {
       "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
@@ -231,12 +303,6 @@
       "source": "NY Times Business"
     },
     {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T18:18:37+00:00",
-      "source": "BBC World"
-    },
-    {
       "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
       "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
       "date": "2026-12-27T18:07:13+00:00",
@@ -279,18 +345,6 @@
       "source": "Financial Times"
     },
     {
-      "title": "Will Serbia’s New Government Take On Russia?",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-      "date": "2026-12-27T16:54:42+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-      "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-      "date": "2026-12-27T16:44:42+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
       "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-27T16:40:24+00:00",
@@ -313,12 +367,6 @@
       "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
       "date": "2026-12-27T15:37:27+00:00",
       "source": "Financial Times"
-    },
-    {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T15:37:15+00:00",
-      "source": "BBC World"
     },
     {
       "title": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
@@ -495,14 +543,14 @@
       "source": "NY Times World"
     },
     {
-      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "title": "Can a bit more discipline liberate me in 2027?",
+      "url": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
       "date": "2026-12-27T05:00:20+00:00",
       "source": "Financial Times"
     },
     {
-      "title": "Can a bit more discipline liberate me in 2027?",
-      "url": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
       "date": "2026-12-27T05:00:20+00:00",
       "source": "Financial Times"
     },
@@ -513,14 +561,14 @@
       "source": "Financial Times"
     },
     {
-      "title": "Inside Ukraine’s $12bn scam call centre industry",
-      "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+      "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
       "date": "2026-12-27T05:00:11+00:00",
       "source": "Financial Times"
     },
     {
-      "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+      "title": "Inside Ukraine’s $12bn scam call centre industry",
+      "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
       "date": "2026-12-27T05:00:11+00:00",
       "source": "Financial Times"
     },
@@ -3957,7 +4005,7 @@
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-21T20:46:23+00:00",
-      "source": "BBC Business"
+      "source": "BBC Technology"
     },
     {
       "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
@@ -25201,111 +25249,6 @@
       "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T01:00:00+00:00",
       "source": "BBC Technology"
-    },
-    {
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T00:56:55+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
-      "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
-      "date": "2026-11-28T00:50:45+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T00:50:11+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "NBC Pulls an Ad That Some Described as Antisemitic",
-      "url": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
-      "date": "2026-11-28T00:46:42+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
-      "date": "2026-11-27T23:24:27+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html",
-      "date": "2026-11-27T23:11:38+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Chainflip identifies who lost money in $12.6 million hack as recovery plan takes shape",
-      "url": "https://cryptoslate.com/chainflip-identifies-who-lost-money-in-12-6-million-hack-as-recovery-plan-takes-shape/",
-      "date": "2026-11-27T23:10:30+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T23:02:35+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "OpenAI countersues Apple for stealing trade secrets",
-      "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-      "date": "2026-11-27T23:00:08+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "S&P cuts France outlook to negative",
-      "url": "https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a?syn-25a6b1a6=1",
-      "date": "2026-11-27T22:45:36+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "How to Live Calmly, Despite Stock Market Whiplash",
-      "url": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
-      "date": "2026-11-27T22:16:28+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Solana Agave releases: Release v4.4.2",
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.2",
-      "date": "2026-11-27T22:10:03+00:00",
-      "source": "Solana Agave releases",
-      "project": "SOL",
-      "official": true,
-      "kind": "software-release"
-    },
-    {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T21:55:53+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Bitcoin privacy weakness links wallet addresses to network nodes in 30 out of 30 tests",
-      "url": "https://cryptoslate.com/bitcoin-privacy-weakness-links-wallet-addresses-to-network-nodes-in-30-out-of-30-tests/",
-      "date": "2026-11-27T21:50:59+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
-      "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
-      "date": "2026-11-27T21:46:03+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-      "date": "2026-11-27T21:41:12+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-27T21:15:29+00:00",
-      "source": "Cointelegraph"
     }
   ]
 }
