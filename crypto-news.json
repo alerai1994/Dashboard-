@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:20:54.318623+00:00",
+  "updatedAt": "2026-12-29T09:50:30.902382+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -75,7 +75,7 @@
     },
     "Decrypt": {
       "ok": true,
-      "items": 37
+      "items": 36
     },
     "CryptoSlate": {
       "ok": true,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 23
+      "items": 24
     },
     "BBC Technology": {
       "ok": true,
@@ -110,7 +110,7 @@
     },
     "Financial Times": {
       "ok": true,
-      "items": 10
+      "items": 11
     },
     "Federal Reserve": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 53
+      "items": 54
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,10 +135,250 @@
   },
   "items": [
     {
-      "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "date": "2026-12-29T02:16:17+00:00",
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-29T09:42:18+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+      "date": "2026-12-29T09:18:35+00:00",
       "source": "NY Times World"
+    },
+    {
+      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+      "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+      "date": "2026-12-29T09:17:57+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T09:13:04+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC",
+      "url": "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
+      "date": "2026-12-29T08:50:15+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "date": "2026-12-29T08:45:36+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-29T08:29:09+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+      "date": "2026-12-29T08:12:31+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin Core releases: Bitcoin Core 31.4",
+      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
+      "date": "2026-12-29T08:11:39+00:00",
+      "source": "Bitcoin Core releases",
+      "project": "BTC",
+      "official": true,
+      "kind": "software-release"
+    },
+    {
+      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "date": "2026-12-29T07:41:30+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+      "date": "2026-12-29T07:33:26+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+      "date": "2026-12-29T07:32:08+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
+      "date": "2026-12-29T07:31:09+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
+      "url": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
+      "date": "2026-12-29T07:30:22+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Man who sofa surfed for two years calls for housing action",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T07:10:17+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "date": "2026-12-29T07:05:23+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+      "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+      "date": "2026-12-29T06:55:28+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Bitcoin Core releases: Bitcoin Core 32.2",
+      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
+      "date": "2026-12-29T06:52:38+00:00",
+      "source": "Bitcoin Core releases",
+      "project": "BTC",
+      "official": true,
+      "kind": "software-release"
+    },
+    {
+      "title": "Cost of living increases debt concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T06:28:44+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Selling $11,000 in stablecoins could trigger two IRS tax forms or none at all",
+      "url": "https://cryptoslate.com/selling-11000-in-stablecoins-could-trigger-two-irs-tax-forms-or-none-at-all/",
+      "date": "2026-12-29T06:10:25+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "What Trump Wants in Cuba",
+      "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+      "date": "2026-12-29T05:51:53+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+      "date": "2026-12-29T05:47:02+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T05:18:53+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T05:11:42+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "date": "2026-12-29T05:10:02+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "After U.S. Strikes, Cubans Worry What Comes Next",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+      "date": "2026-12-29T05:01:31+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "2026 Was a Year of Gold-Fueled Chaos",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
+      "date": "2026-12-29T05:01:22+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+      "date": "2026-12-29T05:01:05+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "The ‘Netanyahu Intifada’",
+      "url": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+      "date": "2026-12-29T05:00:21+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "European IPOs buck global trend to shrink in 2026",
+      "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+      "date": "2026-12-29T05:00:12+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+      "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+      "date": "2026-12-29T05:00:12+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-29T04:57:30+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "date": "2026-12-29T04:52:00+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
+      "url": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
+      "date": "2026-12-29T04:40:54+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+      "date": "2026-12-29T04:36:52+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+      "date": "2026-12-29T03:16:45+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
+      "url": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
+      "date": "2026-12-29T03:10:43+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+      "date": "2026-12-29T03:03:12+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T02:49:28+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Who really is in charge in Cuba?",
+      "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+      "date": "2026-12-29T02:22:58+00:00",
+      "source": "Financial Times"
     },
     {
       "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
@@ -153,15 +393,15 @@
       "source": "BBC Technology"
     },
     {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T01:41:10+00:00",
+      "source": "BBC World"
+    },
+    {
       "title": "What Is the Guantánamo Bay Base in Cuba?",
       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
       "date": "2026-12-29T01:21:15+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Here’s the latest.",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
-      "date": "2026-12-29T01:10:47+00:00",
       "source": "NY Times World"
     },
     {
@@ -169,6 +409,12 @@
       "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
       "date": "2026-12-29T01:09:43+00:00",
       "source": "NY Times Business"
+    },
+    {
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T01:01:47+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
@@ -215,19 +461,13 @@
     {
       "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
-      "date": "2026-12-28T23:45:17+00:00",
+      "date": "2026-12-28T23:45:18+00:00",
       "source": "NY Times World"
     },
     {
       "title": "What to Know About the U.S. Military Strikes on Cuba",
       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
       "date": "2026-12-28T23:45:02+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
-      "date": "2026-12-28T23:33:20+00:00",
       "source": "NY Times World"
     },
     {
@@ -239,7 +479,7 @@
     {
       "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-      "date": "2026-12-28T23:14:21+00:00",
+      "date": "2026-12-28T23:14:22+00:00",
       "source": "NY Times World"
     },
     {
@@ -257,13 +497,13 @@
     {
       "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
       "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "date": "2026-12-28T22:50:07+00:00",
+      "date": "2026-12-28T22:50:08+00:00",
       "source": "NY Times World"
     },
     {
       "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-      "date": "2026-12-28T22:48:02+00:00",
+      "date": "2026-12-28T22:48:03+00:00",
       "source": "NY Times World"
     },
     {
@@ -273,27 +513,9 @@
       "source": "NY Times World"
     },
     {
-      "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-      "date": "2026-12-28T22:42:55+00:00",
-      "source": "NY Times World"
-    },
-    {
       "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
       "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
       "date": "2026-12-28T22:39:54+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-      "date": "2026-12-28T22:30:18+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-      "date": "2026-12-28T22:24:22+00:00",
       "source": "NY Times World"
     },
     {
@@ -331,12 +553,6 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-28T21:59:07+00:00",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "What Trump Wants in Cuba",
-      "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-      "date": "2026-12-28T21:56:40+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "How Trump’s Cuba campaign unfolded",
@@ -393,16 +609,16 @@
       "source": "Decrypt"
     },
     {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T20:28:25+00:00",
-      "source": "BBC World"
-    },
-    {
       "title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
       "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
       "date": "2026-12-28T20:04:22+00:00",
       "source": "CryptoSlate"
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T20:03:17+00:00",
+      "source": "BBC World"
     },
     {
       "title": "A.I. Images Have Destroyed the Social Institution of Photography",
@@ -445,6 +661,12 @@
       "url": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
       "date": "2026-12-28T19:00:49+00:00",
       "source": "CryptoSlate"
+    },
+    {
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T19:00:14+00:00",
+      "source": "BBC World"
     },
     {
       "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
@@ -553,12 +775,6 @@
       "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
       "date": "2026-12-28T16:22:15+00:00",
       "source": "Decrypt"
-    },
-    {
-      "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-      "date": "2026-12-28T16:07:58+00:00",
-      "source": "NY Times World"
     },
     {
       "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
@@ -5777,15 +5993,6 @@
       "source": "CryptoSlate"
     },
     {
-      "title": "Bitcoin Core releases: v31.4: Bitcoin Core 31.4 final",
-      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
-      "date": "2026-12-20T15:29:16+00:00",
-      "source": "Bitcoin Core releases",
-      "project": "BTC",
-      "official": true,
-      "kind": "software-release"
-    },
-    {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-20T15:29:13+00:00",
@@ -5796,15 +6003,6 @@
       "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
       "date": "2026-12-20T15:26:39+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "Bitcoin Core releases: v32.2: Bitcoin Core 32.2 final",
-      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
-      "date": "2026-12-20T15:20:12+00:00",
-      "source": "Bitcoin Core releases",
-      "project": "BTC",
-      "official": true,
-      "kind": "software-release"
     },
     {
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -25429,108 +25627,6 @@
       "url": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
       "date": "2026-11-29T10:01:47+00:00",
       "source": "NY Times Business"
-    },
-    {
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T08:54:20+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "Why Spain's election is so important",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T08:41:47+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
-      "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
-      "date": "2026-11-29T08:30:14+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T08:04:28+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-29T07:55:00+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Independent shops pin hopes on Christmas events",
-      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T07:36:49+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "How to cut the cost of Christmas, from dinners to days out",
-      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T07:08:06+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "What do people think of Translink's off-peak discount ending?",
-      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T06:50:21+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
-      "date": "2026-11-29T06:06:17+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T05:44:25+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "AI disruption prompts US law firms to delay private equity deals",
-      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-      "date": "2026-11-29T05:01:08+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Spain’s far right edges towards power as voters go to the polls",
-      "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
-      "date": "2026-11-29T05:00:18+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
-      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
-      "date": "2026-11-29T05:00:11+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Back when Big Tech was good",
-      "url": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
-      "date": "2026-11-29T05:00:11+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-      "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-      "date": "2026-11-29T05:00:11+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "date": "2026-11-29T03:06:38+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T02:28:05+00:00",
-      "source": "BBC World"
     }
   ]
 }
