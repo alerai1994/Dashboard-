@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:06:13.679657+00:00",
+  "updatedAt": "2026-12-31T14:29:11.718440+00:00",
   "sources": {
     "Injective Official": {
       "ok": true,
@@ -102,7 +102,7 @@
     },
     "BBC World": {
       "ok": true,
-      "items": 28
+      "items": 33
     },
     "BBC Technology": {
       "ok": true,
@@ -122,7 +122,7 @@
     },
     "NY Times World": {
       "ok": true,
-      "items": 55
+      "items": 57
     },
     "NY Times Technology": {
       "ok": true,
@@ -135,22 +135,292 @@
   },
   "items": [
     {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31T14:10:18+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "date": "2026-12-31T14:01:02+00:00",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Photography: An Obituary",
+      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "date": "2026-12-31T14:00:23+00:00",
+      "source": "NY Times Technology"
+    },
+    {
+      "title": "All 200 AI respondents said they left during Hurricane Irma. Among humans, 63% did",
+      "url": "https://cryptoslate.com/all-200-ai-respondents-said-they-left-during-hurricane-irma-among-humans-63-did/",
+      "date": "2026-12-31T13:45:31+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+      "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+      "date": "2026-12-31T13:36:41+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T13:29:33+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
+      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "date": "2026-12-31T13:28:28+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Tour Bus Crash in Turkey Kills at Least 23",
+      "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+      "date": "2026-12-31T13:00:22+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "My top 10 investing ‘duhs’ of 2026",
+      "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+      "date": "2026-12-31T13:00:07+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
+      "url": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
+      "date": "2026-12-31T12:45:19+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31T12:40:29+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T12:33:17+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31T12:30:00+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+      "date": "2026-12-31T12:21:41+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+      "date": "2026-12-31T12:18:58+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T12:06:55+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "date": "2026-12-31T12:02:30+00:00",
+      "source": "Financial Times"
+    },
+    {
       "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
       "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "date": "2026-12-31T05:47:21+00:00",
+      "date": "2026-12-31T12:00:50+00:00",
       "source": "NY Times Business"
+    },
+    {
+      "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
+      "url": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
+      "date": "2026-12-31T12:00:46+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Happy families make better businesses",
+      "url": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+      "date": "2026-12-31T12:00:08+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Who’s in Charge in Cuba",
+      "url": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+      "date": "2026-12-31T11:38:20+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
+      "url": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
+      "date": "2026-12-31T11:35:04+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T11:25:36+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T11:08:35+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "date": "2026-12-31T11:01:54+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T10:52:37+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "date": "2026-12-31T10:33:41+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T10:26:02+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31T10:25:50+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T10:11:44+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+      "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+      "date": "2026-12-31T10:01:26+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "The Year When Ukraine Went Back on the Offensive",
+      "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+      "date": "2026-12-31T10:01:26+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
+      "url": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
+      "date": "2026-12-31T10:01:04+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
+      "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
+      "date": "2026-12-31T10:00:54+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "date": "2026-12-31T10:00:00+00:00",
+      "source": "MIT Technology Review"
+    },
+    {
+      "title": "Copper surges after Trump imposes new tariff",
+      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+      "date": "2026-12-31T09:49:40+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+      "date": "2026-12-31T09:31:43+00:00",
+      "source": "NY Times Business"
+    },
+    {
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T09:21:59+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+      "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+      "date": "2026-12-31T09:13:35+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31T08:38:29+00:00",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T08:35:33+00:00",
+      "source": "BBC World"
+    },
+    {
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T08:11:04+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+      "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+      "date": "2026-12-31T07:42:59+00:00",
+      "source": "The Block"
+    },
+    {
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "date": "2026-12-31T07:29:15+00:00",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T07:20:23+00:00",
+      "source": "BBC Business"
+    },
+    {
+      "title": "Aave expands a lending market where its 20 largest suppliers all carry debt",
+      "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+      "date": "2026-12-31T07:10:27+00:00",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T06:48:52+00:00",
+      "source": "BBC World"
     },
     {
       "title": "The Lives They Lived",
       "url": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html",
       "date": "2026-12-31T05:42:26+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T05:26:06+00:00",
-      "source": "BBC Business"
     },
     {
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
@@ -162,6 +432,12 @@
       "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
       "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
       "date": "2026-12-31T05:01:21+00:00",
+      "source": "NY Times World"
+    },
+    {
+      "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+      "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+      "date": "2026-12-31T05:01:20+00:00",
       "source": "NY Times World"
     },
     {
@@ -201,7 +477,7 @@
       "source": "Financial Times"
     },
     {
-      "title": "The Democrats’ class warriors coming for Washington",
+      "title": "The new faces of American populism",
       "url": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
       "date": "2026-12-31T05:00:19+00:00",
       "source": "Financial Times"
@@ -209,6 +485,12 @@
     {
       "title": "Offshore wind developers threaten to cancel or delay European projects",
       "url": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
+      "date": "2026-12-31T05:00:19+00:00",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Data centre developers pay up to win support from locals",
+      "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
       "date": "2026-12-31T05:00:19+00:00",
       "source": "Financial Times"
     },
@@ -249,12 +531,6 @@
       "source": "Financial Times"
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T04:03:45+00:00",
-      "source": "BBC World"
-    },
-    {
       "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
       "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
       "date": "2026-12-31T03:30:48+00:00",
@@ -285,13 +561,7 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Who’s in Charge in Cuba",
-      "url": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
-      "date": "2026-12-31T01:57:12+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T01:52:39+00:00",
       "source": "BBC Business"
@@ -375,12 +645,6 @@
       "source": "Financial Times"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-30T22:19:54+00:00",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Trump signs law banning war, death bets on US prediction markets: Report",
       "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-30T22:11:27+00:00",
@@ -417,12 +681,6 @@
       "source": "NY Times World"
     },
     {
-      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-      "date": "2026-12-30T21:14:43+00:00",
-      "source": "NY Times Business"
-    },
-    {
       "title": "US stocks slip after Fed minutes hint at further rate rises",
       "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
       "date": "2026-12-30T21:14:13+00:00",
@@ -433,12 +691,6 @@
       "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
       "date": "2026-12-30T21:07:10+00:00",
       "source": "NY Times World"
-    },
-    {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T21:03:27+00:00",
-      "source": "BBC World"
     },
     {
       "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
@@ -861,12 +1113,6 @@
       "source": "BBC World"
     },
     {
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T11:56:25+00:00",
-      "source": "BBC World"
-    },
-    {
       "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
       "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "date": "2026-12-30T11:55:26+00:00",
@@ -945,7 +1191,7 @@
       "source": "BBC World"
     },
     {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
       "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-30T10:25:56+00:00",
       "source": "Cointelegraph"
@@ -1615,12 +1861,6 @@
       "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
       "date": "2026-12-29T16:34:37+00:00",
       "source": "Decrypt"
-    },
-    {
-      "title": "Photography: An Obituary",
-      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
-      "date": "2026-12-29T16:28:44+00:00",
-      "source": "NY Times Technology"
     },
     {
       "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
@@ -3529,7 +3769,7 @@
       "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
       "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
       "date": "2026-12-26T15:35:16+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
@@ -4621,7 +4861,7 @@
       "title": "Have You Found These Features in Your Phone’s Web Browser?",
       "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
       "date": "2026-12-24T10:02:22+00:00",
-      "source": "NY Times Business"
+      "source": "NY Times Technology"
     },
     {
       "title": "Chris Mason: How a chart about disposable income helps explain politics now",
@@ -25380,456 +25620,6 @@
       "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T14:30:00+00:00",
       "source": "BBC Business"
-    },
-    {
-      "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
-      "url": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
-      "date": "2026-12-01T14:19:30+00:00",
-      "source": "The Block"
-    },
-    {
-      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-      "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-      "date": "2026-12-01T14:05:47+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-      "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-      "date": "2026-12-01T14:01:03+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
-      "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
-      "date": "2026-12-01T14:00:00+00:00",
-      "source": "The Block"
-    },
-    {
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T13:54:09+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T13:53:35+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T13:46:27+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-      "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T13:30:00+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
-      "url": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
-      "date": "2026-12-01T13:21:13+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
-      "url": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
-      "date": "2026-12-01T13:14:14+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "date": "2026-12-01T13:10:00+00:00",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T13:05:43+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
-      "url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
-      "date": "2026-12-01T13:05:02+00:00",
-      "source": "The Block"
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "date": "2026-12-01T13:00:00+00:00",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-      "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "date": "2026-12-01T13:00:00+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-      "date": "2026-12-01T12:55:42+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
-      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-      "date": "2026-12-01T12:51:11+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
-      "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
-      "date": "2026-12-01T12:48:38+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T12:47:02+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
-      "date": "2026-12-01T12:34:03+00:00",
-      "source": "The Block"
-    },
-    {
-      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-      "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-      "date": "2026-12-01T12:29:12+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-      "date": "2026-12-01T12:22:36+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-      "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-      "date": "2026-12-01T12:11:49+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "date": "2026-12-01T12:00:00+00:00",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-      "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T11:51:15+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "date": "2026-12-01T11:50:50+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T11:49:59+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-      "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-      "date": "2026-12-01T11:43:15+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "Who gets Ripple’s $2.9 billion in reserves if the RLUSD issuer collapses?",
-      "url": "https://cryptoslate.com/who-gets-ripples-2-9-billion-in-reserves-if-the-rlusd-issuer-collapses/",
-      "date": "2026-12-01T11:40:56+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T11:29:49+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Binance Executive Tied to Drug Traffickers",
-      "url": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
-      "date": "2026-12-01T11:27:28+00:00",
-      "source": "NY Times Business"
-    },
-    {
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T11:19:10+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "French mother sentenced to 16 years for role as IS propagandist",
-      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T11:16:35+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Prada Group changes its name to 1913",
-      "url": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
-      "date": "2026-12-01T11:07:35+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "US population set to fall after Trump’s immigration crackdown",
-      "url": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1",
-      "date": "2026-12-01T11:00:01+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Trump’s big healthcare cuts begin to bite",
-      "url": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
-      "date": "2026-12-01T11:00:01+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Ford to end German car production after 100-year history",
-      "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
-      "date": "2026-12-01T10:51:38+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-      "date": "2026-12-01T10:48:01+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
-      "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
-      "date": "2026-12-01T10:46:47+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T10:46:38+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T10:46:08+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "Eurozone inflation eases to 3.7% in November",
-      "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-      "date": "2026-12-01T10:43:20+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T10:40:06+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Lagarde set to be named World Economic Forum chair",
-      "url": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
-      "date": "2026-12-01T10:35:30+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T10:31:00+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-      "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
-      "date": "2026-12-01T10:28:51+00:00",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "date": "2026-12-01T10:25:16+00:00",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T10:22:28+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "BitMine’s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
-      "url": "https://cryptoslate.com/bitmines-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption/",
-      "date": "2026-12-01T10:20:21+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
-      "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
-      "date": "2026-12-01T10:12:31+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
-      "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
-      "date": "2026-12-01T10:03:57+00:00",
-      "source": "NY Times Technology"
-    },
-    {
-      "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
-      "url": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
-      "date": "2026-12-01T10:00:51+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T09:58:55+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-      "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-      "date": "2026-12-01T09:56:03+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T09:49:59+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero’s new chain",
-      "url": "https://cryptoslate.com/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-layerzeros-new-chain/",
-      "date": "2026-12-01T09:30:02+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
-      "url": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
-      "date": "2026-12-01T09:04:11+00:00",
-      "source": "The Block"
-    },
-    {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T08:49:40+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T08:40:34+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
-      "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
-      "date": "2026-12-01T08:36:20+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-      "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-      "date": "2026-12-01T08:28:58+00:00",
-      "source": "NY Times World"
-    },
-    {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-01T08:25:07+00:00",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
-      "url": "https://cryptoslate.com/malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50000/",
-      "date": "2026-12-01T08:20:14+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T07:59:30+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T07:33:52+00:00",
-      "source": "BBC World"
-    },
-    {
-      "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
-      "url": "https://cryptoslate.com/south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach/",
-      "date": "2026-12-01T07:30:46+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "How AI became the biggest threat to global finance",
-      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
-      "date": "2026-12-01T07:26:53+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "The mysterious downfall of Shanghai’s party boss",
-      "url": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
-      "date": "2026-12-01T07:08:47+00:00",
-      "source": "Financial Times"
-    },
-    {
-      "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
-      "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
-      "date": "2026-12-01T06:53:44+00:00",
-      "source": "The Block"
-    },
-    {
-      "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-      "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-      "date": "2026-12-01T06:35:42+00:00",
-      "source": "CoinDesk"
-    },
-    {
-      "title": "More islanders struggling financially, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cmewv4j5r4pdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T06:23:23+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "House Democrats seek broader prediction market ban for top officials",
-      "url": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
-      "date": "2026-12-01T06:21:02+00:00",
-      "source": "The Block"
-    },
-    {
-      "title": "Aave raises EtherFi’s borrowing limit by 64% but liquidity covers just 30% of its unused capacity",
-      "url": "https://cryptoslate.com/aave-raises-etherfis-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity/",
-      "date": "2026-12-01T06:20:07+00:00",
-      "source": "CryptoSlate"
-    },
-    {
-      "title": "'I should've been grieving - I was left homeless'",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx144grx4ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T06:12:49+00:00",
-      "source": "BBC Business"
-    },
-    {
-      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T06:12:20+00:00",
-      "source": "BBC World"
     }
   ]
 }
