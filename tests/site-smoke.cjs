@@ -1374,7 +1374,7 @@ assert(liveVoiceSource.includes('recognition.interimResults=true'));
 assert(liveVoiceSource.includes('function vertexNativeFinalReady(session)'));
 assert(liveVoiceSource.includes('if(vertexCommitNativeFinal(session))return;'));
 assert(liveVoiceSource.includes('recognition.processLocally=true'),'Recognition must stay local');
-assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261128-conversation-v3-20261207'));
+assert(html.includes('assistente-mercati.html?v=refined-ai-models-20261231-context-v4'));
 
 assert(liveVoiceSource.includes('!session.nativeIncomplete&&!session.nativeUncertain'));
 assert(liveVoiceSource.includes('id="voice-spoken-caption"'));
@@ -1534,3 +1534,47 @@ assert.equal(goalProgress(10,null,5),null,'Missing quotes must not fabricate pro
 assert(source.includes("if(e.target.dataset?.portfolioTarget){patchPortfolioScenario();return;}"),'Live editing must update the shared goal bars');
 assert(source.includes("fill.style.width=(knownProgress?Math.max(0,Math.min(100,percentage)):0)+'%'"),'Progress fill must update from calculated percentage');
 console.log('PASS shared portfolio goal progress');
+
+
+// Contextual market references, clarification, privacy, and deterministic scenario arithmetic.
+{
+ const src=liveVoiceSource;
+ const cut=(a,b)=>{const start=src.indexOf(a),end=src.indexOf(b,start);assert(start>=0&&end>start,'Missing source section '+a);return src.slice(start,end);};
+ const fold=s=>String(s).toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const targets=s=>['Bitcoin','Solana','Injective','ORE'].filter(n=>fold(s).includes(n.toLowerCase())).map(n=>'cripto '+n);
+ const intent=s=>/\b(?:prezzo|andamento|quanto vale|notizie|confronta)\b/.test(fold(s))&&targets(s).length?{news:/notizie/.test(fold(s)),quote:!/notizie/.test(fold(s))}:null;
+ const publicCheck=new Function(cut('function publicWebTopic(text)','async function publicWebJSON(')+';return publicWebTopic;')();
+ const contextCode=cut('function vertexDialogueReply(raw','// Follow-ups that refer only to the active chat')+cut('function vertexMarketReference(raw','function vertexLocalClockAnswer(raw');
+ const ctx=new Function('questionKey','marketFold','publicWebTopic','allMarketIntent','cryptoNewsRequest','vertexPublicMarketTargets','voiceCryptoCatalog','allMarketAssets','vertexDirectMarketComparison','vertexDailyBriefIntent',contextCode+';return {resolve:vertexMarketFollowup,choice:vertexMarketNeedsChoice,history:vertexResolvedPrevious};')(fold,fold,publicCheck,intent,()=>null,targets,[['Bitcoin','BTC'],['Solana','SOL'],['Injective','INJ'],['ORE','ORE']],[],()=>null,()=>false);
+ assert.equal(ctx.resolve('Aggiornami','Prezzo di Bitcoin'),'Andamento e prezzo di cripto Bitcoin oggi');
+ assert.equal(ctx.resolve('E le notizie?','Prezzo di Bitcoin'),'Notizie su cripto Bitcoin oggi');
+ assert.equal(ctx.resolve('No, intendevo Solana','Prezzo di Bitcoin'),'Andamento e prezzo di cripto Solana oggi');
+ assert.equal(ctx.resolve('Aggiornami','Notizie su ORE'),'Notizie su cripto ORE oggi');
+ assert.equal(ctx.resolve('Il secondo','Prezzo di Bitcoin e Solana'),'Andamento e prezzo di cripto Solana oggi');
+ assert.equal(ctx.resolve('Aggiornami','Notizie su Bitcoin e Solana'),'Notizie su cripto Bitcoin e cripto Solana oggi');
+ assert.equal(ctx.resolve('Aggiornami','Prezzo del mio Bitcoin'),'Aggiornami');
+ assert.equal(ctx.resolve('No, intendevo Solana per il mio wallet','Prezzo di Bitcoin'),'No, intendevo Solana per il mio wallet');
+ assert.match(ctx.choice('Quanto vale?','Prezzo di Bitcoin e Solana'),/Quale strumento/);
+ assert.equal(ctx.choice('Quanto vale Bitcoin?','Prezzo di Bitcoin e Solana'),'');
+ assert.equal(ctx.history([{chat:1,q:'Prezzo di Bitcoin',a:'Risposta'},{chat:1,q:'Grazie',a:'Prego'},{chat:2,q:'Prezzo di Injective',a:'Risposta'}],1),'Prezzo di Bitcoin');
+ assert.equal(ctx.history([{chat:1,q:'Prezzo di Bitcoin',a:'Risposta'},{chat:1,q:'No, intendevo Solana',a:'Risposta'}],1),'Andamento e prezzo di cripto Solana oggi');
+ assert.equal(ctx.history([{chat:1,q:'Quanto vale?',a:'Quale strumento intendi?'},{chat:1,q:'Solana',a:'Risposta'}],1),'Prezzo in tempo reale di cripto Solana');
+ assert.equal(ctx.history([{chat:1,q:'Prezzo di Bitcoin',a:'Risposta'},{chat:1,q:'Raccontami una storia',a:'Risposta'}],1),'Raccontami una storia');
+ const arithmeticCode=cut('function agentNumber(value)','function agentCalculation(expression)')+cut('function vertexScenarioNumber(raw)','// Daily briefing reads public archives')+cut('function vertexKeepMarketThread(raw)','function vertexMarketFollowup(raw');
+ const finance=new Function('marketFold',arithmeticCode+';return {scenario:vertexFinancialScenario,follow:vertexScenarioFollowup,history:vertexPreviousScenario,answer:vertexScenarioAnswer};')(fold);
+ const initial=finance.scenario('1.000 euro al 10% APY per 2 anni');
+ assert.equal(initial.principal,1000);assert.equal(initial.years,2);assert.match(finance.answer(initial),/1\.210 euro/);
+ const follow=finance.follow('E dopo 5 anni?',initial);assert.equal(follow.years,5);assert.match(finance.answer(follow),/1\.610,51 euro/);
+ const apr=finance.scenario('1000 euro al 12% APR con capitalizzazione mensile per 1 anno');assert.equal(apr.freq,12);assert.match(finance.answer(apr),/1\.126,83/);
+ assert.match(finance.answer(finance.scenario('Variazione percentuale da 100 a 125')),/\+25%/);
+ assert.match(finance.answer(finance.scenario('Calo da 100 a 75')),/-25%/);
+ assert.equal(finance.scenario('100 euro al 12% APR per 2 anni'),null);
+ assert.equal(finance.scenario('100 euro al 12% APY con capitalizzazione mensile per 2 anni'),null);
+ assert.equal(finance.scenario('Variazione da 0 a 10'),null);
+ assert.equal(finance.follow('Invece al 5%',initial).rate,5);
+ assert.equal(finance.history([{chat:1,q:'1000 euro al 10% APY per 2 anni'},{chat:1,q:'E dopo 5 anni?'},{chat:2,q:'100 euro al 20% APY per 5 anni'}],1).years,5);
+ assert.equal(finance.history([{chat:1,q:'1000 euro al 10% APY per 2 anni'},{chat:1,q:'Parlami di Solana'}],1),null);
+ assert(src.includes('if(scenario){acceptAnswer(vertexScenarioAnswer(scenario));return;}'));
+ assert(src.includes('const marketLocalOnly=resolvedMarketQuestion===question'));
+ console.log('Vertex contextual AI and financial scenario tests passed.');
+}
